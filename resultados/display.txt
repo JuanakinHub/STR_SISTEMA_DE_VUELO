@@ -1,0 +1,5004 @@
+Script iniciado en 2026-12-06 00:03:39+01:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="80" LINES="24"]
+make -C build run
+make[1]: se entra en el directorio '/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/build'
+mkdir -p "obj/display-sin_cambios"
+cd "obj/display-sin_cambios" && sparc-ork-gnatmake main.adb -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src" -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks" -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared" -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices" -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils" -I"/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests" -cargs -g -bargs  -largs -k -specs ork_specs -mcpu=cypress -Xlinker -Map -Xlinker main.map
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/main.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/fss.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices/button_interrupt.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices/devicesfss_v1.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared/fss_estado.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils/tools.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices/force_external_interrupt_2.adb
+sparc-ork-gcc -c -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g pulsaciones_activas.ads
+sparc-ork-gcc -c -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g testing_activo.ads
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils/workload.adb
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests/pulsaciones_sin_cambios.ads
+sparc-ork-gcc -c -I./ -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -I/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -g -I- /home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests/testing_display.ads
+sparc-ork-gnatbind -aO./ -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/tasks -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/shared -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/devices -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/src/utils -aO/home/user/Documentos/FSS_Prototipo5_Corregido_Manual/FSS_Prototipo5/tests -I- -x main.ali
+sparc-ork-gnatlink -k -specs ork_specs -mcpu=cypress -Xlinker -Map -Xlinker main.map main.ali
+cd "obj/display-sin_cambios" && sparc-ork-nm main > main.nm
+cd "obj/display-sin_cambios" && sparc-ork-size main
+   text	   data	    bss	    dec	    hex	filename
+ 231728	   7820	1935780	2175328	 213160	main
+cd "obj/display-sin_cambios" && tsim-erc32 main
+
+ TSIM/ERC32 - remote SPARC simulator, version 1.0.10 (evaluation version)
+
+ Copyright (C) 2001, Gaisler Research - all rights reserved.
+ For latest updates, go to http://www.gaisler.com/
+ Comments or bug-reports to tsim@gaisler.com
+
+libreadline.so.3: cannot open shared object file: No such file or directory
+serial port A on stdin/stdout
+allocated 4096 K RAM memory
+allocated 2048 K ROM memory
+section: .text at 0x2000000, size 231728 bytes
+section: .data at 0x2038930, size 7820 bytes
+tsim> go
+resuming at 0x02000000
+
+[ 0.0055] >>> Tarea_Colision
+[ 0.0296] --- Tarea_Colision
+[ 0.0444] >>> Tarea_Altitud
+[ 0.0773] %L(1): off
+[ 0.0886] --- Tarea_Altitud
+[ 0.1029] >>> Tarea_Velocidad
+[ 0.1216] %L(2): off
+[ 0.1330] --- Tarea_Velocidad
+[ 0.1483] >>> Tarea_Display
+[ 0.1627] ..# Altitude:  8000
+[ 0.1819] ..# Pilot_Power:  500
+[ 0.2021] ..# Speed:  600
+[ 0.2193] ..# Joystick:  0 0
+[ 0.2380] ..
+[ 0.2446] >>> Tarea_A
+[ 0.2559] >>> Tarea_Colision
+[ 0.2801] --- Tarea_Colisionltitud
+[ 0.3165] %L(1): off
+[ 0.3278] --- Tarea_Altitud# Pitch:  0
+[ 0.3517] ..# Roll:  0
+[ 0.3673] ..# Distance:  5555
+[ 0.3865] --- Tarea_Display
+[ 0.4026] >>> Tarea_Velocidad
+[ 0.4213] %L(2): off
+[ 0.4326] --- Tarea_Ve
+[ 0.4444] >>> Tarea_Altitud
+[ 0.4772] %L(1): off
+[ 0.4886] --- Tarea_Altitudlocida
+[ 0.5060] >>> Tarea_Colision
+[ 0.5302] --- Tarea_Colisiond
+[ 0.6441] >>> Tarea_Altitud
+[ 0.6769] %L(1): off
+[ 0.6883] --- Tarea_Altitud
+[ 0.7026] >>> Tarea_Velocidad
+[ 0.7213] %L(2): off
+[ 0.7327] --- Tarea_Velocidad
+[ 0.7555] >>> Tarea_Colision
+[ 0.7796] --- Tarea_Colision
+[ 0.8441] >>> Tarea_Altitud
+[ 0.8769] %L(1): off
+[ 0.8882] --- Tarea_Altitud
+[ 1.
+[ 1.0
+[ 1.0059] >>> Tarea_Colision
+[ 1.0301] --- Tarea_Colision
+[ 1.0449] >>> Tarea_Altitud
+[ 1.0778] %L(1): off
+[ 1.0891] --- Tarea_Altitud029] >>> Tarea_Velocidad
+[ 1.1191] %L(2): off
+[ 1.1304] --- Tarea_Velocidad0003] >>> Tarea_Display
+[ 1.1575] ..# Altitude:  8000
+[ 1.1768] ..# Pilot_Power:  500
+[ 1.1970] ..# Speed:  600
+[ 1.2142] ..# Joystick:  0 0
+[ 1.2329] ..# Pitch:  
+[ 1.2446] >>> Tarea_A
+[ 1.2559] >>> Tarea_Colision
+[ 1.2801] --- Tarea_Colisionltitud
+[ 1.3166] %L(1): off
+[ 1.3280] --- Tarea_Altitud
+[ 1.3423] >>> Tarea_Velocidad
+[ 1.3610] %L(2): off
+[ 1.3724] --- Tarea_Velocidad0
+[ 1.3921] ..# Roll:  0
+[ 1.4078] ..# Distance:  5555
+[ 1.4270] --- Tarea_Display
+[ 1.4441] >>> Tarea_Altitud
+[ 1.4770] %L(1): off
+[ 1.4883] --- Tarea_Altitud
+[ 1.5055] >>> Tarea_Colision
+[ 1.5296] --- Tarea_Colision
+[ 1.6026] >>> Tarea_Velocidad
+[ 1.6213] %L(2): off
+[ 1.6326] --- Tarea_Ve
+[ 1.6444] >>> Tarea_Altitud
+[ 1.6772] %L(1): off
+[ 1.6886] --- Tarea_Altitudlocidad
+[ 1.7555] >>> Tarea_Colision
+[ 1.7796] --- Tarea_Colision
+[ 1.8441] >>> Tarea_Altitud
+[ 1.8769] %L(1): off
+[ 1.8883] --- Tarea_Altitud
+[ 1.9026] >>> Tarea_Velocidad
+[ 1.9213] %L(2): off
+[ 1.9327] --- Tarea_Velocidad
+[ 2.0003] 
+[ 2.0059] >>> Tarea_Colision
+[ 2.0301] --- Tarea_Colision
+[ 2.0449] >>> Tarea_Altitud
+[ 2.0778] %L(1): off
+[ 2.0891] --- Tarea_Altitud>>> Tarea_Display
+[ 2.1121] ..# Altitude:  8000
+[ 2.1314] ..# Pilot_Power:  500
+[ 2.1516] ..# Speed:  600
+[ 2.1688] ..# Joystick:  0 36
+[ 2.1880] ..# Pitch:  0
+[ 2.2026] >>> Tarea_Velocidad
+[ 2.2213] %L(2): off
+[ 2.2327] --- Tarea_Ve
+[ 2.2444] >>> Tarea_A
+[ 2.2557] >>> Tarea_Colision
+[ 2.2799] --- Tarea_Colisionltitud
+[ 2.3162] %L(1): off
+[ 2.3276] --- Tarea_Altitudlocidad
+[ 2.3465] ..# Roll:  36
+[ 2.3626] ..# Distance:  5555
+[ 2.3818] ..# MSSG: Alabeo superior a 35 grados
+[ 2.4102] --- Tarea_Display
+[ 2.4441] >>> Tarea_Altitud
+[ 2.4770] %L(1): off
+[ 2.4883] --- Tarea_Altitud
+[ 2.5
+[ 2.5057] >>> Tarea_Colision
+[ 2.5299] --- Tarea_Colision026] >>> Tarea_Velocidad
+[ 2.5603] %L(2): off
+[ 2.5717] --- Tarea_Velocidad
+[ 2.6441] >>> Tarea_Altitud
+[ 2.6769] %L(1): off
+[ 2.6883] --- Tarea_Altitud
+[ 2.7555] >>> Tarea_Colision
+[ 2.7796] --- Tarea_Colision
+[ 2.8026] >>> Tarea_Velocidad
+[ 2.8213] %L(2): off
+[ 2.8326] --- Tarea_Ve
+[ 2.8444] >>> Tarea_Altitud
+[ 2.8772] %L(1): off
+[ 2.8886] --- Tarea_Altitudlocidad
+[ 3.0003] 
+[ 3.0059] >>> Tarea_Colision
+[ 3.0301] --- Tarea_Colision
+[ 3.0449] >>> Tarea_Altitud
+[ 3.0778] %L(1): off
+[ 3.0891] --- Tarea_Altitud
+[ 3.1034] >>> Tarea_Velocidad
+[ 3.1222] %L(2): off
+[ 3.1335] --- Tarea_Velocidad>>> Tarea_Display
+[ 3.1575] ..# Altitude:  8000
+[ 3.1768] ..# Pilot_Power:  500
+[ 3.1970] ..# Speed:  700
+[ 3.2142] ..# Joystick:  0 36
+[ 3.2334] ..# Pitch: 
+[ 3.2446] >>> Tarea_A
+[ 3.2559] >>> Tarea_Colision
+[ 3.2801] --- Tarea_Colisionltitud
+[ 3.3165] %L(1): off
+[ 3.3278] --- Tarea_Altitud 0
+[ 3.3471] ..# Roll:  36
+[ 3.3632] ..# Distance:  5555
+[ 3.3824] ..# MSSG: Alabeo superior a 3
+[ 3.4029] >>> Tarea_Velocidad
+[ 3.4216] %L(2): off
+[ 3.4329] --- Tarea_Ve
+[ 3.4447] >>> Tarea_Altitud
+[ 3.4775] %L(1): off
+[ 3.4889] --- Tarea_Altitudlocid
+[ 3.5057] >>> Tarea_Colision
+[ 3.5299] --- Tarea_Colisionad5 grados
+[ 3.5537] --- Tarea_Display
+[ 3.6441] >>> Tarea_Altitud
+[ 3.6769] %L(1): off
+[ 3.6883] --- Tarea_Altitud
+[ 3.7026] >>> Tarea_Velocidad
+[ 3.7213] %L(2): off
+[ 3.7327] --- Tarea_Velocidad
+[ 3.7555] >>> Tarea_Colision
+[ 3.7796] --- Tarea_Colision
+[ 3.8441] >>> Tarea_Altitud
+[ 3.8769] %L(1): off
+[ 3.8882] --- Tarea_Altitud
+[ 4.
+[ 4.0
+[ 4.0059] >>> Tarea_Colision
+[ 4.0301] --- Tarea_Colision
+[ 4.0449] >>> Tarea_Altitud
+[ 4.0778] %L(1): off
+[ 4.0891] --- Tarea_Altitud029] >>> Tarea_Velocidad
+[ 4.1191] %L(2): off
+[ 4.1304] --- Tarea_Velocidad0003] >>> Tarea_Display
+[ 4.1575] ..# Altitude:  8000
+[ 4.1768] ..# Pilot_Power:  500
+[ 4.1970] ..# Speed:  700
+[ 4.2142] ..# Joystick:  0 70
+[ 4.2334] ..# Pitch: 
+[ 4.2446] >>> Tarea_A
+[ 4.2559] >>> Tarea_Colision
+[ 4.2801] --- Tarea_Colisionltitud
+[ 4.3166] %L(1): off
+[ 4.3280] --- Tarea_Altitud
+[ 4.3423] >>> Tarea_Velocidad
+[ 4.3610] %L(2): off
+[ 4.3724] --- Tarea_Velocidad 0
+[ 4.3926] ..# Roll:  45
+[ 4.4088] ..# Distance:  5555
+[ 4.4280] ..# MSSG: Alabeo super
+[ 4.4449] >>> Tarea_Altitud
+[ 4.4777] %L(1): off
+[ 4.4891] --- Tarea_Altitudior a
+[ 4.5059] >>> Tarea_Colision
+[ 4.5301] --- Tarea_Colision 35 grados
+[ 4.5539] --- Tarea_Display
+[ 4.6026] >>> Tarea_Velocidad
+[ 4.6213] %L(2): off
+[ 4.6326] --- Tarea_Ve
+[ 4.6444] >>> Tarea_Altitud
+[ 4.6772] %L(1): off
+[ 4.6886] --- Tarea_Altitudlocidad
+[ 4.7555] >>> Tarea_Colision
+[ 4.7796] --- Tarea_Colision
+[ 4.8441] >>> Tarea_Altitud
+[ 4.8769] %L(1): off
+[ 4.8883] --- Tarea_Altitud
+[ 4.9026] >>> Tarea_Velocidad
+[ 4.9213] %L(2): off
+[ 4.9327] --- Tarea_Velocidad
+[ 5.0003] 
+[ 5.0059] >>> Tarea_Colision
+[ 5.0301] --- Tarea_Colision
+[ 5.0449] >>> Tarea_Altitud
+[ 5.0778] %L(1): off
+[ 5.0891] --- Tarea_Altitud>>> Tarea_Display
+[ 5.1121] ..# Altitude:  8000
+[ 5.1314] ..# Pilot_Power:  500
+[ 5.1516] ..# Speed:  700
+[ 5.1688] ..# Joystick:  0 70
+[ 5.1880] ..# Pitch:  0
+[ 5.2026] >>> Tarea_Velocidad
+[ 5.2213] %L(2): off
+[ 5.2327] --- Tarea_Ve
+[ 5.2444] >>> Tarea_A
+[ 5.2557] >>> Tarea_Colision
+[ 5.2798] --- Tarea_Colisionltitud
+[ 5.3162] %L(1): off
+[ 5.3276] --- Tarea_Altitudlocidad
+[ 5.3465] ..# Roll:  45
+[ 5.3626] ..# Distance:  5555
+[ 5.3818] ..# MSSG: Alabeo superior a 35 grados
+[ 5.4102] --- Tarea_Display
+[ 5.4441] >>> Tarea_Altitud
+[ 5.4770] %L(1): off
+[ 5.4883] --- Tarea_Altitud
+[ 5.5
+[ 5.5057] >>> Tarea_Colision
+[ 5.5299] --- Tarea_Colision026] >>> Tarea_Velocidad
+[ 5.5603] %L(2): off
+[ 5.5717] --- Tarea_Velocidad
+[ 5.6441] >>> Tarea_Altitud
+[ 5.6769] %L(1): off
+[ 5.6883] --- Tarea_Altitud
+[ 5.7555] >>> Tarea_Colision
+[ 5.7796] --- Tarea_Colision
+[ 5.8026] >>> Tarea_Velocidad
+[ 5.8213] %L(2): off
+[ 5.8326] --- Tarea_Ve
+[ 5.8444] >>> Tarea_Altitud
+[ 5.8772] %L(1): off
+[ 5.8886] --- Tarea_Altitudlocidad
+[ 6.0003] 
+[ 6.0059] >>> Tarea_Colision
+[ 6.0301] --- Tarea_Colision
+[ 6.0449] >>> Tarea_Altitud
+[ 6.0778] %L(1): off
+[ 6.0891] --- Tarea_Altitud
+[ 6.1034] >>> Tarea_Velocidad
+[ 6.1222] %L(2): off
+[ 6.1335] --- Tarea_Velocidad>>> Tarea_Display
+[ 6.1575] ..# Altitude:  8000
+[ 6.1768] ..# Pilot_Power:  500
+[ 6.1970] ..# Speed:  600
+[ 6.2142] ..# Joystick:  3-3
+[ 6.2329] ..# Pitch:  
+[ 6.2446] >>> Tarea_A
+[ 6.2559] >>> Tarea_Colision
+[ 6.2801] --- Tarea_Colisionltitud
+[ 6.3165] %L(1): off
+[ 6.3278] --- Tarea_Altitud0
+[ 6.3465] ..# Roll:  0
+[ 6.3622] ..# Distance:  5555
+[ 6.3814] --- Tarea_Display
+[ 6.4026] >>> Tarea_Velocidad
+[ 6.4213] %L(2): off
+[ 6.4326] --- Tarea_Ve
+[ 6.4444] >>> Tarea_Altitud
+[ 6.4772] %L(1): off
+[ 6.4886] --- Tarea_Altitudlocida
+[ 6.5060] >>> Tarea_Colision
+[ 6.5301] --- Tarea_Colisiond
+[ 6.6441] >>> Tarea_Altitud
+[ 6.6769] %L(1): off
+[ 6.6883] --- Tarea_Altitud
+[ 6.7026] >>> Tarea_Velocidad
+[ 6.7213] %L(2): off
+[ 6.7327] --- Tarea_Velocidad
+[ 6.7555] >>> Tarea_Colision
+[ 6.7796] --- Tarea_Colision
+[ 6.8441] >>> Tarea_Altitud
+[ 6.8769] %L(1): off
+[ 6.8882] --- Tarea_Altitud
+[ 7.
+[ 7.0
+[ 7.0059] >>> Tarea_Colision
+[ 7.0301] --- Tarea_Colision
+[ 7.0449] >>> Tarea_Altitud
+[ 7.0778] %L(1): off
+[ 7.0891] --- Tarea_Altitud029] >>> Tarea_Velocidad
+[ 7.1191] %L(2): off
+[ 7.1304] --- Tarea_Velocidad0003] >>> Tarea_Display
+[ 7.1575] ..# Altitude:  8000
+[ 7.1768] ..# Pilot_Power:  500
+[ 7.1970] ..# Speed:  600
+[ 7.2142] ..# Joystick:  3-3
+[ 7.2329] ..# Pitch:  
+[ 7.2446] >>> Tarea_A
+[ 7.2559] >>> Tarea_Colision
+[ 7.2801] --- Tarea_Colisionltitud
+[ 7.3166] %L(1): off
+[ 7.3280] --- Tarea_Altitud
+[ 7.3423] >>> Tarea_Velocidad
+[ 7.3610] %L(2): off
+[ 7.3724] --- Tarea_Velocidad0
+[ 7.3921] ..# Roll:  0
+[ 7.4078] ..# Distance:  5555
+[ 7.4270] --- Tarea_Display
+[ 7.4441] >>> Tarea_Altitud
+[ 7.4770] %L(1): off
+[ 7.4883] --- Tarea_Altitud
+[ 7.5055] >>> Tarea_Colision
+[ 7.5296] --- Tarea_Colision
+[ 7.6026] >>> Tarea_Velocidad
+[ 7.6213] %L(2): off
+[ 7.6326] --- Tarea_Ve
+[ 7.6444] >>> Tarea_Altitud
+[ 7.6772] %L(1): off
+[ 7.6886] --- Tarea_Altitudlocidad
+[ 7.7555] >>> Tarea_Colision
+[ 7.7796] --- Tarea_Colision
+[ 7.8441] >>> Tarea_Altitud
+[ 7.8769] %L(1): off
+[ 7.8883] --- Tarea_Altitud
+[ 7.9026] >>> Tarea_Velocidad
+[ 7.9213] %L(2): off
+[ 7.9327] --- Tarea_Velocidad
+[ 8.0003] 
+[ 8.0059] >>> Tarea_Colision
+[ 8.0301] --- Tarea_Colision
+[ 8.0449] >>> Tarea_Altitud
+[ 8.0832] %L(1): off
+[ 8.0946] --- Tarea_Altitud>>> Tarea_Display
+[ 8.1176] ..# Altitude:  8060
+[ 8.1368] ..# Pilot_Power:  500
+[ 8.1571] ..# Speed:  600
+[ 8.1742] ..# Joystick:  40 0
+[ 8.1934] ..# Pitc
+[ 8.2031] >>> Tarea_Velocidad
+[ 8.2219] %L(2): off
+[ 8.2332] --- Tarea_V
+[ 8.2445] >>> Tarea_A
+[ 8.2557] >>> Tarea_Colision
+[ 8.2799] --- Tarea_Colisionltitud
+[ 8.3218] %L(1): off
+[ 8.3331] --- Tarea_Altitudelocidadh:  30
+[ 8.3585] ..# Roll:  0
+[ 8.3741] ..# Distance:  5555
+[ 8.3933] --- Tarea_Display
+[ 8.4441] >>> Tarea_Altitud
+[ 8.4824] %L(1): off
+[ 8.4938] --- Tarea_Al
+[ 8.5055] >>> Tarea_Colision
+[ 8.5297] --- Tarea_Colisiotitud
+[ 8.5466] >>> Tarea_Velocidad
+[ 8.5653] %L(2): off
+[ 8.5766] --- Tarea_Velocidad
+[ 8.6441] >>> Tarea_Altitud
+[ 8.6824] %L(1): off
+[ 8.6938] --- Tarea_Altitud
+[ 8.7555] >>> Tarea_Colision
+[ 8.7796] --- Tarea_Colision
+[ 8.8026] >>> Tarea_Velocidad
+[ 8.8213] %L(2): off
+[ 8.8326] --- Tarea_Ve
+[ 8.8444] >>> Tarea_Altitud
+[ 8.8827] %L(1): off
+[ 8.8940] --- Tarea_Altitudlocidad
+[ 9.0003] 
+[ 9.0059] >>> Tarea_Colision
+[ 9.0301] --- Tarea_Colision
+[ 9.0449] >>> Tarea_Altitud
+[ 9.0832] %L(1): off
+[ 9.0946] --- Tarea_Altitud
+[ 9.1089] >>> Tarea_Velocidad
+[ 9.1276] %L(2): off
+[ 9.1390] --- Tarea_Velocidad>>> Tarea_Display
+[ 9.1630] ..# Altitude:  8360
+[ 9.1823] ..# Pilot_Power:  500
+[ 9.2025] ..# Speed:  750
+[ 9.2196] ..# Joystick:  40 0
+[ 9.2389] 
+[ 9.2445] >>> Tarea_A
+[ 9.2557] >>> Tarea_Colision
+[ 9.2799] --- Tarea_Colisionltitud
+[ 9.3218] %L(1): off
+[ 9.3331] --- Tarea_Altitud..# Pitch:  30
+[ 9.3585] ..# Roll:  0
+[ 9.3741] ..# Distance:  5555
+[ 9.3933] --- Tare
+[ 9.4030] >>> Tarea_Velocidad
+[ 9.4217] %L(2): off
+[ 9.4331] --- Tarea_Ve
+[ 9.4448] >>> Tarea_Altitud
+[ 9.4831] %L(1): off
+[ 9.4945] --- Tarea_A
+[ 9.5057] >>> Tarea_Colision
+[ 9.5299] --- Tarea_Colisionltitudlocidada_Display
+[ 9.6441] >>> Tarea_Altitud
+[ 9.6824] %L(1): off
+[ 9.6938] --- Tarea_Altitud
+[ 9.7081] >>> Tarea_Velocidad
+[ 9.7268] %L(2): off
+[ 9.7382] --- Tarea_Velocidad
+[ 9.7555] >>> Tarea_Colision
+[ 9.7796] --- Tarea_Colision
+[ 9.8441] >>> Tarea_Altitud
+[ 9.8823] %L(1): off
+[ 9.8937] --- Tarea_Altitud
+[ 10
+[ 10.
+[ 10.005] >>> Tarea_Colision
+[ 10.030] --- Tarea_Colision
+[ 10.044] >>> Tarea_Altitud
+[ 10.083] %L(1): off
+[ 10.094] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 10.124] %Light(2): ON
+[ 10.137] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 10.164] ..# Altitude:  8640
+[ 10.183] ..# Pilot_Power:  900
+[ 10.204] ..# Speed:  1000
+[ 10.221] ..# Joystick:  20 0
+[ 10.2
+[ 10.244] >>> Tarea_A
+[ 10.255] >>> Tarea_Colision
+[ 10.279] --- Tarea_Colisionltitud
+[ 10.322] %L(1): off
+[ 10.333] --- Tarea_Altitud
+[ 10.347] >>> Tarea_Velocidad
+[ 10.366] %Light(2): ON
+[ 10.379] --- Tarea_Velocidad40] ..# Pitch:  20
+[ 10.407] ..# Roll:  0
+[ 10.423] ..# Distance:  5555
+[ 1
+[ 10.444] >>> Tarea_Altitud
+[ 10.482] %L(1): off
+[ 10.494] --- Tarea_Al
+[ 10.505] >>> Tarea_Colision
+[ 10.530] --- Tarea_Colisiontitud0.442] ..# MSSG: Velocidad limitada
+[ 10.569] --- Tarea_Display
+[ 10.602] >>> Tarea_Velocidad
+[ 10.621] %Light(2): ON
+[ 10.634] --- Tarea
+[ 10.644] >>> Tarea_Altitud
+[ 10.682] %L(1): off
+[ 10.694] --- Tarea_Altitud_Velocidad
+[ 10.755] >>> Tarea_Colision
+[ 10.779] --- Tarea_Colision
+[ 10.844] >>> Tarea_Altitud
+[ 10.882] %L(1): off
+[ 10.893] --- Tarea_Altitud
+[ 10.908] >>> Tarea_Velocidad
+[ 10.926] %Light(2): ON
+[ 10.939] --- Tarea_Velocidad
+[ 11.000] 
+[ 11.005] >>> Tarea_Colision
+[ 11.030] --- Tarea_Colision
+[ 11.044] >>> Tarea_Altitud
+[ 11.083] %L(1): off
+[ 11.094] --- Tarea_Altitud>>> Tarea_Display
+[ 11.117] ..# Altitude:  8840
+[ 11.136] ..# Pilot_Power:  900
+[ 11.157] ..# Speed:  1000
+[ 11.174] ..# Joystick:  20 0
+[ 11.194] ..# Pit
+[ 11.203] >>> Tarea_Velocidad
+[ 11.221] %Light(2): ON
+[ 11.234] --- Tare
+[ 11.244] >>> Tarea_A
+[ 11.255] >>> Tarea_Colision
+[ 11.279] --- Tarea_Colisionltitud
+[ 11.321] %L(1): off
+[ 11.333] --- Tarea_Altituda_Velocidadch:  20
+[ 11.360] ..# Roll:  0
+[ 11.376] ..# Distance:  5555
+[ 11.395] ..# MSSG: Velocidad limitada
+[ 11.419] --- Tarea_Display
+[ 11.444] >>> Tarea_Altitud
+[ 11.482] %L(1): off
+[ 11.493] --- Tarea_Al
+[ 11.505] >>> Tarea_Colision
+[ 11.529] --- Tarea_Colisiontitud
+[ 11.547] >>> Tarea_Velocidad
+[ 11.565] %Light(2): ON
+[ 11.578] --- Tarea_Velocidad
+[ 11.644] >>> Tarea_Altitud
+[ 11.682] %L(1): off
+[ 11.693] --- Tarea_Altitud
+[ 11.755] >>> Tarea_Colision
+[ 11.779] --- Tarea_Colision
+[ 11.802] >>> Tarea_Velocidad
+[ 11.821] %Light(2): ON
+[ 11.834] --- Tarea
+[ 11.844] >>> Tarea_Altitud
+[ 11.882] %L(1): off
+[ 11.894] --- Tarea_Altitud_Velocidad
+[ 12.000] 
+[ 12.005] >>> Tarea_Colision
+[ 12.030] --- Tarea_Colision
+[ 12.044] >>> Tarea_Altitud
+[ 12.083] %L(1): off
+[ 12.094] --- Tarea_Altitud
+[ 12.108] >>> Tarea_Velocidad
+[ 12.127] %L(2): off
+[ 12.139] --- Tarea_Velocidad>>> Tarea_Display
+[ 12.163] ..# Altitude:  9060
+[ 12.182] ..# Pilot_Power:  200
+[ 12.202] ..# Speed:  390
+[ 12.219] ..# Joystick:  40 0
+[ 12.238] 
+[ 12.244] >>> Tarea_A
+[ 12.255] >>> Tarea_Colision
+[ 12.279] --- Tarea_Colisionltitud
+[ 12.321] %L(1): off
+[ 12.333] --- Tarea_Altitud..# Pitch:  30
+[ 12.358] ..# Roll:  0
+[ 12.374] ..# Distance:  5555
+[ 12.393] --- Tare
+[ 12.403] >>> Tarea_Velocidad
+[ 12.421] %L(2): off
+[ 12.433] --- Tarea_Ve
+[ 12.444] >>> Tarea_Altitud
+[ 12.483] %L(1): off
+[ 12.494] --- Tarea_A
+[ 12.505] >>> Tarea_Colision
+[ 12.529] --- Tarea_Colisionltitudlocidada_Display
+[ 12.644] >>> Tarea_Altitud
+[ 12.682] %L(1): off
+[ 12.693] --- Tarea_Altitud
+[ 12.708] >>> Tarea_Velocidad
+[ 12.726] %L(2): off
+[ 12.738] --- Tarea_Velocidad
+[ 12.755] >>> Tarea_Colision
+[ 12.779] --- Tarea_Colision
+[ 12.844] >>> Tarea_Altitud
+[ 12.882] %L(1): off
+[ 12.893] --- Tarea_Altitud
+[ 13
+[ 13.
+[ 13.005] >>> Tarea_Colision
+[ 13.030] --- Tarea_Colision
+[ 13.044] >>> Tarea_Altitud
+[ 13.083] %L(1): off
+[ 13.094] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 13.124] %L(2): off
+[ 13.135] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 13.163] ..# Altitude:  9360
+[ 13.182] ..# Pilot_Power:  200
+[ 13.202] ..# Speed:  390
+[ 13.219] ..# Joystick:  40 0
+[ 13.238] 
+[ 13.244] >>> Tarea_A
+[ 13.255] >>> Tarea_Colision
+[ 13.279] --- Tarea_Colisionltitud
+[ 13.322] %L(1): off
+[ 13.333] --- Tarea_Altitud
+[ 13.347] >>> Tarea_Velocidad
+[ 13.366] %L(2): off
+[ 13.377] --- Tarea_Velocidad..# Pitch:  30
+[ 13.404] ..# Roll:  0
+[ 13.419] ..# Distance:  5555
+[ 13.438] 
+[ 13.444] >>> Tarea_Altitud
+[ 13.482] %L(1): off
+[ 13.494] --- Tarea_Al
+[ 13.506] >>> Tarea_Colision
+[ 13.530] --- Tarea_Colisiontitud--- Tarea_Display
+[ 13.602] >>> Tarea_Velocidad
+[ 13.621] %L(2): off
+[ 13.632] --- Tarea_Ve
+[ 13.644] >>> Tarea_Altitud
+[ 13.682] %Light(1): ON
+[ 13.695] --- Tarea_Altitudlocidad
+[ 13.755] >>> Tarea_Colision
+[ 13.779] --- Tarea_Colision
+[ 13.844] >>> Tarea_Altitud
+[ 13.882] %Light(1): ON
+[ 13.895] --- Tarea_Altitud
+[ 13.909] >>> Tarea_Velocidad
+[ 13.928] %L(2): off
+[ 13.939] --- Tarea_Velocidad
+[ 14.000] 
+[ 14.005] >>> Tarea_Colision
+[ 14.030] --- Tarea_Colision
+[ 14.044] >>> Tarea_Altitud
+[ 14.083] %Light(1): ON
+[ 14.096] --- Tarea_Altitud>>> Tarea_Display
+[ 14.119] ..# Altitude:  9660
+[ 14.138] ..# Pilot_Power:  200
+[ 14.158] ..# Speed:  390
+[ 14.175] ..# Joystick:  81 0
+[ 14.195] ..# P
+[ 14.203] >>> Tarea_Velocidad
+[ 14.221] %L(2): off
+[ 14.233] --- Tarea_V
+[ 14.244] >>> Tarea_A
+[ 14.255] >>> Tarea_Colision
+[ 14.279] --- Tarea_Colisionltitud
+[ 14.321] %Light(1): ON
+[ 14.334] --- Tarea_Altitudelocidaditch:  30
+[ 14.361] ..# Roll:  0
+[ 14.377] ..# Distance:  5555
+[ 14.396] ..# MSSG: Altitud superior a 9500 m
+[ 14.423] --- Tarea_Display
+[ 14.444] >>> Tarea_Altitud
+[ 14.482] %Light(1): ON
+[ 14.495] --- Tarea
+[ 14.505] >>> Tarea_Colision
+[ 14.529] --- Tarea_Colisio_Altitud
+[ 14.548] >>> Tarea_Velocidad
+[ 14.566] %L(2): off
+[ 14.578] --- Tarea_Velocidad
+[ 14.644] >>> Tarea_Altitud
+[ 14.682] %Light(1): ON
+[ 14.695] --- Tarea_Altitud
+[ 14.755] >>> Tarea_Colision
+[ 14.779] --- Tarea_Colision
+[ 14.802] >>> Tarea_Velocidad
+[ 14.821] %L(2): off
+[ 14.832] --- Tarea_Ve
+[ 14.844] >>> Tarea_Altitud
+[ 14.882] %Light(1): ON
+[ 14.895] --- Tarea_Altitudlocidad
+[ 15.000] 
+[ 15.005] >>> Tarea_Colision
+[ 15.030] --- Tarea_Colision
+[ 15.044] >>> Tarea_Altitud
+[ 15.083] %Light(1): ON
+[ 15.096] --- Tarea_Altitud
+[ 15.110] >>> Tarea_Velocidad
+[ 15.129] %L(2): off
+[ 15.140] --- Tarea_Velocidad>>> Tarea_Display
+[ 15.164] ..# Altitude:  9960
+[ 15.183] ..# Pilot_Power:  600
+[ 15.204] ..# Speed:  870
+[ 15.221] ..# Joystick:  81 0
+[ 15.24
+[ 15.244] >>> Tarea_A
+[ 15.255] >>> Tarea_Colision
+[ 15.279] --- Tarea_Colisionltitud
+[ 15.321] %Light(1): ON
+[ 15.334] --- Tarea_Altitud0] ..# Pitch:  30
+[ 15.361] ..# Roll:  0
+[ 15.377] ..# Distance:  5555
+[ 15.396] ..
+[ 15.403] >>> Tarea_Velocidad
+[ 15.421] %L(2): off
+[ 15.433] --- Tarea_Ve
+[ 15.444] >>> Tarea_Altitud
+[ 15.477] %Light(1): ON
+[ 15.490] --- Tarea_Altitudlo
+[ 15.505] >>> Tarea_Colision
+[ 15.530] --- Tarea_Colisioncidad# MSSG: Altitud superior a 9500 m
+[ 15.568] --- Tarea_Display
+[ 15.644] >>> Tarea_Altitud
+[ 15.676] %Light(1): ON
+[ 15.689] --- Tarea_Altitud
+[ 15.704] >>> Tarea_Velocidad
+[ 15.722] %L(2): off
+[ 15.734] --- Tarea_Velocidad
+[ 15.755] >>> Tarea_Colision
+[ 15.779] --- Tarea_Colision
+[ 15.844] >>> Tarea_Altitud
+[ 15.876] %Light(1): ON
+[ 15.889] --- Tarea_Altitud
+[ 16
+[ 16.
+[ 16.005] >>> Tarea_Colision
+[ 16.029] %BEEEEEEEEEEP 4
+[ 16.044] --- Tarea_Colision
+[ 16.058] >>> Tarea_Altitud
+[ 16.091] %Light(1): ON
+[ 16.104] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 16.134] %L(2): off
+[ 16.145] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 16.173] ..# Altitude:  10020
+[ 16.192] ..# Pilot_Power:  600
+[ 16.213] ..# Speed:  720
+[ 16.230] ..# Joystick:  81
+[ 16.244] >>> Tarea_A
+[ 16.255] >>> Tarea_Colision
+[ 16.279] %BEEEEEEEEEEP 4
+[ 16.293] --- Tarea_Colisionltitud
+[ 16.330] %Light(1): ON
+[ 16.343] --- Tarea_Altitud
+[ 16.357] >>> Tarea_Velocidad
+[ 16.376] %L(2): off
+[ 16.387] --- Tarea_Velocidad 0
+[ 16.407] ..# Pitch:  0
+[ 16.423] ..# Roll:  0
+[ 16.439]
+[ 16.444] >>> Tarea_Altitud
+[ 16.477] %Light(1): ON
+[ 16.490] --- Tarea_Altitud .
+[ 16.505] >>> Tarea_Colision
+[ 16.529] %BEEEEEEEEEEP 4
+[ 16.543] --- Tarea_Colision.# Distance:  1500
+[ 16.571] ..# MSSG: Altitud superior a 9500 m
+[ 16.59
+[ 16.603] >>> Tarea_Velocidad
+[ 16.621] %L(2): off
+[ 16.633] --- Tarea_V
+[ 16.644] >>> Tarea_Altitud
+[ 16.677] %Light(1): ON
+[ 16.690] --- Tarea_Altitudelocidad9] ..# MSSG: Peligro de colision con obstaculo
+[ 16.736] --- Tarea_Display
+[ 16.755] >>> Tarea_Colision
+[ 16.779] %BEEEEEEEEEEP 4
+[ 16.793] --- Tarea_Colision
+[ 16.844] >>> Tarea_Altitud
+[ 16.876] %Light(1): ON
+[ 16.889] --- Tarea_Altitud
+[ 16.904] >>> Tarea_Velocidad
+[ 16.922] %L(2): off
+[ 16.934] --- Tarea_Velocidad
+[ 17.000] 
+[ 17.005] >>> Tarea_Colision
+[ 17.029] %BEEEEEEEEEEP 4
+[ 17.044] --- Tarea_Colision
+[ 17.059] >>> Tarea_Altitud
+[ 17.091] %Light(1): ON
+[ 17.104] --- Tarea_Altitud>>> Tarea_Display
+[ 17.127] ..# Altitude:  10020
+[ 17.147] ..# Pilot_Power:  600
+[ 17.167] ..# Speed:  720
+[ 17.184] ..# Joystick:  81 0
+[ 17.202] >>> Tarea_Velocidad
+[ 17.221] %L(2): off
+[ 17.232] --- Tarea_Ve
+[ 17.244] >>> Tarea_A
+[ 17.255] >>> Tarea_Colision
+[ 17.279] %BEEEEEEEEEEP 4
+[ 17.293] --- Tarea_Colisionltitud
+[ 17.330] %Light(1): ON
+[ 17.343] --- Tarea_Altitudlocidad
+[ 17.361] ..# Pitch:  0
+[ 17.378] ..# Roll:  0
+[ 17.393] ..# Distance:  1500
+[ 17.412] ..# MSSG: Altitud superior a 9500 m
+[ 17.440
+[ 17.444] >>> Tarea_Altitud
+[ 17.477] %Light(1): ON
+[ 17.490] --- Tarea_Altitud
+[
+[ 17.505] >>> Tarea_Colision
+[ 17.529] %BEEEEEEEEEEP 4
+[ 17.543] --- Tarea_Colision 17.504] >>> Tarea_Velocidad
+[ 17.576] %L(2): off
+[ 17.587] --- Tarea_Velocidad] ..# MSSG: Peligro de colision con obstaculo
+[ 17.630] --- Tarea_Display
+[ 17.644] >>> Tarea_Altitud
+[ 17.677] %Light(1): ON
+[ 17.690] --- Tarea_Altitud
+[ 17.755] >>> Tarea_Colision
+[ 17.779] %BEEEEEEEEEEP 4
+[ 17.793] --- Tarea_Colision
+[ 17.808] >>> Tarea_Velocidad
+[ 17.827] %L(2): off
+[ 17.838] -
+[ 17.844] >>> Tarea_Altitud
+[ 17.877] %Light(1): ON
+[ 17.890] --- Tarea_Altitud-- Tarea_Velocidad
+[ 18.000] 
+[ 18.005] >>> Tarea_Colision
+[ 18.030]  Desvio: respuesta (s)  0.024842700
+[ 18.058] %BEEEEEEEEEEP 4
+[ 18.073] --- Tarea_Colision
+[ 18.087] >>> Tarea_Altitud
+[ 18.115] %Light(1): ON
+[ 18.128] --- Tarea_Altitud
+[ 18.142] >>> Tarea_Velocidad
+[ 18.161] %Light(2): ON
+[ 18.174] --- Tarea_Velocidad>>> Tarea_Display
+[ 18.198] ..# Altitude:  10020
+[ 18.217] ..# Pilot_Power:  0
+[ 18.237] ..# 
+[ 18.244] >>> Tarea_A
+[ 18.256] >>> Tarea_Colision
+[ 18.280] %BEEEEEEEEEEP 4
+[ 18.294] --- Tarea_Colisionltitud
+[ 18.325] %Light(1): ON
+[ 18.338] --- Tarea_AltitudSpeed:  300
+[ 18.362] ..# Joystick:  0 0
+[ 18.380] ..# Pitch:  0
+[ 18.397] .
+[ 18.403] >>> Tarea_Velocidad
+[ 18.421] %Light(2): ON
+[ 18.434] --- Tare
+[ 18.444] >>> Tarea_Altitud
+[ 18.471] %Light(1): ON
+[ 18.484] --- Tarea_Altituda_Velocidad.# 
+[ 18.506] >>> Tarea_Colision
+[ 18.530] %BEEEEEEEEEEP 4
+[ 18.544] --- Tarea_ColisionRoll:  45
+[ 18.567] ..# Distance:  300
+[ 18.586] ..# MSSG: Alabeo superior a 35 grados
+[ 18.615] ..# MSSG: Altitud superior a 9500 m
+[ 1
+[ 18.644] >>> Tarea_Altitud
+[ 18.671] %Light(1): ON
+[ 18.684] --- Tarea_Altitud8.642] .
+[ 18.703] >>> Tarea_Velocidad
+[ 18.721] %Light(2): ON
+[ 18.734] --- Tarea_Velocidad.# MSSG: Ve
+[ 18.755] >>> Tarea_Colision
+[ 18.779] %BEEEEEEEEEEP 4
+[ 18.794] --- Tarea_Colisionlocidad limitada
+[ 18.821] ..# MSSG: Peligro de colision con o
+[ 18.844] >>> Tarea_Altitud
+[ 18.871] %Light(1): ON
+[ 18.884] --- Tarea_Altitudbstaculo
+[ 18.907] ..# MSSG: Maniobra de desvio en curso
+[ 18.935] --- Tarea_Display
+[ 19
+[ 19.
+[ 19.005] >>> Tarea_Colision
+[ 19.030] %BEEEEEEEEEEP 4
+[ 19.044] --- Tarea_Colision
+[ 19.059] >>> Tarea_Altitud
+[ 19.086] %Light(1): ON
+[ 19.099] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 19.129] %Light(2): ON
+[ 19.142] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 19.169] ..# Altitude:  10020
+[ 19.189] ..# Pilot_Power:  0
+[ 19.208] ..# Speed:  300
+[ 19.225] ..# Joystick:  0 0
+[ 19.244] >>> Tarea_Al
+[ 19.255] >>> Tarea_Colision
+[ 19.280] %BEEEEEEEEEEP 4
+[ 19.294] --- Tarea_Colisiontitud
+[ 19.324] %Light(1): ON
+[ 19.337] --- Tarea_Altitud
+[ 19.352] >>> Tarea_Velocidad
+[ 19.370] %Light(2): ON
+[ 19.383] --- Tarea_Velocidad
+[ 19.399] ..# Pitch:  0
+[ 19.415] ..# Roll:  45
+[ 19.431] ..# Distance:  
+[ 19.444] >>> Tarea_Altitud
+[ 19.471] %Light(1): ON
+[ 19.484] --- Tarea_Altitud300
+[
+[ 19.505] >>> Tarea_Colision
+[ 19.529] %BEEEEEEEEEEP 4
+[ 19.544] --- Tarea_Colision 19.504] ..# MSSG: Alabeo superior a 35 grados
+[ 19.586] ..# MSSG: Altitud supe
+[ 19.603] >>> Tarea_Velocidad
+[ 19.622] %Light(2): ON
+[ 19.634] --- Tare
+[ 19.644] >>> Tarea_Altitud
+[ 19.671] %Light(1): ON
+[ 19.684] --- Tarea_Altituda_Velocidadrior a 9500 m
+[ 19.715] ..# MSSG: Velocidad limitada
+[ 19.739] ..# MSSG: Peligro de c
+[ 19.755] >>> Tarea_Colision
+[ 19.780] %BEEEEEEEEEEP 4
+[ 19.794] --- Tarea_Colisionolision con obstaculo
+[ 19.824] ..# MSSG: Maniobra de desvio 
+[ 19.844] >>> Tarea_Altitud
+[ 19.871] %Light(1): ON
+[ 19.884] --- Tarea_Altituden curso
+[ 19.902] >>> Tarea_Velocidad
+[ 19.921] %Light(2): ON
+[ 19.934] --- Tarea_Velocidad
+[ 19.953] --- Tarea_Display
+[ 20.000] 
+[ 20.005] >>> Tarea_Colision
+[ 20.030] --- Tarea_Colision
+[ 20.045] >>> Tarea_Altitud
+[ 20.072] %Light(1): ON
+[ 20.085] --- Tarea_Altitud>>> Tarea_Display
+[ 20.108] ..# Altitude:  10020
+[ 20.128] ..# Pilot_Power:  0
+[ 20.147] ..# Speed:  300
+[ 20.164] ..# Joystick:  0 0
+[ 20.183] ..# Pitch:  0
+[ 20.1
+[ 20.203] >>> Tarea_Velocidad
+[ 20.221] %L(2): off
+[ 20.233] --- Tarea_Ve
+[ 20.244] >>> Tarea_
+[ 20.255] >>> Tarea_Colision
+[ 20.280] --- Tarea_ColisionAltitud
+[ 20.311] %Light(1): ON
+[ 20.324] --- Tarea_Altitudlocidad99] ..# Roll:  45
+[ 20.354] ..# Distance:  5555
+[ 20.374] ..# MSSG: Alabeo superior a 35 grados
+[ 20.402] ..# MSSG: Altitud superior a 9500 m
+[ 20.429] ..# MSSG: Velocida
+[ 20.444] >>> Tarea_Altitud
+[ 20.471] %Light(1): ON
+[ 20.484] --- Tarea_Altitudd limita
+[ 20
+[ 20.505] >>> Tarea_Colision
+[ 20.530] --- Tarea_Colision.503] >>> Tarea_Velocidad
+[ 20.561] %L(2): off
+[ 20.572] --- Tarea_Velocidadda
+[ 20.592] ..# MSSG: Maniobra de desvio en curso
+[ 20.621] --- Tarea_Display
+[ 20.644] >>> Tarea_Altitud
+[ 20.671] %Light(1): ON
+[ 20.684] --- Tarea_Altitud
+[ 20.755] >>> Tarea_Colision
+[ 20.780] --- Tarea_Colision
+[ 20.802] >>> Tarea_Velocidad
+[ 20.821] %L(2): off
+[ 20.832] --- Tarea_Ve
+[ 20.844] >>> Tarea_Altitud
+[ 20.871] %Light(1): ON
+[ 20.884] --- Tarea_Altitudlocidad
+[ 21.000] 
+[ 21.005] >>> Tarea_Colision
+[ 21.036] --- Tarea_Colision
+[ 21.050] >>> Tarea_Altitud
+[ 21.083] %Light(1): ON
+[ 21.096] --- Tarea_Altitud
+[ 21.111] >>> Tarea_Velocidad
+[ 21.129] %L(2): off
+[ 21.141] --- Tarea_Velocidad>>> Tarea_Display
+[ 21.165] ..# Altitude:  10020
+[ 21.184] ..# Pilot_Power:  500
+[ 21.205] ..# Speed:  600
+[ 21.222] ..# Joystick:  0 0
+[ 21.2
+[ 21.244] >>> Tarea_A
+[ 21.255] >>> Tarea_Colision
+[ 21.279] --- Tarea_Colisionltitud
+[ 21.316] %Light(1): ON
+[ 21.329] --- Tarea_Altitud40] ..# Pitch:  0
+[ 21.356] ..# Roll:  0
+[ 21.371] ..# Distance:  5555
+[ 21.391] ..# MSSG: Alt
+[ 21.403] >>> Tarea_Velocidad
+[ 21.421] %L(2): off
+[ 21.433] --- Tarea_V
+[ 21.444] >>> Tarea_Altitud
+[ 21.477] %Light(1): ON
+[ 21.490] --- Tarea_Altitudel
+[ 21.505] >>> Tarea_Colision
+[ 21.529] --- Tarea_Colisionocidaditud superior a 9500 m
+[ 21.562] --- Tarea_Display
+[ 21.644] >>> Tarea_Altitud
+[ 21.676] %Light(1): ON
+[ 21.689] --- Tarea_Altitud
+[ 21.704] >>> Tarea_Velocidad
+[ 21.722] %L(2): off
+[ 21.734] --- Tarea_Velocidad
+[ 21.755] >>> Tarea_Colision
+[ 21.779] --- Tarea_Colision
+[ 21.844] >>> Tarea_Altitud
+[ 21.876] %Light(1): ON
+[ 21.889] --- Tarea_Altitud
+[ 22
+[ 22.
+[ 22.005] >>> Tarea_Colision
+[ 22.030] --- Tarea_Colision
+[ 22.044] >>> Tarea_Altitud
+[ 22.077] %Light(1): ON
+[ 22.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 22.120] %L(2): off
+[ 22.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 22.159] ..# Altitude:  10020
+[ 22.178] ..# Pilot_Power:  500
+[ 22.199] ..# Speed:  700
+[ 22.216] ..# Joystick:  0 36
+[ 22.235] ..# Pit
+[ 22.244] >>> Tarea_A
+[ 22.255] >>> Tarea_Colision
+[ 22.280] --- Tarea_Colisionltitud
+[ 22.316] %Light(1): ON
+[ 22.329] --- Tarea_Altitud
+[ 22.343] >>> Tarea_Velocidad
+[ 22.362] %L(2): off
+[ 22.373] --- Tarea_Velocidadch:  0
+[ 22.396] ..# Roll:  36
+[ 22.412] ..# Distance:  5555
+[ 22.431] ..# MSSG: Alabe
+[ 22.444] >>> Tarea_Altitud
+[ 22.477] %Light(1): ON
+[ 22.490] --- Tarea_Altitudo 
+[ 22.505] >>> Tarea_Colision
+[ 22.530] --- Tarea_Colisionsuperior a 35 grados
+[ 22.559] ..# MSSG: Altitud superior a 9500 m
+[ 22.586] --- Tarea_Display
+[ 22.602] >>> Tarea_Velocidad
+[ 22.621] %L(2): off
+[ 22.632] --- Tarea_Ve
+[ 22.644] >>> Tarea_Altitud
+[ 22.677] %Light(1): ON
+[ 22.690] --- Tarea_Altitudlocidad
+[ 22.755] >>> Tarea_Colision
+[ 22.779] --- Tarea_Colision
+[ 22.844] >>> Tarea_Altitud
+[ 22.876] %Light(1): ON
+[ 22.889] --- Tarea_Altitud
+[ 22.904] >>> Tarea_Velocidad
+[ 22.922] %L(2): off
+[ 22.934] --- Tarea_Velocidad
+[ 23.000] 
+[ 23.005] >>> Tarea_Colision
+[ 23.030] --- Tarea_Colision
+[ 23.044] >>> Tarea_Altitud
+[ 23.077] %Light(1): ON
+[ 23.090] --- Tarea_Altitud>>> Tarea_Display
+[ 23.113] ..# Altitude:  10020
+[ 23.133] ..# Pilot_Power:  500
+[ 23.153] ..# Speed:  700
+[ 23.170] ..# Joystick:  0 36
+[ 23.190] ..# Pitch:  0
+[ 23.202] >>> Tarea_Velocidad
+[ 23.221] %L(2): off
+[ 23.232] --- Tarea_Ve
+[ 23.244] >>> Tarea_A
+[ 23.255] >>> Tarea_Colision
+[ 23.279] --- Tarea_Colisionltitud
+[ 23.316] %Light(1): ON
+[ 23.329] --- Tarea_Altitudlocidad
+[ 23.350] ..# Roll:  36
+[ 23.366] ..# Distance:  5555
+[ 23.385] ..# MSSG: Alabeo superior a 35 grados
+[ 23.413] ..# MSSG: Altitud superior a 9500 m
+[ 23.4
+[ 23.444] >>> Tarea_Altitud
+[ 23.477] %Light(1): ON
+[ 23.490] --- Tarea_Altitud
+[
+[ 23.505] >>> Tarea_Colision
+[ 23.530] --- Tarea_Colision 23.504] >>> Tarea_Velocidad
+[ 23.562] %L(2): off
+[ 23.573] --- Tarea_Velocidad41] --- Tarea_Display
+[ 23.644] >>> Tarea_Altitud
+[ 23.676] %Light(1): ON
+[ 23.689] --- Tarea_Altitud
+[ 23.755] >>> Tarea_Colision
+[ 23.779] --- Tarea_Colision
+[ 23.802] >>> Tarea_Velocidad
+[ 23.821] %L(2): off
+[ 23.832] --- Tarea_Ve
+[ 23.844] >>> Tarea_Altitud
+[ 23.877] %Light(1): ON
+[ 23.890] --- Tarea_Altitudlocidad
+[ 24.000] 
+[ 24.005] >>> Tarea_Colision
+[ 24.030] --- Tarea_Colision
+[ 24.044] >>> Tarea_Altitud
+[ 24.077] %Light(1): ON
+[ 24.090] --- Tarea_Altitud
+[ 24.105] >>> Tarea_Velocidad
+[ 24.123] %L(2): off
+[ 24.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 24.159] ..# Altitude:  10020
+[ 24.178] ..# Pilot_Power:  500
+[ 24.199] ..# Speed:  700
+[ 24.216] ..# Joystick:  0 70
+[ 24.235] ..# Pit
+[ 24.244] >>> Tarea_A
+[ 24.255] >>> Tarea_Colision
+[ 24.280] --- Tarea_Colisionltitud
+[ 24.316] %Light(1): ON
+[ 24.329] --- Tarea_Altitudch:  0
+[ 24.350] ..# Roll:  45
+[ 24.366] ..# Distance:  5555
+[ 24.386] ..# MSSG: Alabeo super
+[ 24.402] >>> Tarea_Velocidad
+[ 24.421] %L(2): off
+[ 24.432] --- Tarea_Ve
+[ 24.444] >>> Tarea_Altitud
+[ 24.477] %Light(1): ON
+[ 24.490] --- Tarea_Altitudlo
+[ 24.505] >>> Tarea_Colision
+[ 24.529] --- Tarea_Colisioncidadior a 35 grados
+[ 24.558] ..# MSSG: Altitud superior a 9500 m
+[ 24.586] --- Tarea_Display
+[ 24.644] >>> Tarea_Altitud
+[ 24.676] %Light(1): ON
+[ 24.689] --- Tarea_Altitud
+[ 24.704] >>> Tarea_Velocidad
+[ 24.722] %L(2): off
+[ 24.734] --- Tarea_Velocidad
+[ 24.755] >>> Tarea_Colision
+[ 24.779] --- Tarea_Colision
+[ 24.844] >>> Tarea_Altitud
+[ 24.876] %Light(1): ON
+[ 24.889] --- Tarea_Altitud
+[ 25
+[ 25.
+[ 25.005] >>> Tarea_Colision
+[ 25.030] --- Tarea_Colision
+[ 25.044] >>> Tarea_Altitud
+[ 25.077] %Light(1): ON
+[ 25.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 25.120] %L(2): off
+[ 25.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 25.159] ..# Altitude:  10020
+[ 25.178] ..# Pilot_Power:  500
+[ 25.199] ..# Speed:  700
+[ 25.216] ..# Joystick:  0 70
+[ 25.235] ..# Pit
+[ 25.244] >>> Tarea_A
+[ 25.255] >>> Tarea_Colision
+[ 25.280] --- Tarea_Colisionltitud
+[ 25.316] %Light(1): ON
+[ 25.329] --- Tarea_Altitud
+[ 25.343] >>> Tarea_Velocidad
+[ 25.362] %L(2): off
+[ 25.373] --- Tarea_Velocidadch:  0
+[ 25.396] ..# Roll:  45
+[ 25.412] ..# Distance:  5555
+[ 25.431] ..# MSSG: Alabe
+[ 25.444] >>> Tarea_Altitud
+[ 25.477] %Light(1): ON
+[ 25.490] --- Tarea_Altitudo 
+[ 25.505] >>> Tarea_Colision
+[ 25.530] --- Tarea_Colisionsuperior a 35 grados
+[ 25.559] ..# MSSG: Altitud superior a 9500 m
+[ 25.586] --- Tarea_Display
+[ 25.602] >>> Tarea_Velocidad
+[ 25.621] %L(2): off
+[ 25.632] --- Tarea_Ve
+[ 25.644] >>> Tarea_Altitud
+[ 25.677] %Light(1): ON
+[ 25.690] --- Tarea_Altitudlocidad
+[ 25.755] >>> Tarea_Colision
+[ 25.779] --- Tarea_Colision
+[ 25.844] >>> Tarea_Altitud
+[ 25.876] %Light(1): ON
+[ 25.889] --- Tarea_Altitud
+[ 25.904] >>> Tarea_Velocidad
+[ 25.922] %L(2): off
+[ 25.934] --- Tarea_Velocidad
+[ 26.000] 
+[ 26.005] >>> Tarea_Colision
+[ 26.030] --- Tarea_Colision
+[ 26.044] >>> Tarea_Altitud
+[ 26.077] %Light(1): ON
+[ 26.090] --- Tarea_Altitud>>> Tarea_Display
+[ 26.113] ..# Altitude:  10020
+[ 26.133] ..# Pilot_Power:  500
+[ 26.153] ..# Speed:  700
+[ 26.170] ..# Joystick:  3-3
+[ 26.189] ..# Pitch:  0
+[ 26.202] >>> Tarea_Velocidad
+[ 26.221] %L(2): off
+[ 26.232] --- Tarea_Ve
+[ 26.244] >>> Tarea_A
+[ 26.255] >>> Tarea_Colision
+[ 26.279] --- Tarea_Colisionltitud
+[ 26.316] %Light(1): ON
+[ 26.329] --- Tarea_Altitudlocidad
+[ 26.349] ..# Roll:  0
+[ 26.365] ..# Distance:  5555
+[ 26.384] ..# MSSG: Altitud superior a 9500 m
+[ 26.411] --- Tarea_Display
+[ 26.444] >>> Tarea_Altitud
+[ 26.477] %Light(1): ON
+[ 26.489] --- Tarea_Altitud
+[
+[ 26.505] >>> Tarea_Colision
+[ 26.529] --- Tarea_Colision 26.504] >>> Tarea_Velocidad
+[ 26.562] %L(2): off
+[ 26.573] --- Tarea_Velocidad
+[ 26.644] >>> Tarea_Altitud
+[ 26.676] %Light(1): ON
+[ 26.689] --- Tarea_Altitud
+[ 26.755] >>> Tarea_Colision
+[ 26.779] --- Tarea_Colision
+[ 26.802] >>> Tarea_Velocidad
+[ 26.821] %L(2): off
+[ 26.832] --- Tarea_Ve
+[ 26.844] >>> Tarea_Altitud
+[ 26.877] %Light(1): ON
+[ 26.890] --- Tarea_Altitudlocidad
+[ 27.000] 
+[ 27.005] >>> Tarea_Colision
+[ 27.030] --- Tarea_Colision
+[ 27.044] >>> Tarea_Altitud
+[ 27.077] %Light(1): ON
+[ 27.090] --- Tarea_Altitud
+[ 27.105] >>> Tarea_Velocidad
+[ 27.123] %L(2): off
+[ 27.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 27.159] ..# Altitude:  10020
+[ 27.178] ..# Pilot_Power:  500
+[ 27.199] ..# Speed:  600
+[ 27.216] ..# Joystick:  3-3
+[ 27.234] ..# Pitc
+[ 27.244] >>> Tarea_A
+[ 27.255] >>> Tarea_Colision
+[ 27.280] --- Tarea_Colisionltitud
+[ 27.316] %Light(1): ON
+[ 27.329] --- Tarea_Altitudh:  0
+[ 27.350] ..# Roll:  0
+[ 27.365] ..# Distance:  5555
+[ 27.385] ..# MSSG: Altitud superi
+[ 27.402] >>> Tarea_Velocidad
+[ 27.421] %L(2): off
+[ 27.432] --- Tarea_Ve
+[ 27.444] >>> Tarea_Altitud
+[ 27.477] %Light(1): ON
+[ 27.490] --- Tarea_Altitudlo
+[ 27.505] >>> Tarea_Colision
+[ 27.529] --- Tarea_Colisioncidador a 9500 m
+[ 27.556] --- Tarea_Display
+[ 27.644] >>> Tarea_Altitud
+[ 27.676] %Light(1): ON
+[ 27.689] --- Tarea_Altitud
+[ 27.704] >>> Tarea_Velocidad
+[ 27.722] %L(2): off
+[ 27.734] --- Tarea_Velocidad
+[ 27.755] >>> Tarea_Colision
+[ 27.779] --- Tarea_Colision
+[ 27.844] >>> Tarea_Altitud
+[ 27.876] %Light(1): ON
+[ 27.889] --- Tarea_Altitud
+[ 28
+[ 28.
+[ 28.005] >>> Tarea_Colision
+[ 28.030] --- Tarea_Colision
+[ 28.044] >>> Tarea_Altitud
+[ 28.077] %Light(1): ON
+[ 28.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 28.120] %L(2): off
+[ 28.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 28.159] ..# Altitude:  10020
+[ 28.178] ..# Pilot_Power:  500
+[ 28.199] ..# Speed:  600
+[ 28.216] ..# Joystick:  40 0
+[ 28.235] ..# Pit
+[ 28.244] >>> Tarea_A
+[ 28.255] >>> Tarea_Colision
+[ 28.280] --- Tarea_Colisionltitud
+[ 28.316] %Light(1): ON
+[ 28.329] --- Tarea_Altitud
+[ 28.343] >>> Tarea_Velocidad
+[ 28.362] %L(2): off
+[ 28.373] --- Tarea_Velocidadch:  0
+[ 28.396] ..# Roll:  0
+[ 28.411] ..# Distance:  5555
+[ 28.431] ..# MSSG: Altitu
+[ 28.444] >>> Tarea_Altitud
+[ 28.477] %Light(1): ON
+[ 28.490] --- Tarea_Altitudd 
+[ 28.505] >>> Tarea_Colision
+[ 28.530] --- Tarea_Colisionsuperior a 9500 m
+[ 28.557] --- Tarea_Display
+[ 28.602] >>> Tarea_Velocidad
+[ 28.621] %L(2): off
+[ 28.632] --- Tarea_Ve
+[ 28.644] >>> Tarea_Altitud
+[ 28.677] %Light(1): ON
+[ 28.690] --- Tarea_Altitudlocidad
+[ 28.755] >>> Tarea_Colision
+[ 28.779] --- Tarea_Colision
+[ 28.844] >>> Tarea_Altitud
+[ 28.876] %Light(1): ON
+[ 28.889] --- Tarea_Altitud
+[ 28.904] >>> Tarea_Velocidad
+[ 28.922] %L(2): off
+[ 28.934] --- Tarea_Velocidad
+[ 29.000] 
+[ 29.005] >>> Tarea_Colision
+[ 29.030] --- Tarea_Colision
+[ 29.044] >>> Tarea_Altitud
+[ 29.077] %Light(1): ON
+[ 29.090] --- Tarea_Altitud>>> Tarea_Display
+[ 29.113] ..# Altitude:  10020
+[ 29.133] ..# Pilot_Power:  500
+[ 29.153] ..# Speed:  600
+[ 29.170] ..# Joystick:  40 0
+[ 29.190] ..# Pitch:  0
+[ 29.202] >>> Tarea_Velocidad
+[ 29.221] %L(2): off
+[ 29.232] --- Tarea_Ve
+[ 29.244] >>> Tarea_A
+[ 29.255] >>> Tarea_Colision
+[ 29.279] --- Tarea_Colisionltitud
+[ 29.316] %Light(1): ON
+[ 29.329] --- Tarea_Altitudlocidad
+[ 29.350] ..# Roll:  0
+[ 29.365] ..# Distance:  5555
+[ 29.384] ..# MSSG: Altitud superior a 9500 m
+[ 29.412] --- Tarea_Display
+[ 29.444] >>> Tarea_Altitud
+[ 29.477] %Light(1): ON
+[ 29.489] --- Tarea_Altitud
+[
+[ 29.505] >>> Tarea_Colision
+[ 29.529] --- Tarea_Colision 29.504] >>> Tarea_Velocidad
+[ 29.562] %L(2): off
+[ 29.573] --- Tarea_Velocidad
+[ 29.644] >>> Tarea_Altitud
+[ 29.676] %Light(1): ON
+[ 29.689] --- Tarea_Altitud
+[ 29.755] >>> Tarea_Colision
+[ 29.779] --- Tarea_Colision
+[ 29.802] >>> Tarea_Velocidad
+[ 29.821] %L(2): off
+[ 29.832] --- Tarea_Ve
+[ 29.844] >>> Tarea_Altitud
+[ 29.877] %Light(1): ON
+[ 29.890] --- Tarea_Altitudlocidad
+[ 30.000] 
+[ 30.005] >>> Tarea_Colision
+[ 30.030] --- Tarea_Colision
+[ 30.044] >>> Tarea_Altitud
+[ 30.077] %Light(1): ON
+[ 30.090] --- Tarea_Altitud
+[ 30.105] >>> Tarea_Velocidad
+[ 30.123] %Light(2): ON
+[ 30.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 30.160] ..# Altitude:  10020
+[ 30.180] ..# Pilot_Power:  900
+[ 30.200] ..# Speed:  1000
+[ 30.218] ..# Joystick:  20 0
+[ 30.237] ..#
+[ 30.244] >>> Tarea_A
+[ 30.255] >>> Tarea_Colision
+[ 30.280] --- Tarea_Colisionltitud
+[ 30.316] %Light(1): ON
+[ 30.329] --- Tarea_Altitud Pitch:  0
+[ 30.352] ..# Roll:  0
+[ 30.368] ..# Distance:  5555
+[ 30.387] ..# MSSG: Altitud s
+[ 30.402] >>> Tarea_Velocidad
+[ 30.421] %Light(2): ON
+[ 30.434] --- Tarea
+[ 30.444] >>> Tarea_Altitud
+[ 30.477] %Light(1): ON
+[ 30.490] --- Tarea_Altitud_V
+[ 30.505] >>> Tarea_Colision
+[ 30.529] --- Tarea_Colisionelocidaduperior a 9500 m
+[ 30.560] ..# MSSG: Velocidad limitada
+[ 30.584] --- Tarea_Display
+[ 30.644] >>> Tarea_Altitud
+[ 30.676] %Light(1): ON
+[ 30.689] --- Tarea_Altitud
+[ 30.704] >>> Tarea_Velocidad
+[ 30.722] %Light(2): ON
+[ 30.735] --- Tarea_Velocidad
+[ 30.755] >>> Tarea_Colision
+[ 30.779] --- Tarea_Colision
+[ 30.844] >>> Tarea_Altitud
+[ 30.876] %Light(1): ON
+[ 30.889] --- Tarea_Altitud
+[ 31
+[ 31.
+[ 31.005] >>> Tarea_Colision
+[ 31.030] --- Tarea_Colision
+[ 31.044] >>> Tarea_Altitud
+[ 31.077] %Light(1): ON
+[ 31.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 31.120] %Light(2): ON
+[ 31.133] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 31.160] ..# Altitude:  10020
+[ 31.180] ..# Pilot_Power:  900
+[ 31.200] ..# Speed:  1000
+[ 31.218] ..# Joystick:  20 0
+[ 31.237] ..#
+[ 31.244] >>> Tarea_A
+[ 31.255] >>> Tarea_Colision
+[ 31.280] --- Tarea_Colisionltitud
+[ 31.316] %Light(1): ON
+[ 31.329] --- Tarea_Altitud
+[ 31.343] >>> Tarea_Velocidad
+[ 31.362] %Light(2): ON
+[ 31.375] --- Tarea_Velocidad Pitch:  0
+[ 31.399] ..# Roll:  0
+[ 31.415] ..# Distance:  5555
+[ 31.434] ..# MSSG
+[ 31.444] >>> Tarea_Altitud
+[ 31.477] %Light(1): ON
+[ 31.490] --- Tarea_Altitud: A
+[ 31.505] >>> Tarea_Colision
+[ 31.530] --- Tarea_Colisionltitud superior a 9500 m
+[ 31.561] ..# MSSG: Velocidad limitada
+[ 31.584] --- Tarea_Display
+[ 31.602] >>> Tarea_Velocidad
+[ 31.621] %Light(2): ON
+[ 31.634] --- Tarea
+[ 31.644] >>> Tarea_Altitud
+[ 31.677] %Light(1): ON
+[ 31.690] --- Tarea_Altitud_Velocidad
+[ 31.755] >>> Tarea_Colision
+[ 31.779] --- Tarea_Colision
+[ 31.844] >>> Tarea_Altitud
+[ 31.876] %Light(1): ON
+[ 31.889] --- Tarea_Altitud
+[ 31.904] >>> Tarea_Velocidad
+[ 31.922] %Light(2): ON
+[ 31.935] --- Tarea_Velocidad
+[ 32.000] 
+[ 32.005] >>> Tarea_Colision
+[ 32.030] --- Tarea_Colision
+[ 32.044] >>> Tarea_Altitud
+[ 32.077] %Light(1): ON
+[ 32.090] --- Tarea_Altitud>>> Tarea_Display
+[ 32.113] ..# Altitude:  10020
+[ 32.133] ..# Pilot_Power:  900
+[ 32.153] ..# Speed:  1000
+[ 32.171] ..# Joystick:  40 0
+[ 32.190] ..# Pitch:  0
+[ 32.202] >>> Tarea_Velocidad
+[ 32.221] %Light(2): ON
+[ 32.234] --- Tarea
+[ 32.244] >>> Tarea_A
+[ 32.255] >>> Tarea_Colision
+[ 32.280] --- Tarea_Colisionltitud
+[ 32.316] %Light(1): ON
+[ 32.329] --- Tarea_Altitud_Velocidad
+[ 32.352] ..# Roll:  0
+[ 32.368] ..# Distance:  5555
+[ 32.387] ..# MSSG: Altitud superior a 9500 m
+[ 32.414] ..# MSSG: Velocidad limitada
+[ 32.438] -
+[ 32.444] >>> Tarea_Altitud
+[ 32.477] %Light(1): ON
+[ 32.490] --- Tarea_Altitud
+[
+[ 32.505] >>> Tarea_Colision
+[ 32.529] --- Tarea_Colision 32.504] >>> Tarea_Velocidad
+[ 32.562] %Light(2): ON
+[ 32.575] --- Tarea_Velocidad-- Tarea_Display
+[ 32.644] >>> Tarea_Altitud
+[ 32.676] %Light(1): ON
+[ 32.689] --- Tarea_Altitud
+[ 32.755] >>> Tarea_Colision
+[ 32.779] --- Tarea_Colision
+[ 32.802] >>> Tarea_Velocidad
+[ 32.821] %Light(2): ON
+[ 32.834] --- Tarea
+[ 32.844] >>> Tarea_Altitud
+[ 32.877] %Light(1): ON
+[ 32.890] --- Tarea_Altitud_Velocidad
+[ 33.000] 
+[ 33.005] >>> Tarea_Colision
+[ 33.030] --- Tarea_Colision
+[ 33.044] >>> Tarea_Altitud
+[ 33.077] %Light(1): ON
+[ 33.090] --- Tarea_Altitud
+[ 33.105] >>> Tarea_Velocidad
+[ 33.123] %Light(2): ON
+[ 33.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 33.160] ..# Altitude:  10020
+[ 33.180] ..# Pilot_Power:  200
+[ 33.200] ..# Speed:  300
+[ 33.217] ..# Joystick:  40 0
+[ 33.237] ..# 
+[ 33.244] >>> Tarea_A
+[ 33.255] >>> Tarea_Colision
+[ 33.280] --- Tarea_Colisionltitud
+[ 33.316] %Light(1): ON
+[ 33.329] --- Tarea_AltitudPitch:  0
+[ 33.352] ..# Roll:  0
+[ 33.367] ..# Distance:  5555
+[ 33.387] ..# MSSG: Altitud su
+[ 33.402] >>> Tarea_Velocidad
+[ 33.421] %Light(2): ON
+[ 33.434] --- Tarea
+[ 33.444] >>> Tarea_Altitud
+[ 33.477] %Light(1): ON
+[ 33.490] --- Tarea_Altitud_V
+[ 33.505] >>> Tarea_Colision
+[ 33.529] --- Tarea_Colisionelocidadperior a 9500 m
+[ 33.560] ..# MSSG: Velocidad limitada
+[ 33.584] --- Tarea_Display
+[ 33.644] >>> Tarea_Altitud
+[ 33.676] %Light(1): ON
+[ 33.689] --- Tarea_Altitud
+[ 33.704] >>> Tarea_Velocidad
+[ 33.722] %Light(2): ON
+[ 33.735] --- Tarea_Velocidad
+[ 33.755] >>> Tarea_Colision
+[ 33.779] --- Tarea_Colision
+[ 33.844] >>> Tarea_Altitud
+[ 33.876] %Light(1): ON
+[ 33.889] --- Tarea_Altitud
+[ 34
+[ 34.
+[ 34.005] >>> Tarea_Colision
+[ 34.030] --- Tarea_Colision
+[ 34.044] >>> Tarea_Altitud
+[ 34.077] %Light(1): ON
+[ 34.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 34.120] %L(2): off
+[ 34.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 34.159] ..# Altitude:  10020
+[ 34.178] ..# Pilot_Power:  600
+[ 34.199] ..# Speed:  720
+[ 34.216] ..# Joystick:  81 0
+[ 34.235] ..# Pit
+[ 34.244] >>> Tarea_A
+[ 34.255] >>> Tarea_Colision
+[ 34.280] --- Tarea_Colisionltitud
+[ 34.316] %Light(1): ON
+[ 34.329] --- Tarea_Altitud
+[ 34.343] >>> Tarea_Velocidad
+[ 34.362] %L(2): off
+[ 34.373] --- Tarea_Velocidadch:  0
+[ 34.396] ..# Roll:  0
+[ 34.411] ..# Distance:  5555
+[ 34.431] ..# MSSG: Altitu
+[ 34.444] >>> Tarea_Altitud
+[ 34.477] %Light(1): ON
+[ 34.490] --- Tarea_Altitudd 
+[ 34.505] >>> Tarea_Colision
+[ 34.530] --- Tarea_Colisionsuperior a 9500 m
+[ 34.557] --- Tarea_Display
+[ 34.602] >>> Tarea_Velocidad
+[ 34.621] %L(2): off
+[ 34.632] --- Tarea_Ve
+[ 34.644] >>> Tarea_Altitud
+[ 34.677] %Light(1): ON
+[ 34.690] --- Tarea_Altitudlocidad
+[ 34.755] >>> Tarea_Colision
+[ 34.779] --- Tarea_Colision
+[ 34.844] >>> Tarea_Altitud
+[ 34.876] %Light(1): ON
+[ 34.889] --- Tarea_Altitud
+[ 34.904] >>> Tarea_Velocidad
+[ 34.922] %L(2): off
+[ 34.934] --- Tarea_Velocidad
+[ 35.000] 
+[ 35.005] >>> Tarea_Colision
+[ 35.030] --- Tarea_Colision
+[ 35.044] >>> Tarea_Altitud
+[ 35.077] %Light(1): ON
+[ 35.090] --- Tarea_Altitud>>> Tarea_Display
+[ 35.113] ..# Altitude:  10020
+[ 35.133] ..# Pilot_Power:  600
+[ 35.153] ..# Speed:  720
+[ 35.170] ..# Joystick:  81 0
+[ 35.190] ..# Pitch:  0
+[ 35.202] >>> Tarea_Velocidad
+[ 35.221] %L(2): off
+[ 35.232] --- Tarea_Ve
+[ 35.244] >>> Tarea_A
+[ 35.255] >>> Tarea_Colision
+[ 35.279] --- Tarea_Colisionltitud
+[ 35.316] %Light(1): ON
+[ 35.329] --- Tarea_Altitudlocidad
+[ 35.350] ..# Roll:  0
+[ 35.365] ..# Distance:  5555
+[ 35.384] ..# MSSG: Altitud superior a 9500 m
+[ 35.412] --- Tarea_Display
+[ 35.444] >>> Tarea_Altitud
+[ 35.477] %Light(1): ON
+[ 35.489] --- Tarea_Altitud
+[
+[ 35.505] >>> Tarea_Colision
+[ 35.529] --- Tarea_Colision 35.504] >>> Tarea_Velocidad
+[ 35.562] %L(2): off
+[ 35.573] --- Tarea_Velocidad
+[ 35.644] >>> Tarea_Altitud
+[ 35.676] %Light(1): ON
+[ 35.689] --- Tarea_Altitud
+[ 35.755] >>> Tarea_Colision
+[ 35.779] --- Tarea_Colision
+[ 35.802] >>> Tarea_Velocidad
+[ 35.821] %L(2): off
+[ 35.832] --- Tarea_Ve
+[ 35.844] >>> Tarea_Altitud
+[ 35.877] %Light(1): ON
+[ 35.890] --- Tarea_Altitudlocidad
+[ 36.000] 
+[ 36.005] >>> Tarea_Colision
+[ 36.029] %BEEEEEEEEEEP 4
+[ 36.044] --- Tarea_Colision
+[ 36.059] >>> Tarea_Altitud
+[ 36.091] %Light(1): ON
+[ 36.104] --- Tarea_Altitud
+[ 36.119] >>> Tarea_Velocidad
+[ 36.137] %L(2): off
+[ 36.149] --- Tarea_Velocidad>>> Tarea_Display
+[ 36.173] ..# Altitude:  10020
+[ 36.192] ..# Pilot_Power:  600
+[ 36.213] ..# Speed:  720
+[ 36.230] ..# Joystick:  81
+[ 36.244] >>> Tarea_A
+[ 36.255] >>> Tarea_Colision
+[ 36.279] %BEEEEEEEEEEP 4
+[ 36.293] --- Tarea_Colisionltitud
+[ 36.330] %Light(1): ON
+[ 36.343] --- Tarea_Altitud 0
+[ 36.362] ..# Pitch:  0
+[ 36.378] ..# Roll:  0
+[ 36.394] ..# Di
+[ 36.402] >>> Tarea_Velocidad
+[ 36.421] %L(2): off
+[ 36.432] --- Tarea_Ve
+[ 36.444] >>> Tarea_Altitud
+[ 36.477] %Light(1): ON
+[ 36.490] --- Tarea_Altitudlo
+[ 36.505] >>> Tarea_Colision
+[ 36.529] %BEEEEEEEEEEP 4
+[ 36.543] --- Tarea_Colisioncidadstance:  1500
+[ 36.571] ..# MSSG: Altitud superior a 9500 m
+[ 36.599] ..# MSSG: Peligro de colision con obstaculo
+[ 36.630] --- Tarea_Displa
+[ 36.644] >>> Tarea_Altitud
+[ 36.677] %Light(1): ON
+[ 36.690] --- Tarea_Altitud
+[ 36.704] >>> Tarea_Velocidad
+[ 36.723] %L(2): off
+[ 36.734] --- Tarea_Velocidady
+[ 36.755] >>> Tarea_Colision
+[ 36.779] %BEEEEEEEEEEP 4
+[ 36.793] --- Tarea_Colision
+[ 36.844] >>> Tarea_Altitud
+[ 36.876] %Light(1): ON
+[ 36.889] --- Tarea_Altitud
+[ 37
+[ 37.
+[ 37.005] >>> Tarea_Colision
+[ 37.029] %BEEEEEEEEEEP 4
+[ 37.044] --- Tarea_Colision
+[ 37.058] >>> Tarea_Altitud
+[ 37.091] %Light(1): ON
+[ 37.104] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 37.134] %L(2): off
+[ 37.145] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 37.173] ..# Altitude:  10020
+[ 37.192] ..# Pilot_Power:  600
+[ 37.213] ..# Speed:  720
+[ 37.230] ..# Joystick:  81
+[ 37.244] >>> Tarea_A
+[ 37.255] >>> Tarea_Colision
+[ 37.279] %BEEEEEEEEEEP 4
+[ 37.293] --- Tarea_Colisionltitud
+[ 37.330] %Light(1): ON
+[ 37.343] --- Tarea_Altitud
+[ 37.357] >>> Tarea_Velocidad
+[ 37.376] %L(2): off
+[ 37.387] --- Tarea_Velocidad 0
+[ 37.407] ..# Pitch:  0
+[ 37.423] ..# Roll:  0
+[ 37.439]
+[ 37.444] >>> Tarea_Altitud
+[ 37.477] %Light(1): ON
+[ 37.490] --- Tarea_Altitud .
+[ 37.505] >>> Tarea_Colision
+[ 37.529] %BEEEEEEEEEEP 4
+[ 37.543] --- Tarea_Colision.# Distance:  1500
+[ 37.571] ..# MSSG: Altitud superior a 9500 m
+[ 37.59
+[ 37.603] >>> Tarea_Velocidad
+[ 37.621] %L(2): off
+[ 37.633] --- Tarea_V
+[ 37.644] >>> Tarea_Altitud
+[ 37.677] %Light(1): ON
+[ 37.690] --- Tarea_Altitudelocidad9] ..# MSSG: Peligro de colision con obstaculo
+[ 37.736] --- Tarea_Display
+[ 37.755] >>> Tarea_Colision
+[ 37.779] %BEEEEEEEEEEP 4
+[ 37.793] --- Tarea_Colision
+[ 37.844] >>> Tarea_Altitud
+[ 37.876] %Light(1): ON
+[ 37.889] --- Tarea_Altitud
+[ 37.904] >>> Tarea_Velocidad
+[ 37.922] %L(2): off
+[ 37.934] --- Tarea_Velocidad
+[ 38.000] 
+[ 38.005] >>> Tarea_Colision
+[ 38.030]  Desvio: respuesta (s)  0.024841200
+[ 38.058] %BEEEEEEEEEEP 4
+[ 38.073] --- Tarea_Colision
+[ 38.087] >>> Tarea_Altitud
+[ 38.115] %Light(1): ON
+[ 38.128] --- Tarea_Altitud>>> Tarea_Display
+[ 38.151] ..# Altitude:  10020
+[ 38.170] ..# Pilot_Power:  600
+[ 38.191] ..# Speed:  7
+[ 38.203] >>> Tarea_Velocidad
+[ 38.221] %Light(2): ON
+[ 38.234] --- Tare
+[ 38.244] >>> Tarea_A
+[ 38.255] >>> Tarea_Colision
+[ 38.280] %BEEEEEEEEEEP 4
+[ 38.294] --- Tarea_Colisionltitud
+[ 38.325] %Light(1): ON
+[ 38.338] --- Tarea_Altituda_Velocidad20
+[ 38.363] ..# Joystick:  0 0
+[ 38.381] ..# Pitch:  0
+[ 38.397] ..# Roll:  45
+[ 38.413] ..# Distance:  300
+[ 38.432] ..# MSSG: Al
+[ 38.444] >>> Tarea_Altitud
+[ 38.471] %Light(1): ON
+[ 38.484] --- Tarea_Altitudabeo sup
+[ 38.
+[ 38.506] >>> Tarea_Colision
+[ 38.530] %BEEEEEEEEEEP 4
+[ 38.544] --- Tarea_Colision502] >>> Tarea_Velocidad
+[ 38.575] %Light(2): ON
+[ 38.588] --- Tarea_Velocidaderior a 35 grados
+[ 38.615] ..# MSSG: Altitud superior a 9500 m
+[
+[ 38.644] >>> Tarea_Altitud
+[ 38.671] %Light(1): ON
+[ 38.684] --- Tarea_Altitud 38.643] ..# MSSG: Peligro de colision con obstaculo
+[ 38.729] ..# MSSG: Maniobra de desvio en curso
+[ 38.755] >>> Tarea_Colision
+[ 38.779] %BEEEEEEEEEEP 4
+[ 38.794] --- Tarea_Colision
+[ 38.809] >>> Tarea_Velocidad
+[ 38.827] %Light(2): ON
+[ 38.84
+[ 38.844] >>> Tarea_Altitud
+[ 38.871] %Light(1): ON
+[ 38.884] --- Tarea_Altitud0] --- Tarea_Velocidad
+[ 38.912] --- Tarea_Display
+[ 39.000] 
+[ 39.005] >>> Tarea_Colision
+[ 39.030] %BEEEEEEEEEEP 4
+[ 39.044] --- Tarea_Colision
+[ 39.059] >>> Tarea_Altitud
+[ 39.086] %Light(1): ON
+[ 39.099] --- Tarea_Altitud
+[ 39.114] >>> Tarea_Velocidad
+[ 39.132] %Light(2): ON
+[ 39.145] --- Tarea_Velocidad>>> Tarea_Display
+[ 39.169] ..# Altitude:  10020
+[ 39.189] ..# Pilot_Power:  0
+[ 39.208] ..# Speed:  300
+[ 39.225] ..# Joystick:  0 0
+[ 39.244] >>> Tarea_Al
+[ 39.255] >>> Tarea_Colision
+[ 39.280] %BEEEEEEEEEEP 4
+[ 39.294] --- Tarea_Colisiontitud
+[ 39.324] %Light(1): ON
+[ 39.337] --- Tarea_Altitud
+[ 39.352] ..# Pitch:  0
+[ 39.368] ..# Roll:  45
+[ 39.384] ..# Distance:  300
+[ 39.402] >>> Tarea_Velocidad
+[ 39.421] %Light(2): ON
+[ 39.434] --- Tarea
+[ 39.444] >>> Tarea_Altitud
+[ 39.471] %Light(1): ON
+[ 39.484] --- Tarea_Altitud_Velocidad
+[ 3
+[ 39.506] >>> Tarea_Colision
+[ 39.530] %BEEEEEEEEEEP 4
+[ 39.544] --- Tarea_Colision9.504] ..# MSSG: Alabeo superior a 35 grados
+[ 39.585] ..# MSSG: Altitud superior a 9500 m
+[ 39.613] ..# MSSG: Velocidad limitada
+[ 39.637] ..# 
+[ 39.644] >>> Tarea_Altitud
+[ 39.671] %Light(1): ON
+[ 39.684] --- Tarea_AltitudMSSG: Pe
+[ 39.703] >>> Tarea_Velocidad
+[ 39.722] %Light(2): ON
+[ 39.734] --- Tarea_Velocidadligro de co
+[ 39.755] >>> Tarea_Colision
+[ 39.780] %BEEEEEEEEEEP 4
+[ 39.794] --- Tarea_Colisionlision con obstaculo
+[ 39.823] ..# MSSG: Maniobra de desvio e
+[ 39.844] >>> Tarea_Altitud
+[ 39.871] %Light(1): ON
+[ 39.884] --- Tarea_Altitudn curso
+[ 39.906] --- Tarea_Display
+[ 40
+[ 40.
+[ 40.005] >>> Tarea_Colision
+[ 40.030] --- Tarea_Colision
+[ 40.045] >>> Tarea_Altitud
+[ 40.072] %Light(1): ON
+[ 40.085] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 40.115] %L(2): off
+[ 40.126] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 40.153] ..# Altitude:  10020
+[ 40.173] ..# Pilot_Power:  500
+[ 40.193] ..# Speed:  700
+[ 40.211] ..# Joystick:  0 0
+[ 40.229] ..# Pitch:  0
+[ 40.244] >>> Tarea_Al
+[ 40.255] >>> Tarea_Colision
+[ 40.280] --- Tarea_Colisiontitud
+[ 40.311] %Light(1): ON
+[ 40.323] --- Tarea_Altitud
+[ 40.338] >>> Tarea_Velocidad
+[ 40.356] %L(2): off
+[ 40.368] --- Tarea_Velocidad
+[ 40.384] ..# Roll:  45
+[ 40.400] ..# Distance:  5555
+[ 40.420] ..# MSSG: Alabeo superior a 35 grados
+[ 40.444] >>> Tarea_Altitud
+[ 40.471] %Light(1): ON
+[ 40.484] --- Tarea_Altitud
+[ 40.
+[ 40.505] >>> Tarea_Colision
+[ 40.530] --- Tarea_Colision502] ..# MSSG: Altitud superior a 9500 m
+[ 40.569] ..# MSSG: Maniobra de desvio en curso
+[ 40.598]
+[ 40.603] >>> Tarea_Velocidad
+[ 40.621] %L(2): off
+[ 40.633] --- Tarea_V
+[ 40.644] >>> Tarea_Altitud
+[ 40.671] %Light(1): ON
+[ 40.684] --- Tarea_Altitudelocidad --- Tarea_Display
+[ 40.755] >>> Tarea_Colision
+[ 40.780] --- Tarea_Colision
+[ 40.844] >>> Tarea_Altitud
+[ 40.871] %Light(1): ON
+[ 40.884] --- Tarea_Altitud
+[ 40.902] >>> Tarea_Velocidad
+[ 40.921] %L(2): off
+[ 40.932] --- Tarea_Velocidad
+[ 41.000] 
+[ 41.005] >>> Tarea_Colision
+[ 41.036] --- Tarea_Colision
+[ 41.050] >>> Tarea_Altitud
+[ 41.083] %Light(1): ON
+[ 41.096] --- Tarea_Altitud>>> Tarea_Display
+[ 41.119] ..# Altitude:  10020
+[ 41.139] ..# Pilot_Power:  500
+[ 41.159] ..# Speed:  700
+[ 41.176] ..# Joystick:  0 0
+[ 41.195] ..# 
+[ 41.203] >>> Tarea_Velocidad
+[ 41.221] %L(2): off
+[ 41.233] --- Tarea_V
+[ 41.244] >>> Tarea_A
+[ 41.255] >>> Tarea_Colision
+[ 41.279] --- Tarea_Colisionltitud
+[ 41.316] %Light(1): ON
+[ 41.329] --- Tarea_AltitudelocidadPitch:  0
+[ 41.356] ..# Roll:  0
+[ 41.371] ..# Distance:  5555
+[ 41.391] ..# MSSG: Altitud superior a 9500 m
+[ 41.418] --- Tarea_Display
+[ 41.444] >>> Tarea_Altitud
+[ 41.477] %Light(1): ON
+[ 41.489] --- Tarea_Altitud
+[
+[ 41.505] >>> Tarea_Colision
+[ 41.529] --- Tarea_Colision 41.504] >>> Tarea_Velocidad
+[ 41.562] %L(2): off
+[ 41.573] --- Tarea_Velocidad
+[ 41.644] >>> Tarea_Altitud
+[ 41.676] %Light(1): ON
+[ 41.689] --- Tarea_Altitud
+[ 41.755] >>> Tarea_Colision
+[ 41.779] --- Tarea_Colision
+[ 41.802] >>> Tarea_Velocidad
+[ 41.821] %L(2): off
+[ 41.832] --- Tarea_Ve
+[ 41.844] >>> Tarea_Altitud
+[ 41.877] %Light(1): ON
+[ 41.890] --- Tarea_Altitudlocidad
+[ 42.000] 
+[ 42.005] >>> Tarea_Colision
+[ 42.030] --- Tarea_Colision
+[ 42.044] >>> Tarea_Altitud
+[ 42.077] %Light(1): ON
+[ 42.090] --- Tarea_Altitud
+[ 42.105] >>> Tarea_Velocidad
+[ 42.123] %L(2): off
+[ 42.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 42.159] ..# Altitude:  10020
+[ 42.178] ..# Pilot_Power:  500
+[ 42.199] ..# Speed:  700
+[ 42.216] ..# Joystick:  0 36
+[ 42.235] ..# Pit
+[ 42.244] >>> Tarea_A
+[ 42.255] >>> Tarea_Colision
+[ 42.280] --- Tarea_Colisionltitud
+[ 42.316] %Light(1): ON
+[ 42.329] --- Tarea_Altitudch:  0
+[ 42.350] ..# Roll:  36
+[ 42.366] ..# Distance:  5555
+[ 42.386] ..# MSSG: Alabeo super
+[ 42.402] >>> Tarea_Velocidad
+[ 42.421] %L(2): off
+[ 42.432] --- Tarea_Ve
+[ 42.444] >>> Tarea_Altitud
+[ 42.477] %Light(1): ON
+[ 42.490] --- Tarea_Altitudlo
+[ 42.505] >>> Tarea_Colision
+[ 42.529] --- Tarea_Colisioncidadior a 35 grados
+[ 42.558] ..# MSSG: Altitud superior a 9500 m
+[ 42.586] --- Tarea_Display
+[ 42.644] >>> Tarea_Altitud
+[ 42.676] %Light(1): ON
+[ 42.689] --- Tarea_Altitud
+[ 42.704] >>> Tarea_Velocidad
+[ 42.722] %L(2): off
+[ 42.734] --- Tarea_Velocidad
+[ 42.755] >>> Tarea_Colision
+[ 42.779] --- Tarea_Colision
+[ 42.844] >>> Tarea_Altitud
+[ 42.876] %Light(1): ON
+[ 42.889] --- Tarea_Altitud
+[ 43
+[ 43.
+[ 43.005] >>> Tarea_Colision
+[ 43.030] --- Tarea_Colision
+[ 43.044] >>> Tarea_Altitud
+[ 43.077] %Light(1): ON
+[ 43.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 43.120] %L(2): off
+[ 43.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 43.159] ..# Altitude:  10020
+[ 43.178] ..# Pilot_Power:  500
+[ 43.199] ..# Speed:  700
+[ 43.216] ..# Joystick:  0 36
+[ 43.235] ..# Pit
+[ 43.244] >>> Tarea_A
+[ 43.255] >>> Tarea_Colision
+[ 43.280] --- Tarea_Colisionltitud
+[ 43.316] %Light(1): ON
+[ 43.329] --- Tarea_Altitud
+[ 43.343] >>> Tarea_Velocidad
+[ 43.362] %L(2): off
+[ 43.373] --- Tarea_Velocidadch:  0
+[ 43.396] ..# Roll:  36
+[ 43.412] ..# Distance:  5555
+[ 43.431] ..# MSSG: Alabe
+[ 43.444] >>> Tarea_Altitud
+[ 43.477] %Light(1): ON
+[ 43.490] --- Tarea_Altitudo 
+[ 43.505] >>> Tarea_Colision
+[ 43.530] --- Tarea_Colisionsuperior a 35 grados
+[ 43.559] ..# MSSG: Altitud superior a 9500 m
+[ 43.586] --- Tarea_Display
+[ 43.602] >>> Tarea_Velocidad
+[ 43.621] %L(2): off
+[ 43.632] --- Tarea_Ve
+[ 43.644] >>> Tarea_Altitud
+[ 43.677] %Light(1): ON
+[ 43.690] --- Tarea_Altitudlocidad
+[ 43.755] >>> Tarea_Colision
+[ 43.779] --- Tarea_Colision
+[ 43.844] >>> Tarea_Altitud
+[ 43.876] %Light(1): ON
+[ 43.889] --- Tarea_Altitud
+[ 43.904] >>> Tarea_Velocidad
+[ 43.922] %L(2): off
+[ 43.934] --- Tarea_Velocidad
+[ 44.000] 
+[ 44.005] >>> Tarea_Colision
+[ 44.030] --- Tarea_Colision
+[ 44.044] >>> Tarea_Altitud
+[ 44.077] %Light(1): ON
+[ 44.090] --- Tarea_Altitud>>> Tarea_Display
+[ 44.113] ..# Altitude:  10020
+[ 44.133] ..# Pilot_Power:  500
+[ 44.153] ..# Speed:  700
+[ 44.170] ..# Joystick:  0 70
+[ 44.190] ..# Pitch:  0
+[ 44.202] >>> Tarea_Velocidad
+[ 44.221] %L(2): off
+[ 44.232] --- Tarea_Ve
+[ 44.244] >>> Tarea_A
+[ 44.255] >>> Tarea_Colision
+[ 44.279] --- Tarea_Colisionltitud
+[ 44.316] %Light(1): ON
+[ 44.329] --- Tarea_Altitudlocidad
+[ 44.350] ..# Roll:  45
+[ 44.366] ..# Distance:  5555
+[ 44.385] ..# MSSG: Alabeo superior a 35 grados
+[ 44.413] ..# MSSG: Altitud superior a 9500 m
+[ 44.4
+[ 44.444] >>> Tarea_Altitud
+[ 44.477] %Light(1): ON
+[ 44.490] --- Tarea_Altitud
+[
+[ 44.505] >>> Tarea_Colision
+[ 44.530] --- Tarea_Colision 44.504] >>> Tarea_Velocidad
+[ 44.562] %L(2): off
+[ 44.573] --- Tarea_Velocidad41] --- Tarea_Display
+[ 44.644] >>> Tarea_Altitud
+[ 44.676] %Light(1): ON
+[ 44.689] --- Tarea_Altitud
+[ 44.755] >>> Tarea_Colision
+[ 44.779] --- Tarea_Colision
+[ 44.802] >>> Tarea_Velocidad
+[ 44.821] %L(2): off
+[ 44.832] --- Tarea_Ve
+[ 44.844] >>> Tarea_Altitud
+[ 44.877] %Light(1): ON
+[ 44.890] --- Tarea_Altitudlocidad
+[ 45.000] 
+[ 45.005] >>> Tarea_Colision
+[ 45.030] --- Tarea_Colision
+[ 45.044] >>> Tarea_Altitud
+[ 45.077] %Light(1): ON
+[ 45.094] --- Tarea_Altitud
+[ 45.105] >>> Tarea_Velocidad
+[ 45.123] %L(2): off
+[ 45.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 45.159] ..# Altitude:  10020
+[ 45.178] ..# Pilot_Power:  500
+[ 45.199] ..# Speed:  700
+[ 45.216] ..# Joystick:  0 70
+[ 45.235] ..# Pit
+[ 45.244] >>> Tarea_A
+[ 45.255] >>> Tarea_Colision
+[ 45.280] --- Tarea_Colisionltitud
+[ 45.316] %Light(1): ON
+[ 45.329] --- Tarea_Altitudch:  0
+[ 45.350] ..# Roll:  45
+[ 45.366] ..# Distance:  5555
+[ 45.386] ..# MSSG: Alabeo super
+[ 45.402] >>> Tarea_Velocidad
+[ 45.421] %L(2): off
+[ 45.432] --- Tarea_Ve
+[ 45.444] >>> Tarea_Altitud
+[ 45.477] %Light(1): ON
+[ 45.490] --- Tarea_Altitudlo
+[ 45.505] >>> Tarea_Colision
+[ 45.529] --- Tarea_Colisioncidadior a 35 grados
+[ 45.558] ..# MSSG: Altitud superior a 9500 m
+[ 45.586] --- Tarea_Display
+[ 45.644] >>> Tarea_Altitud
+[ 45.676] %Light(1): ON
+[ 45.689] --- Tarea_Altitud
+[ 45.704] >>> Tarea_Velocidad
+[ 45.722] %L(2): off
+[ 45.734] --- Tarea_Velocidad
+[ 45.755] >>> Tarea_Colision
+[ 45.779] --- Tarea_Colision
+[ 45.844] >>> Tarea_Altitud
+[ 45.876] %Light(1): ON
+[ 45.889] --- Tarea_Altitud
+[ 46
+[ 46.
+[ 46.005] >>> Tarea_Colision
+[ 46.030] --- Tarea_Colision
+[ 46.044] >>> Tarea_Altitud
+[ 46.077] %Light(1): ON
+[ 46.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 46.120] %L(2): off
+[ 46.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 46.159] ..# Altitude:  10020
+[ 46.178] ..# Pilot_Power:  500
+[ 46.199] ..# Speed:  600
+[ 46.216] ..# Joystick:  3-3
+[ 46.234] ..# Pitc
+[ 46.244] >>> Tarea_A
+[ 46.255] >>> Tarea_Colision
+[ 46.280] --- Tarea_Colisionltitud
+[ 46.316] %Light(1): ON
+[ 46.329] --- Tarea_Altitud
+[ 46.343] >>> Tarea_Velocidad
+[ 46.362] %L(2): off
+[ 46.373] --- Tarea_Velocidadh:  0
+[ 46.395] ..# Roll:  0
+[ 46.411] ..# Distance:  5555
+[ 46.430] ..# MSSG: Altitud
+[ 46.444] >>> Tarea_Altitud
+[ 46.477] %Light(1): ON
+[ 46.490] --- Tarea_Altitud s
+[ 46.505] >>> Tarea_Colision
+[ 46.530] --- Tarea_Colisionuperior a 9500 m
+[ 46.557] --- Tarea_Display
+[ 46.602] >>> Tarea_Velocidad
+[ 46.621] %L(2): off
+[ 46.632] --- Tarea_Ve
+[ 46.644] >>> Tarea_Altitud
+[ 46.677] %Light(1): ON
+[ 46.690] --- Tarea_Altitudlocidad
+[ 46.755] >>> Tarea_Colision
+[ 46.779] --- Tarea_Colision
+[ 46.844] >>> Tarea_Altitud
+[ 46.876] %Light(1): ON
+[ 46.889] --- Tarea_Altitud
+[ 46.904] >>> Tarea_Velocidad
+[ 46.922] %L(2): off
+[ 46.934] --- Tarea_Velocidad
+[ 47.000] 
+[ 47.005] >>> Tarea_Colision
+[ 47.030] --- Tarea_Colision
+[ 47.044] >>> Tarea_Altitud
+[ 47.077] %Light(1): ON
+[ 47.090] --- Tarea_Altitud>>> Tarea_Display
+[ 47.113] ..# Altitude:  10020
+[ 47.133] ..# Pilot_Power:  500
+[ 47.153] ..# Speed:  600
+[ 47.170] ..# Joystick:  3-3
+[ 47.189] ..# Pitch:  0
+[ 47.202] >>> Tarea_Velocidad
+[ 47.221] %L(2): off
+[ 47.232] --- Tarea_Ve
+[ 47.244] >>> Tarea_A
+[ 47.255] >>> Tarea_Colision
+[ 47.279] --- Tarea_Colisionltitud
+[ 47.316] %Light(1): ON
+[ 47.329] --- Tarea_Altitudlocidad
+[ 47.349] ..# Roll:  0
+[ 47.365] ..# Distance:  5555
+[ 47.384] ..# MSSG: Altitud superior a 9500 m
+[ 47.411] --- Tarea_Display
+[ 47.444] >>> Tarea_Altitud
+[ 47.477] %Light(1): ON
+[ 47.489] --- Tarea_Altitud
+[
+[ 47.505] >>> Tarea_Colision
+[ 47.529] --- Tarea_Colision 47.504] >>> Tarea_Velocidad
+[ 47.562] %L(2): off
+[ 47.573] --- Tarea_Velocidad
+[ 47.644] >>> Tarea_Altitud
+[ 47.676] %Light(1): ON
+[ 47.689] --- Tarea_Altitud
+[ 47.755] >>> Tarea_Colision
+[ 47.779] --- Tarea_Colision
+[ 47.802] >>> Tarea_Velocidad
+[ 47.821] %L(2): off
+[ 47.832] --- Tarea_Ve
+[ 47.844] >>> Tarea_Altitud
+[ 47.877] %Light(1): ON
+[ 47.890] --- Tarea_Altitudlocidad
+[ 48.000] 
+[ 48.005] >>> Tarea_Colision
+[ 48.030] --- Tarea_Colision
+[ 48.044] >>> Tarea_Altitud
+[ 48.077] %Light(1): ON
+[ 48.090] --- Tarea_Altitud
+[ 48.105] >>> Tarea_Velocidad
+[ 48.123] %L(2): off
+[ 48.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 48.159] ..# Altitude:  10020
+[ 48.178] ..# Pilot_Power:  500
+[ 48.199] ..# Speed:  600
+[ 48.216] ..# Joystick:  40 0
+[ 48.235] ..# Pit
+[ 48.244] >>> Tarea_A
+[ 48.255] >>> Tarea_Colision
+[ 48.280] --- Tarea_Colisionltitud
+[ 48.316] %Light(1): ON
+[ 48.329] --- Tarea_Altitudch:  0
+[ 48.350] ..# Roll:  0
+[ 48.366] ..# Distance:  5555
+[ 48.385] ..# MSSG: Altitud super
+[ 48.402] >>> Tarea_Velocidad
+[ 48.421] %L(2): off
+[ 48.432] --- Tarea_Ve
+[ 48.444] >>> Tarea_Altitud
+[ 48.477] %Light(1): ON
+[ 48.490] --- Tarea_Altitudlo
+[ 48.505] >>> Tarea_Colision
+[ 48.529] --- Tarea_Colisioncidadior a 9500 m
+[ 48.557] --- Tarea_Display
+[ 48.644] >>> Tarea_Altitud
+[ 48.676] %Light(1): ON
+[ 48.689] --- Tarea_Altitud
+[ 48.704] >>> Tarea_Velocidad
+[ 48.722] %L(2): off
+[ 48.734] --- Tarea_Velocidad
+[ 48.755] >>> Tarea_Colision
+[ 48.779] --- Tarea_Colision
+[ 48.844] >>> Tarea_Altitud
+[ 48.876] %Light(1): ON
+[ 48.889] --- Tarea_Altitud
+[ 49
+[ 49.
+[ 49.005] >>> Tarea_Colision
+[ 49.030] --- Tarea_Colision
+[ 49.044] >>> Tarea_Altitud
+[ 49.077] %Light(1): ON
+[ 49.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 49.120] %L(2): off
+[ 49.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 49.159] ..# Altitude:  10020
+[ 49.178] ..# Pilot_Power:  500
+[ 49.199] ..# Speed:  600
+[ 49.216] ..# Joystick:  40 0
+[ 49.235] ..# Pit
+[ 49.244] >>> Tarea_A
+[ 49.255] >>> Tarea_Colision
+[ 49.280] --- Tarea_Colisionltitud
+[ 49.316] %Light(1): ON
+[ 49.329] --- Tarea_Altitud
+[ 49.343] >>> Tarea_Velocidad
+[ 49.362] %L(2): off
+[ 49.373] --- Tarea_Velocidadch:  0
+[ 49.396] ..# Roll:  0
+[ 49.411] ..# Distance:  5555
+[ 49.431] ..# MSSG: Altitu
+[ 49.444] >>> Tarea_Altitud
+[ 49.477] %Light(1): ON
+[ 49.490] --- Tarea_Altitudd 
+[ 49.505] >>> Tarea_Colision
+[ 49.530] --- Tarea_Colisionsuperior a 9500 m
+[ 49.557] --- Tarea_Display
+[ 49.602] >>> Tarea_Velocidad
+[ 49.621] %L(2): off
+[ 49.632] --- Tarea_Ve
+[ 49.644] >>> Tarea_Altitud
+[ 49.677] %Light(1): ON
+[ 49.690] --- Tarea_Altitudlocidad
+[ 49.755] >>> Tarea_Colision
+[ 49.779] --- Tarea_Colision
+[ 49.844] >>> Tarea_Altitud
+[ 49.876] %Light(1): ON
+[ 49.889] --- Tarea_Altitud
+[ 49.904] >>> Tarea_Velocidad
+[ 49.922] %L(2): off
+[ 49.934] --- Tarea_Velocidad
+[ 50.000] 
+[ 50.005] >>> Tarea_Colision
+[ 50.030] --- Tarea_Colision
+[ 50.044] >>> Tarea_Altitud
+[ 50.077] %Light(1): ON
+[ 50.090] --- Tarea_Altitud>>> Tarea_Display
+[ 50.113] ..# Altitude:  10020
+[ 50.133] ..# Pilot_Power:  500
+[ 50.153] ..# Speed:  600
+[ 50.170] ..# Joystick:  20 0
+[ 50.190] ..# Pitch:  0
+[ 50.202] >>> Tarea_Velocidad
+[ 50.221] %Light(2): ON
+[ 50.234] --- Tarea
+[ 50.244] >>> Tarea_A
+[ 50.255] >>> Tarea_Colision
+[ 50.279] --- Tarea_Colisionltitud
+[ 50.316] %Light(1): ON
+[ 50.329] --- Tarea_Altitud_Velocidad
+[ 50.351] ..# Roll:  0
+[ 50.367] ..# Distance:  5555
+[ 50.386] ..# MSSG: Altitud superior a 9500 m
+[ 50.413] --- Tarea_Display
+[ 50.444] >>> Tarea_Altitud
+[ 50.477] %Light(1): ON
+[ 50.489] --- Tarea_Altitud
+[
+[ 50.505] >>> Tarea_Colision
+[ 50.529] --- Tarea_Colision 50.504] >>> Tarea_Velocidad
+[ 50.562] %Light(2): ON
+[ 50.575] --- Tarea_Velocidad
+[ 50.644] >>> Tarea_Altitud
+[ 50.676] %Light(1): ON
+[ 50.689] --- Tarea_Altitud
+[ 50.755] >>> Tarea_Colision
+[ 50.779] --- Tarea_Colision
+[ 50.802] >>> Tarea_Velocidad
+[ 50.821] %Light(2): ON
+[ 50.834] --- Tarea
+[ 50.844] >>> Tarea_Altitud
+[ 50.877] %Light(1): ON
+[ 50.890] --- Tarea_Altitud_Velocidad
+[ 51.000] 
+[ 51.005] >>> Tarea_Colision
+[ 51.030] --- Tarea_Colision
+[ 51.044] >>> Tarea_Altitud
+[ 51.077] %Light(1): ON
+[ 51.090] --- Tarea_Altitud
+[ 51.105] >>> Tarea_Velocidad
+[ 51.123] %Light(2): ON
+[ 51.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 51.160] ..# Altitude:  10020
+[ 51.180] ..# Pilot_Power:  900
+[ 51.200] ..# Speed:  1000
+[ 51.218] ..# Joystick:  20 0
+[ 51.237] ..#
+[ 51.244] >>> Tarea_A
+[ 51.255] >>> Tarea_Colision
+[ 51.280] --- Tarea_Colisionltitud
+[ 51.316] %Light(1): ON
+[ 51.329] --- Tarea_Altitud Pitch:  0
+[ 51.352] ..# Roll:  0
+[ 51.368] ..# Distance:  5555
+[ 51.387] ..# MSSG: Altitud s
+[ 51.402] >>> Tarea_Velocidad
+[ 51.421] %Light(2): ON
+[ 51.434] --- Tarea
+[ 51.444] >>> Tarea_Altitud
+[ 51.477] %Light(1): ON
+[ 51.490] --- Tarea_Altitud_V
+[ 51.505] >>> Tarea_Colision
+[ 51.529] --- Tarea_Colisionelocidaduperior a 9500 m
+[ 51.560] ..# MSSG: Velocidad limitada
+[ 51.584] --- Tarea_Display
+[ 51.644] >>> Tarea_Altitud
+[ 51.676] %Light(1): ON
+[ 51.689] --- Tarea_Altitud
+[ 51.704] >>> Tarea_Velocidad
+[ 51.722] %Light(2): ON
+[ 51.735] --- Tarea_Velocidad
+[ 51.755] >>> Tarea_Colision
+[ 51.779] --- Tarea_Colision
+[ 51.844] >>> Tarea_Altitud
+[ 51.876] %Light(1): ON
+[ 51.889] --- Tarea_Altitud
+[ 52
+[ 52.
+[ 52.005] >>> Tarea_Colision
+[ 52.030] --- Tarea_Colision
+[ 52.044] >>> Tarea_Altitud
+[ 52.077] %Light(1): ON
+[ 52.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 52.120] %Light(2): ON
+[ 52.133] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 52.160] ..# Altitude:  10020
+[ 52.180] ..# Pilot_Power:  200
+[ 52.200] ..# Speed:  300
+[ 52.217] ..# Joystick:  40 0
+[ 52.237] ..# 
+[ 52.244] >>> Tarea_A
+[ 52.255] >>> Tarea_Colision
+[ 52.280] --- Tarea_Colisionltitud
+[ 52.316] %Light(1): ON
+[ 52.329] --- Tarea_Altitud
+[ 52.343] >>> Tarea_Velocidad
+[ 52.362] %Light(2): ON
+[ 52.375] --- Tarea_VelocidadPitch:  0
+[ 52.399] ..# Roll:  0
+[ 52.414] ..# Distance:  5555
+[ 52.434] ..# MSSG:
+[ 52.444] >>> Tarea_Altitud
+[ 52.477] %Light(1): ON
+[ 52.490] --- Tarea_Altitud Al
+[ 52.505] >>> Tarea_Colision
+[ 52.530] --- Tarea_Colisiontitud superior a 9500 m
+[ 52.560] ..# MSSG: Velocidad limitada
+[ 52.584] --- Tarea_Display
+[ 52.602] >>> Tarea_Velocidad
+[ 52.621] %Light(2): ON
+[ 52.634] --- Tarea
+[ 52.644] >>> Tarea_Altitud
+[ 52.677] %Light(1): ON
+[ 52.690] --- Tarea_Altitud_Velocidad
+[ 52.755] >>> Tarea_Colision
+[ 52.779] --- Tarea_Colision
+[ 52.844] >>> Tarea_Altitud
+[ 52.876] %Light(1): ON
+[ 52.889] --- Tarea_Altitud
+[ 52.904] >>> Tarea_Velocidad
+[ 52.922] %Light(2): ON
+[ 52.935] --- Tarea_Velocidad
+[ 53.000] 
+[ 53.005] >>> Tarea_Colision
+[ 53.030] --- Tarea_Colision
+[ 53.044] >>> Tarea_Altitud
+[ 53.077] %Light(1): ON
+[ 53.090] --- Tarea_Altitud>>> Tarea_Display
+[ 53.113] ..# Altitude:  10020
+[ 53.133] ..# Pilot_Power:  200
+[ 53.153] ..# Speed:  300
+[ 53.170] ..# Joystick:  40 0
+[ 53.190] ..# Pitch:  0
+[ 53.202] >>> Tarea_Velocidad
+[ 53.221] %Light(2): ON
+[ 53.234] --- Tarea
+[ 53.244] >>> Tarea_A
+[ 53.255] >>> Tarea_Colision
+[ 53.279] --- Tarea_Colisionltitud
+[ 53.316] %Light(1): ON
+[ 53.329] --- Tarea_Altitud_Velocidad
+[ 53.351] ..# Roll:  0
+[ 53.367] ..# Distance:  5555
+[ 53.386] ..# MSSG: Altitud superior a 9500 m
+[ 53.413] ..# MSSG: Velocidad limitada
+[ 53.437] ---
+[ 53.444] >>> Tarea_Altitud
+[ 53.477] %Light(1): ON
+[ 53.490] --- Tarea_Altitud
+[
+[ 53.505] >>> Tarea_Colision
+[ 53.530] --- Tarea_Colision 53.504] >>> Tarea_Velocidad
+[ 53.562] %Light(2): ON
+[ 53.575] --- Tarea_Velocidad Tarea_Display
+[ 53.644] >>> Tarea_Altitud
+[ 53.676] %Light(1): ON
+[ 53.689] --- Tarea_Altitud
+[ 53.755] >>> Tarea_Colision
+[ 53.779] --- Tarea_Colision
+[ 53.802] >>> Tarea_Velocidad
+[ 53.821] %Light(2): ON
+[ 53.834] --- Tarea
+[ 53.844] >>> Tarea_Altitud
+[ 53.877] %Light(1): ON
+[ 53.890] --- Tarea_Altitud_Velocidad
+[ 54.000] 
+[ 54.005] >>> Tarea_Colision
+[ 54.030] --- Tarea_Colision
+[ 54.044] >>> Tarea_Altitud
+[ 54.077] %Light(1): ON
+[ 54.090] --- Tarea_Altitud
+[ 54.105] >>> Tarea_Velocidad
+[ 54.123] %L(2): off
+[ 54.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 54.159] ..# Altitude:  10020
+[ 54.178] ..# Pilot_Power:  600
+[ 54.199] ..# Speed:  720
+[ 54.216] ..# Joystick:  81 0
+[ 54.235] ..# Pit
+[ 54.244] >>> Tarea_A
+[ 54.255] >>> Tarea_Colision
+[ 54.280] --- Tarea_Colisionltitud
+[ 54.316] %Light(1): ON
+[ 54.329] --- Tarea_Altitudch:  0
+[ 54.350] ..# Roll:  0
+[ 54.366] ..# Distance:  5555
+[ 54.385] ..# MSSG: Altitud super
+[ 54.402] >>> Tarea_Velocidad
+[ 54.421] %L(2): off
+[ 54.432] --- Tarea_Ve
+[ 54.444] >>> Tarea_Altitud
+[ 54.477] %Light(1): ON
+[ 54.490] --- Tarea_Altitudlo
+[ 54.505] >>> Tarea_Colision
+[ 54.529] --- Tarea_Colisioncidadior a 9500 m
+[ 54.557] --- Tarea_Display
+[ 54.644] >>> Tarea_Altitud
+[ 54.676] %Light(1): ON
+[ 54.689] --- Tarea_Altitud
+[ 54.704] >>> Tarea_Velocidad
+[ 54.722] %L(2): off
+[ 54.734] --- Tarea_Velocidad
+[ 54.755] >>> Tarea_Colision
+[ 54.779] --- Tarea_Colision
+[ 54.844] >>> Tarea_Altitud
+[ 54.876] %Light(1): ON
+[ 54.889] --- Tarea_Altitud
+[ 55
+[ 55.
+[ 55.005] >>> Tarea_Colision
+[ 55.030] --- Tarea_Colision
+[ 55.044] >>> Tarea_Altitud
+[ 55.077] %Light(1): ON
+[ 55.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 55.120] %L(2): off
+[ 55.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 55.159] ..# Altitude:  10020
+[ 55.178] ..# Pilot_Power:  600
+[ 55.199] ..# Speed:  720
+[ 55.216] ..# Joystick:  81 0
+[ 55.235] ..# Pit
+[ 55.244] >>> Tarea_A
+[ 55.255] >>> Tarea_Colision
+[ 55.280] --- Tarea_Colisionltitud
+[ 55.316] %Light(1): ON
+[ 55.329] --- Tarea_Altitud
+[ 55.343] >>> Tarea_Velocidad
+[ 55.362] %L(2): off
+[ 55.373] --- Tarea_Velocidadch:  0
+[ 55.396] ..# Roll:  0
+[ 55.411] ..# Distance:  5555
+[ 55.431] ..# MSSG: Altitu
+[ 55.444] >>> Tarea_Altitud
+[ 55.477] %Light(1): ON
+[ 55.490] --- Tarea_Altitudd 
+[ 55.505] >>> Tarea_Colision
+[ 55.530] --- Tarea_Colisionsuperior a 9500 m
+[ 55.557] --- Tarea_Display
+[ 55.602] >>> Tarea_Velocidad
+[ 55.621] %L(2): off
+[ 55.632] --- Tarea_Ve
+[ 55.644] >>> Tarea_Altitud
+[ 55.677] %Light(1): ON
+[ 55.690] --- Tarea_Altitudlocidad
+[ 55.755] >>> Tarea_Colision
+[ 55.779] --- Tarea_Colision
+[ 55.844] >>> Tarea_Altitud
+[ 55.876] %Light(1): ON
+[ 55.889] --- Tarea_Altitud
+[ 55.904] >>> Tarea_Velocidad
+[ 55.922] %L(2): off
+[ 55.934] --- Tarea_Velocidad
+[ 56.000] 
+[ 56.005] >>> Tarea_Colision
+[ 56.029] %BEEEEEEEEEEP 4
+[ 56.044] --- Tarea_Colision
+[ 56.059] >>> Tarea_Altitud
+[ 56.091] %Light(1): ON
+[ 56.104] --- Tarea_Altitud>>> Tarea_Display
+[ 56.127] ..# Altitude:  10020
+[ 56.147] ..# Pilot_Power:  600
+[ 56.167] ..# Speed:  720
+[ 56.184] ..# Joystick:  81 0
+[ 56.202] >>> Tarea_Velocidad
+[ 56.221] %L(2): off
+[ 56.232] --- Tarea_Ve
+[ 56.244] >>> Tarea_A
+[ 56.255] >>> Tarea_Colision
+[ 56.279] %BEEEEEEEEEEP 4
+[ 56.293] --- Tarea_Colisionltitud
+[ 56.330] %Light(1): ON
+[ 56.343] --- Tarea_Altitudlocidad
+[ 56.361] ..# Pitch:  0
+[ 56.378] ..# Roll:  0
+[ 56.393] ..# Distance:  1500
+[ 56.412] ..# MSSG: Altitud superior a 9500 m
+[ 56.440
+[ 56.444] >>> Tarea_Altitud
+[ 56.477] %Light(1): ON
+[ 56.490] --- Tarea_Altitud
+[
+[ 56.505] >>> Tarea_Colision
+[ 56.529] %BEEEEEEEEEEP 4
+[ 56.543] --- Tarea_Colision 56.504] >>> Tarea_Velocidad
+[ 56.576] %L(2): off
+[ 56.587] --- Tarea_Velocidad] ..# MSSG: Peligro de colision con obstaculo
+[ 56.630] --- Tarea_Display
+[ 56.644] >>> Tarea_Altitud
+[ 56.677] %Light(1): ON
+[ 56.690] --- Tarea_Altitud
+[ 56.755] >>> Tarea_Colision
+[ 56.779] %BEEEEEEEEEEP 4
+[ 56.793] --- Tarea_Colision
+[ 56.808] >>> Tarea_Velocidad
+[ 56.827] %L(2): off
+[ 56.838] -
+[ 56.844] >>> Tarea_Altitud
+[ 56.877] %Light(1): ON
+[ 56.890] --- Tarea_Altitud-- Tarea_Velocidad
+[ 57.000] 
+[ 57.005] >>> Tarea_Colision
+[ 57.029] %BEEEEEEEEEEP 4
+[ 57.044] --- Tarea_Colision
+[ 57.059] >>> Tarea_Altitud
+[ 57.091] %Light(1): ON
+[ 57.104] --- Tarea_Altitud
+[ 57.119] >>> Tarea_Velocidad
+[ 57.137] %L(2): off
+[ 57.149] --- Tarea_Velocidad>>> Tarea_Display
+[ 57.173] ..# Altitude:  10020
+[ 57.192] ..# Pilot_Power:  600
+[ 57.213] ..# Speed:  720
+[ 57.230] ..# Joystick:  81
+[ 57.244] >>> Tarea_A
+[ 57.255] >>> Tarea_Colision
+[ 57.279] %BEEEEEEEEEEP 4
+[ 57.293] --- Tarea_Colisionltitud
+[ 57.330] %Light(1): ON
+[ 57.343] --- Tarea_Altitud 0
+[ 57.362] ..# Pitch:  0
+[ 57.378] ..# Roll:  0
+[ 57.394] ..# Di
+[ 57.402] >>> Tarea_Velocidad
+[ 57.421] %L(2): off
+[ 57.432] --- Tarea_Ve
+[ 57.444] >>> Tarea_Altitud
+[ 57.477] %Light(1): ON
+[ 57.490] --- Tarea_Altitudlo
+[ 57.505] >>> Tarea_Colision
+[ 57.529] %BEEEEEEEEEEP 4
+[ 57.543] --- Tarea_Colisioncidadstance:  1500
+[ 57.571] ..# MSSG: Altitud superior a 9500 m
+[ 57.599] ..# MSSG: Peligro de colision con obstaculo
+[ 57.630] --- Tarea_Displa
+[ 57.644] >>> Tarea_Altitud
+[ 57.677] %Light(1): ON
+[ 57.690] --- Tarea_Altitud
+[ 57.704] >>> Tarea_Velocidad
+[ 57.723] %L(2): off
+[ 57.734] --- Tarea_Velocidady
+[ 57.755] >>> Tarea_Colision
+[ 57.779] %BEEEEEEEEEEP 4
+[ 57.793] --- Tarea_Colision
+[ 57.844] >>> Tarea_Altitud
+[ 57.876] %Light(1): ON
+[ 57.889] --- Tarea_Altitud
+[ 58
+[ 58.
+[ 58.005] >>> Tarea_Colision
+[ 58.030]  Desvio: respuesta (s)  0.024842600
+[ 58.058] %BEEEEEEEEEEP 4
+[ 58.073] --- Tarea_Colision
+[ 58.087] >>> Tarea_Altitud
+[ 58.115] %Light(1): ON
+[ 58.128] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 58.157] %Light(2): ON
+[ 58.170] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 58.197] ..# Altitude:  10020
+[ 58.217] ..# Pilot_Power:  0
+[ 58.236] ..# 
+[ 58.244] >>> Tarea_A
+[ 58.255] >>> Tarea_Colision
+[ 58.280] %BEEEEEEEEEEP 4
+[ 58.294] --- Tarea_Colisionltitud
+[ 58.325] %Light(1): ON
+[ 58.338] --- Tarea_Altitud
+[ 58.352] >>> Tarea_Velocidad
+[ 58.371] %Light(2): ON
+[ 58.384] --- Tarea_VelocidadSpeed:  300
+[ 58.408] ..# Joystick:  0 0
+[ 58.427] ..# Pitch:  0
+[
+[ 58.444] >>> Tarea_Altitud
+[ 58.471] %Light(1): ON
+[ 58.484] --- Tarea_Altitud 58.443] ..# 
+[ 58.505] >>> Tarea_Colision
+[ 58.530] %BEEEEEEEEEEP 4
+[ 58.544] --- Tarea_ColisionRoll:  45
+[ 58.567] ..# Distance:  300
+[ 58.586] ..# MSSG: Alabeo super
+[ 58.603] >>> Tarea_Velocidad
+[ 58.622] %Light(2): ON
+[ 58.634] --- Tare
+[ 58.644] >>> Tarea_Altitud
+[ 58.671] %Light(1): ON
+[ 58.684] --- Tarea_Altituda_Velocidadior a 35 grados
+[ 58.716] ..# MSSG: Altitud superior a 9500 m
+[ 58.743] ..# MSSG: Vel
+[ 58.755] >>> Tarea_Colision
+[ 58.780] %BEEEEEEEEEEP 4
+[ 58.794] --- Tarea_Colisionocidad limitada
+[ 58.820] ..# MSSG: Peligro de colision con o
+[ 58.844] >>> Tarea_Altitud
+[ 58.871] %Light(1): ON
+[ 58.884] --- Tarea_Altitudbstaculo
+[ 58.903] >>> Tarea_Velocidad
+[ 58.921] %Light(2): ON
+[ 58.934] --- Tarea_Velocidad
+[ 58.953] ..# MSSG: Maniobra de desvio en curso
+[ 58.982] --- Tarea_Display
+[ 59.000] 
+[ 59.005] >>> Tarea_Colision
+[ 59.030] %BEEEEEEEEEEP 4
+[ 59.044] --- Tarea_Colision
+[ 59.059] >>> Tarea_Altitud
+[ 59.086] %Light(1): ON
+[ 59.099] --- Tarea_Altitud>>> Tarea_Display
+[ 59.122] ..# Altitude:  10020
+[ 59.142] ..# Pilot_Power:  0
+[ 59.161] ..# Speed:  300
+[ 59.178] ..# Joystick:  0 0
+[ 59.197] 
+[ 59.203] >>> Tarea_Velocidad
+[ 59.221] %Light(2): ON
+[ 59.234] --- Tare
+[ 59.244] >>> Tarea_A
+[ 59.255] >>> Tarea_Colision
+[ 59.280] %BEEEEEEEEEEP 4
+[ 59.294] --- Tarea_Colisionltitud
+[ 59.325] %Light(1): ON
+[ 59.338] --- Tarea_Altituda_Velocidad..# Pitch:  0
+[ 59.368] ..# Roll:  45
+[ 59.384] ..# Distance:  300
+[ 59.403] ..# MSSG: Alabeo superior a 35 grados
+[ 59.431] ..# MSSG: Alti
+[ 59.444] >>> Tarea_Altitud
+[ 59.471] %Light(1): ON
+[ 59.484] --- Tarea_Altitudtud supe
+[ 59
+[ 59.505] >>> Tarea_Colision
+[ 59.529] %BEEEEEEEEEEP 4
+[ 59.544] --- Tarea_Colision.503] >>> Tarea_Velocidad
+[ 59.575] %Light(2): ON
+[ 59.588] --- Tarea_Velocidadrior a 9500 m
+[ 59.614] ..# MSSG: Velocidad limitada
+[ 59.637] ..
+[ 59.644] >>> Tarea_Altitud
+[ 59.671] %Light(1): ON
+[ 59.684] --- Tarea_Altitud# MSSG: Peligro de colision con obstaculo
+[ 59.723] ..# MSSG: Maniobra de desvio en curso
+[ 59.7
+[ 59.755] >>> Tarea_Colision
+[ 59.780] %BEEEEEEEEEEP 4
+[ 59.794] --- Tarea_Colision
+[ 59.809] >>> Tarea_Velocidad
+[ 59.827] %Light(2): ON
+[ 59.84
+[ 59.844] >>> Tarea_Altitud
+[ 59.872] %Light(1): ON
+[ 59.885] --- Tarea_Altitud0] --- Tarea_Velocidad52] --- Tarea_Display
+[ 60.000] 
+[ 60.005] >>> Tarea_Colision
+[ 60.030] --- Tarea_Colision
+[ 60.045] >>> Tarea_Altitud
+[ 60.072] %Light(1): ON
+[ 60.085] --- Tarea_Altitud>>> Ta
+[ 60.102] >>> Tarea_Velocidad
+[ 60.125] %L(2): off
+[ 60.132] --- Tarea_Velocidadrea_Display
+[ 60.153] ..# Altitude:  10020
+[ 60.173] ..# Pilot_Power:  500
+[ 60.193] ..# Speed:  700
+[ 60.211] ..# Joystick:  0 0
+[ 60.229] ..# Pitch:  0
+[ 60.244] >>> Tarea_Al
+[ 60.255] >>> Tarea_Colision
+[ 60.280] --- Tarea_Colisiontitud
+[ 60.310] %Light(1): ON
+[ 60.323] --- Tarea_Altitud
+[ 60.339] ..# Roll:  45
+[ 60.355] ..# Distance:  5555
+[ 60.374] ..# MSSG: Alabeo superior a 35 grados
+[ 60.402] >>> Tarea_Velocidad
+[ 60.421] %L(2): off
+[ 60.432] --- Tarea_Ve
+[ 60.444] >>> Tarea_Altitud
+[ 60.471] %Light(1): ON
+[ 60.484] --- Tarea_Altitudlocidad
+[ 60.5
+[ 60.506] >>> Tarea_Colision
+[ 60.530] --- Tarea_Colision02] ..# MSSG: Altitud superior a 9500 m
+[ 60.569] ..# MSSG: Maniobra de desvio en curso
+[ 60.597] --- Tarea_Display
+[ 60.644] >>> Tarea_Altitud
+[ 60.671] %Light(1): ON
+[ 60.684] --- Tarea_Altitud
+[ 60.702] >>> Tarea_Velocidad
+[ 60.721] %L(2): off
+[ 60.732] --- Tarea_Velocidad
+[ 60.755] >>> Tarea_Colision
+[ 60.780] --- Tarea_Colision
+[ 60.844] >>> Tarea_Altitud
+[ 60.871] %Light(1): ON
+[ 60.884] --- Tarea_Altitud
+[ 61
+[ 61.
+[ 61.005] >>> Tarea_Colision
+[ 61.036] --- Tarea_Colision
+[ 61.050] >>> Tarea_Altitud
+[ 61.083] %Light(1): ON
+[ 61.096] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 61.126] %L(2): off
+[ 61.138] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 61.165] ..# Altitude:  10020
+[ 61.184] ..# Pilot_Power:  500
+[ 61.205] ..# Speed:  600
+[ 61.222] ..# Joystick:  0 0
+[ 61.2
+[ 61.244] >>> Tarea_A
+[ 61.255] >>> Tarea_Colision
+[ 61.279] --- Tarea_Colisionltitud
+[ 61.316] %Light(1): ON
+[ 61.329] --- Tarea_Altitud
+[ 61.343] >>> Tarea_Velocidad
+[ 61.362] %L(2): off
+[ 61.373] --- Tarea_Velocidad40] ..# Pitch:  0
+[ 61.401] ..# Roll:  0
+[ 61.417] ..# Distance:  5555
+[ 61.436] ..# M
+[ 61.444] >>> Tarea_Altitud
+[ 61.477] %Light(1): ON
+[ 61.490] --- Tarea_AltitudSS
+[ 61.505] >>> Tarea_Colision
+[ 61.530] --- Tarea_ColisionG: Altitud superior a 9500 m
+[ 61.563] --- Tarea_Display
+[ 61.602] >>> Tarea_Velocidad
+[ 61.621] %L(2): off
+[ 61.632] --- Tarea_Ve
+[ 61.644] >>> Tarea_Altitud
+[ 61.677] %Light(1): ON
+[ 61.690] --- Tarea_Altitudlocidad
+[ 61.755] >>> Tarea_Colision
+[ 61.779] --- Tarea_Colision
+[ 61.844] >>> Tarea_Altitud
+[ 61.876] %Light(1): ON
+[ 61.889] --- Tarea_Altitud
+[ 61.904] >>> Tarea_Velocidad
+[ 61.922] %L(2): off
+[ 61.934] --- Tarea_Velocidad
+[ 62.000] 
+[ 62.005] >>> Tarea_Colision
+[ 62.030] --- Tarea_Colision
+[ 62.044] >>> Tarea_Altitud
+[ 62.077] %Light(1): ON
+[ 62.090] --- Tarea_Altitud>>> Tarea_Display
+[ 62.113] ..# Altitude:  10020
+[ 62.133] ..# Pilot_Power:  500
+[ 62.153] ..# Speed:  600
+[ 62.170] ..# Joystick:  0 36
+[ 62.190] ..# Pitch:  0
+[ 62.202] >>> Tarea_Velocidad
+[ 62.221] %L(2): off
+[ 62.232] --- Tarea_Ve
+[ 62.244] >>> Tarea_A
+[ 62.255] >>> Tarea_Colision
+[ 62.279] --- Tarea_Colisionltitud
+[ 62.316] %Light(1): ON
+[ 62.329] --- Tarea_Altitudlocidad
+[ 62.350] ..# Roll:  36
+[ 62.366] ..# Distance:  5555
+[ 62.385] ..# MSSG: Alabeo superior a 35 grados
+[ 62.413] ..# MSSG: Altitud superior a 9500 m
+[ 62.4
+[ 62.444] >>> Tarea_Altitud
+[ 62.477] %Light(1): ON
+[ 62.490] --- Tarea_Altitud
+[
+[ 62.505] >>> Tarea_Colision
+[ 62.530] --- Tarea_Colision 62.504] >>> Tarea_Velocidad
+[ 62.562] %L(2): off
+[ 62.573] --- Tarea_Velocidad41] --- Tarea_Display
+[ 62.644] >>> Tarea_Altitud
+[ 62.676] %Light(1): ON
+[ 62.689] --- Tarea_Altitud
+[ 62.755] >>> Tarea_Colision
+[ 62.779] --- Tarea_Colision
+[ 62.802] >>> Tarea_Velocidad
+[ 62.821] %L(2): off
+[ 62.832] --- Tarea_Ve
+[ 62.844] >>> Tarea_Altitud
+[ 62.877] %Light(1): ON
+[ 62.890] --- Tarea_Altitudlocidad
+[ 63.000] 
+[ 63.005] >>> Tarea_Colision
+[ 63.030] --- Tarea_Colision
+[ 63.044] >>> Tarea_Altitud
+[ 63.077] %Light(1): ON
+[ 63.090] --- Tarea_Altitud
+[ 63.105] >>> Tarea_Velocidad
+[ 63.123] %L(2): off
+[ 63.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 63.159] ..# Altitude:  10020
+[ 63.178] ..# Pilot_Power:  500
+[ 63.199] ..# Speed:  700
+[ 63.216] ..# Joystick:  0 36
+[ 63.235] ..# Pit
+[ 63.244] >>> Tarea_A
+[ 63.255] >>> Tarea_Colision
+[ 63.280] --- Tarea_Colisionltitud
+[ 63.316] %Light(1): ON
+[ 63.329] --- Tarea_Altitudch:  0
+[ 63.350] ..# Roll:  36
+[ 63.366] ..# Distance:  5555
+[ 63.386] ..# MSSG: Alabeo super
+[ 63.402] >>> Tarea_Velocidad
+[ 63.421] %L(2): off
+[ 63.432] --- Tarea_Ve
+[ 63.444] >>> Tarea_Altitud
+[ 63.477] %Light(1): ON
+[ 63.490] --- Tarea_Altitudlo
+[ 63.505] >>> Tarea_Colision
+[ 63.529] --- Tarea_Colisioncidadior a 35 grados
+[ 63.558] ..# MSSG: Altitud superior a 9500 m
+[ 63.586] --- Tarea_Display
+[ 63.644] >>> Tarea_Altitud
+[ 63.676] %Light(1): ON
+[ 63.689] --- Tarea_Altitud
+[ 63.704] >>> Tarea_Velocidad
+[ 63.722] %L(2): off
+[ 63.734] --- Tarea_Velocidad
+[ 63.755] >>> Tarea_Colision
+[ 63.779] --- Tarea_Colision
+[ 63.844] >>> Tarea_Altitud
+[ 63.876] %Light(1): ON
+[ 63.889] --- Tarea_Altitud
+[ 64
+[ 64.
+[ 64.005] >>> Tarea_Colision
+[ 64.030] --- Tarea_Colision
+[ 64.044] >>> Tarea_Altitud
+[ 64.077] %Light(1): ON
+[ 64.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 64.120] %L(2): off
+[ 64.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 64.159] ..# Altitude:  10020
+[ 64.178] ..# Pilot_Power:  500
+[ 64.199] ..# Speed:  700
+[ 64.216] ..# Joystick:  0 70
+[ 64.235] ..# Pit
+[ 64.244] >>> Tarea_A
+[ 64.255] >>> Tarea_Colision
+[ 64.280] --- Tarea_Colisionltitud
+[ 64.316] %Light(1): ON
+[ 64.329] --- Tarea_Altitud
+[ 64.343] >>> Tarea_Velocidad
+[ 64.362] %L(2): off
+[ 64.373] --- Tarea_Velocidadch:  0
+[ 64.396] ..# Roll:  45
+[ 64.412] ..# Distance:  5555
+[ 64.431] ..# MSSG: Alabe
+[ 64.444] >>> Tarea_Altitud
+[ 64.477] %Light(1): ON
+[ 64.490] --- Tarea_Altitudo 
+[ 64.505] >>> Tarea_Colision
+[ 64.530] --- Tarea_Colisionsuperior a 35 grados
+[ 64.559] ..# MSSG: Altitud superior a 9500 m
+[ 64.586] --- Tarea_Display
+[ 64.602] >>> Tarea_Velocidad
+[ 64.621] %L(2): off
+[ 64.632] --- Tarea_Ve
+[ 64.644] >>> Tarea_Altitud
+[ 64.677] %Light(1): ON
+[ 64.690] --- Tarea_Altitudlocidad
+[ 64.755] >>> Tarea_Colision
+[ 64.779] --- Tarea_Colision
+[ 64.844] >>> Tarea_Altitud
+[ 64.876] %Light(1): ON
+[ 64.889] --- Tarea_Altitud
+[ 64.904] >>> Tarea_Velocidad
+[ 64.922] %L(2): off
+[ 64.934] --- Tarea_Velocidad
+[ 65.000] 
+[ 65.005] >>> Tarea_Colision
+[ 65.030] --- Tarea_Colision
+[ 65.044] >>> Tarea_Altitud
+[ 65.077] %Light(1): ON
+[ 65.090] --- Tarea_Altitud>>> Tarea_Display
+[ 65.113] ..# Altitude:  10020
+[ 65.133] ..# Pilot_Power:  500
+[ 65.153] ..# Speed:  700
+[ 65.170] ..# Joystick:  0 70
+[ 65.190] ..# Pitch:  0
+[ 65.202] >>> Tarea_Velocidad
+[ 65.221] %L(2): off
+[ 65.232] --- Tarea_Ve
+[ 65.244] >>> Tarea_A
+[ 65.255] >>> Tarea_Colision
+[ 65.279] --- Tarea_Colisionltitud
+[ 65.316] %Light(1): ON
+[ 65.329] --- Tarea_Altitudlocidad
+[ 65.350] ..# Roll:  45
+[ 65.366] ..# Distance:  5555
+[ 65.385] ..# MSSG: Alabeo superior a 35 grados
+[ 65.413] ..# MSSG: Altitud superior a 9500 m
+[ 65.4
+[ 65.444] >>> Tarea_Altitud
+[ 65.477] %Light(1): ON
+[ 65.490] --- Tarea_Altitud
+[
+[ 65.505] >>> Tarea_Colision
+[ 65.530] --- Tarea_Colision 65.504] >>> Tarea_Velocidad
+[ 65.562] %L(2): off
+[ 65.573] --- Tarea_Velocidad41] --- Tarea_Display
+[ 65.644] >>> Tarea_Altitud
+[ 65.676] %Light(1): ON
+[ 65.689] --- Tarea_Altitud
+[ 65.755] >>> Tarea_Colision
+[ 65.779] --- Tarea_Colision
+[ 65.802] >>> Tarea_Velocidad
+[ 65.821] %L(2): off
+[ 65.832] --- Tarea_Ve
+[ 65.844] >>> Tarea_Altitud
+[ 65.877] %Light(1): ON
+[ 65.890] --- Tarea_Altitudlocidad
+[ 66.000] 
+[ 66.005] >>> Tarea_Colision
+[ 66.030] --- Tarea_Colision
+[ 66.044] >>> Tarea_Altitud
+[ 66.077] %Light(1): ON
+[ 66.090] --- Tarea_Altitud
+[ 66.105] >>> Tarea_Velocidad
+[ 66.123] %L(2): off
+[ 66.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 66.159] ..# Altitude:  10020
+[ 66.178] ..# Pilot_Power:  500
+[ 66.199] ..# Speed:  600
+[ 66.216] ..# Joystick:  3-3
+[ 66.234] ..# Pitc
+[ 66.244] >>> Tarea_A
+[ 66.255] >>> Tarea_Colision
+[ 66.280] --- Tarea_Colisionltitud
+[ 66.316] %Light(1): ON
+[ 66.329] --- Tarea_Altitudh:  0
+[ 66.350] ..# Roll:  0
+[ 66.365] ..# Distance:  5555
+[ 66.385] ..# MSSG: Altitud superi
+[ 66.402] >>> Tarea_Velocidad
+[ 66.421] %L(2): off
+[ 66.432] --- Tarea_Ve
+[ 66.444] >>> Tarea_Altitud
+[ 66.477] %Light(1): ON
+[ 66.490] --- Tarea_Altitudlo
+[ 66.505] >>> Tarea_Colision
+[ 66.529] --- Tarea_Colisioncidador a 9500 m
+[ 66.556] --- Tarea_Display
+[ 66.644] >>> Tarea_Altitud
+[ 66.676] %Light(1): ON
+[ 66.689] --- Tarea_Altitud
+[ 66.704] >>> Tarea_Velocidad
+[ 66.722] %L(2): off
+[ 66.734] --- Tarea_Velocidad
+[ 66.755] >>> Tarea_Colision
+[ 66.779] --- Tarea_Colision
+[ 66.844] >>> Tarea_Altitud
+[ 66.876] %Light(1): ON
+[ 66.889] --- Tarea_Altitud
+[ 67
+[ 67.
+[ 67.005] >>> Tarea_Colision
+[ 67.030] --- Tarea_Colision
+[ 67.044] >>> Tarea_Altitud
+[ 67.077] %Light(1): ON
+[ 67.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 67.120] %L(2): off
+[ 67.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 67.159] ..# Altitude:  10020
+[ 67.178] ..# Pilot_Power:  500
+[ 67.199] ..# Speed:  600
+[ 67.216] ..# Joystick:  3-3
+[ 67.234] ..# Pitc
+[ 67.244] >>> Tarea_A
+[ 67.255] >>> Tarea_Colision
+[ 67.280] --- Tarea_Colisionltitud
+[ 67.316] %Light(1): ON
+[ 67.329] --- Tarea_Altitud
+[ 67.343] >>> Tarea_Velocidad
+[ 67.362] %L(2): off
+[ 67.373] --- Tarea_Velocidadh:  0
+[ 67.395] ..# Roll:  0
+[ 67.411] ..# Distance:  5555
+[ 67.430] ..# MSSG: Altitud
+[ 67.444] >>> Tarea_Altitud
+[ 67.477] %Light(1): ON
+[ 67.490] --- Tarea_Altitud s
+[ 67.505] >>> Tarea_Colision
+[ 67.530] --- Tarea_Colisionuperior a 9500 m
+[ 67.557] --- Tarea_Display
+[ 67.602] >>> Tarea_Velocidad
+[ 67.621] %L(2): off
+[ 67.632] --- Tarea_Ve
+[ 67.644] >>> Tarea_Altitud
+[ 67.677] %Light(1): ON
+[ 67.690] --- Tarea_Altitudlocidad
+[ 67.755] >>> Tarea_Colision
+[ 67.779] --- Tarea_Colision
+[ 67.844] >>> Tarea_Altitud
+[ 67.876] %Light(1): ON
+[ 67.889] --- Tarea_Altitud
+[ 67.904] >>> Tarea_Velocidad
+[ 67.922] %L(2): off
+[ 67.934] --- Tarea_Velocidad
+[ 68.000] 
+[ 68.005] >>> Tarea_Colision
+[ 68.030] --- Tarea_Colision
+[ 68.044] >>> Tarea_Altitud
+[ 68.077] %Light(1): ON
+[ 68.090] --- Tarea_Altitud>>> Tarea_Display
+[ 68.113] ..# Altitude:  10020
+[ 68.133] ..# Pilot_Power:  500
+[ 68.153] ..# Speed:  600
+[ 68.170] ..# Joystick:  40 0
+[ 68.190] ..# Pitch:  0
+[ 68.202] >>> Tarea_Velocidad
+[ 68.221] %L(2): off
+[ 68.232] --- Tarea_Ve
+[ 68.244] >>> Tarea_A
+[ 68.255] >>> Tarea_Colision
+[ 68.279] --- Tarea_Colisionltitud
+[ 68.316] %Light(1): ON
+[ 68.329] --- Tarea_Altitudlocidad
+[ 68.350] ..# Roll:  0
+[ 68.365] ..# Distance:  5555
+[ 68.384] ..# MSSG: Altitud superior a 9500 m
+[ 68.412] --- Tarea_Display
+[ 68.444] >>> Tarea_Altitud
+[ 68.477] %Light(1): ON
+[ 68.489] --- Tarea_Altitud
+[
+[ 68.505] >>> Tarea_Colision
+[ 68.529] --- Tarea_Colision 68.504] >>> Tarea_Velocidad
+[ 68.562] %L(2): off
+[ 68.573] --- Tarea_Velocidad
+[ 68.644] >>> Tarea_Altitud
+[ 68.676] %Light(1): ON
+[ 68.689] --- Tarea_Altitud
+[ 68.755] >>> Tarea_Colision
+[ 68.779] --- Tarea_Colision
+[ 68.802] >>> Tarea_Velocidad
+[ 68.821] %L(2): off
+[ 68.832] --- Tarea_Ve
+[ 68.844] >>> Tarea_Altitud
+[ 68.877] %Light(1): ON
+[ 68.890] --- Tarea_Altitudlocidad
+[ 69.000] 
+[ 69.005] >>> Tarea_Colision
+[ 69.030] --- Tarea_Colision
+[ 69.044] >>> Tarea_Altitud
+[ 69.077] %Light(1): ON
+[ 69.090] --- Tarea_Altitud
+[ 69.105] >>> Tarea_Velocidad
+[ 69.123] %L(2): off
+[ 69.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 69.159] ..# Altitude:  10020
+[ 69.178] ..# Pilot_Power:  500
+[ 69.199] ..# Speed:  600
+[ 69.216] ..# Joystick:  40 0
+[ 69.235] ..# Pit
+[ 69.244] >>> Tarea_A
+[ 69.255] >>> Tarea_Colision
+[ 69.280] --- Tarea_Colisionltitud
+[ 69.316] %Light(1): ON
+[ 69.329] --- Tarea_Altitudch:  0
+[ 69.350] ..# Roll:  0
+[ 69.366] ..# Distance:  5555
+[ 69.385] ..# MSSG: Altitud super
+[ 69.402] >>> Tarea_Velocidad
+[ 69.421] %L(2): off
+[ 69.432] --- Tarea_Ve
+[ 69.444] >>> Tarea_Altitud
+[ 69.477] %Light(1): ON
+[ 69.490] --- Tarea_Altitudlo
+[ 69.505] >>> Tarea_Colision
+[ 69.529] --- Tarea_Colisioncidadior a 9500 m
+[ 69.557] --- Tarea_Display
+[ 69.644] >>> Tarea_Altitud
+[ 69.676] %Light(1): ON
+[ 69.689] --- Tarea_Altitud
+[ 69.704] >>> Tarea_Velocidad
+[ 69.722] %L(2): off
+[ 69.734] --- Tarea_Velocidad
+[ 69.755] >>> Tarea_Colision
+[ 69.779] --- Tarea_Colision
+[ 69.844] >>> Tarea_Altitud
+[ 69.876] %Light(1): ON
+[ 69.889] --- Tarea_Altitud
+[ 70
+[ 70.
+[ 70.005] >>> Tarea_Colision
+[ 70.030] --- Tarea_Colision
+[ 70.044] >>> Tarea_Altitud
+[ 70.077] %Light(1): ON
+[ 70.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 70.120] %Light(2): ON
+[ 70.133] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 70.160] ..# Altitude:  10020
+[ 70.180] ..# Pilot_Power:  900
+[ 70.200] ..# Speed:  1000
+[ 70.218] ..# Joystick:  20 0
+[ 70.237] ..#
+[ 70.244] >>> Tarea_A
+[ 70.255] >>> Tarea_Colision
+[ 70.280] --- Tarea_Colisionltitud
+[ 70.316] %Light(1): ON
+[ 70.329] --- Tarea_Altitud
+[ 70.343] >>> Tarea_Velocidad
+[ 70.362] %Light(2): ON
+[ 70.375] --- Tarea_Velocidad Pitch:  0
+[ 70.399] ..# Roll:  0
+[ 70.415] ..# Distance:  5555
+[ 70.434] ..# MSSG
+[ 70.444] >>> Tarea_Altitud
+[ 70.477] %Light(1): ON
+[ 70.490] --- Tarea_Altitud: A
+[ 70.505] >>> Tarea_Colision
+[ 70.530] --- Tarea_Colisionltitud superior a 9500 m
+[ 70.561] ..# MSSG: Velocidad limitada
+[ 70.584] --- Tarea_Display
+[ 70.602] >>> Tarea_Velocidad
+[ 70.621] %Light(2): ON
+[ 70.634] --- Tarea
+[ 70.644] >>> Tarea_Altitud
+[ 70.677] %Light(1): ON
+[ 70.690] --- Tarea_Altitud_Velocidad
+[ 70.755] >>> Tarea_Colision
+[ 70.779] --- Tarea_Colision
+[ 70.844] >>> Tarea_Altitud
+[ 70.876] %Light(1): ON
+[ 70.889] --- Tarea_Altitud
+[ 70.904] >>> Tarea_Velocidad
+[ 70.922] %Light(2): ON
+[ 70.935] --- Tarea_Velocidad
+[ 71.000] 
+[ 71.005] >>> Tarea_Colision
+[ 71.030] --- Tarea_Colision
+[ 71.044] >>> Tarea_Altitud
+[ 71.077] %Light(1): ON
+[ 71.090] --- Tarea_Altitud>>> Tarea_Display
+[ 71.113] ..# Altitude:  10020
+[ 71.133] ..# Pilot_Power:  900
+[ 71.153] ..# Speed:  1000
+[ 71.171] ..# Joystick:  20 0
+[ 71.190] ..# Pitch:  0
+[ 71.202] >>> Tarea_Velocidad
+[ 71.221] %Light(2): ON
+[ 71.234] --- Tarea
+[ 71.244] >>> Tarea_A
+[ 71.255] >>> Tarea_Colision
+[ 71.280] --- Tarea_Colisionltitud
+[ 71.316] %Light(1): ON
+[ 71.329] --- Tarea_Altitud_Velocidad
+[ 71.352] ..# Roll:  0
+[ 71.368] ..# Distance:  5555
+[ 71.387] ..# MSSG: Altitud superior a 9500 m
+[ 71.414] ..# MSSG: Velocidad limitada
+[ 71.438] -
+[ 71.444] >>> Tarea_Altitud
+[ 71.477] %Light(1): ON
+[ 71.490] --- Tarea_Altitud
+[
+[ 71.505] >>> Tarea_Colision
+[ 71.529] --- Tarea_Colision 71.504] >>> Tarea_Velocidad
+[ 71.562] %Light(2): ON
+[ 71.575] --- Tarea_Velocidad-- Tarea_Display
+[ 71.644] >>> Tarea_Altitud
+[ 71.676] %Light(1): ON
+[ 71.689] --- Tarea_Altitud
+[ 71.755] >>> Tarea_Colision
+[ 71.779] --- Tarea_Colision
+[ 71.802] >>> Tarea_Velocidad
+[ 71.821] %Light(2): ON
+[ 71.834] --- Tarea
+[ 71.844] >>> Tarea_Altitud
+[ 71.877] %Light(1): ON
+[ 71.890] --- Tarea_Altitud_Velocidad
+[ 72.000] 
+[ 72.005] >>> Tarea_Colision
+[ 72.030] --- Tarea_Colision
+[ 72.044] >>> Tarea_Altitud
+[ 72.077] %Light(1): ON
+[ 72.090] --- Tarea_Altitud
+[ 72.105] >>> Tarea_Velocidad
+[ 72.123] %Light(2): ON
+[ 72.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 72.160] ..# Altitude:  10020
+[ 72.180] ..# Pilot_Power:  200
+[ 72.200] ..# Speed:  300
+[ 72.217] ..# Joystick:  40 0
+[ 72.237] ..# 
+[ 72.244] >>> Tarea_A
+[ 72.255] >>> Tarea_Colision
+[ 72.280] --- Tarea_Colisionltitud
+[ 72.316] %Light(1): ON
+[ 72.329] --- Tarea_AltitudPitch:  0
+[ 72.352] ..# Roll:  0
+[ 72.367] ..# Distance:  5555
+[ 72.387] ..# MSSG: Altitud su
+[ 72.402] >>> Tarea_Velocidad
+[ 72.421] %Light(2): ON
+[ 72.434] --- Tarea
+[ 72.444] >>> Tarea_Altitud
+[ 72.477] %Light(1): ON
+[ 72.490] --- Tarea_Altitud_V
+[ 72.505] >>> Tarea_Colision
+[ 72.529] --- Tarea_Colisionelocidadperior a 9500 m
+[ 72.560] ..# MSSG: Velocidad limitada
+[ 72.584] --- Tarea_Display
+[ 72.644] >>> Tarea_Altitud
+[ 72.676] %Light(1): ON
+[ 72.689] --- Tarea_Altitud
+[ 72.704] >>> Tarea_Velocidad
+[ 72.722] %Light(2): ON
+[ 72.735] --- Tarea_Velocidad
+[ 72.755] >>> Tarea_Colision
+[ 72.779] --- Tarea_Colision
+[ 72.844] >>> Tarea_Altitud
+[ 72.876] %Light(1): ON
+[ 72.889] --- Tarea_Altitud
+[ 73
+[ 73.
+[ 73.005] >>> Tarea_Colision
+[ 73.030] --- Tarea_Colision
+[ 73.044] >>> Tarea_Altitud
+[ 73.077] %Light(1): ON
+[ 73.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 73.120] %Light(2): ON
+[ 73.133] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 73.160] ..# Altitude:  10020
+[ 73.180] ..# Pilot_Power:  200
+[ 73.200] ..# Speed:  300
+[ 73.217] ..# Joystick:  40 0
+[ 73.237] ..# 
+[ 73.244] >>> Tarea_A
+[ 73.255] >>> Tarea_Colision
+[ 73.280] --- Tarea_Colisionltitud
+[ 73.316] %Light(1): ON
+[ 73.329] --- Tarea_Altitud
+[ 73.343] >>> Tarea_Velocidad
+[ 73.362] %Light(2): ON
+[ 73.375] --- Tarea_VelocidadPitch:  0
+[ 73.399] ..# Roll:  0
+[ 73.414] ..# Distance:  5555
+[ 73.434] ..# MSSG: 
+[ 73.444] >>> Tarea_Altitud
+[ 73.477] %Light(1): ON
+[ 73.490] --- Tarea_AltitudAl
+[ 73.505] >>> Tarea_Colision
+[ 73.530] --- Tarea_Colisiontitud superior a 9500 m
+[ 73.560] ..# MSSG: Velocidad limitada
+[ 73.584] --- Tarea_Display
+[ 73.602] >>> Tarea_Velocidad
+[ 73.621] %Light(2): ON
+[ 73.634] --- Tarea
+[ 73.644] >>> Tarea_Altitud
+[ 73.677] %Light(1): ON
+[ 73.690] --- Tarea_Altitud_Velocidad
+[ 73.755] >>> Tarea_Colision
+[ 73.779] --- Tarea_Colision
+[ 73.844] >>> Tarea_Altitud
+[ 73.876] %Light(1): ON
+[ 73.889] --- Tarea_Altitud
+[ 73.904] >>> Tarea_Velocidad
+[ 73.922] %Light(2): ON
+[ 73.935] --- Tarea_Velocidad
+[ 74.000] 
+[ 74.005] >>> Tarea_Colision
+[ 74.030] --- Tarea_Colision
+[ 74.044] >>> Tarea_Altitud
+[ 74.077] %Light(1): ON
+[ 74.090] --- Tarea_Altitud>>> Tarea_Display
+[ 74.113] ..# Altitude:  10020
+[ 74.133] ..# Pilot_Power:  200
+[ 74.153] ..# Speed:  300
+[ 74.170] ..# Joystick:  81 0
+[ 74.190] ..# Pitch:  0
+[ 74.202] >>> Tarea_Velocidad
+[ 74.221] %L(2): off
+[ 74.232] --- Tarea_Ve
+[ 74.244] >>> Tarea_A
+[ 74.255] >>> Tarea_Colision
+[ 74.279] --- Tarea_Colisionltitud
+[ 74.316] %Light(1): ON
+[ 74.329] --- Tarea_Altitudlocidad
+[ 74.350] ..# Roll:  0
+[ 74.365] ..# Distance:  5555
+[ 74.384] ..# MSSG: Altitud superior a 9500 m
+[ 74.412] ..# MSSG: Velocidad limitada
+[ 74.436] --- Ta
+[ 74.444] >>> Tarea_Altitud
+[ 74.477] %Light(1): ON
+[ 74.490] --- Tarea_Altitud
+[
+[ 74.505] >>> Tarea_Colision
+[ 74.530] --- Tarea_Colision 74.504] >>> Tarea_Velocidad
+[ 74.562] %L(2): off
+[ 74.573] --- Tarea_Velocidadrea_Display
+[ 74.644] >>> Tarea_Altitud
+[ 74.676] %Light(1): ON
+[ 74.689] --- Tarea_Altitud
+[ 74.755] >>> Tarea_Colision
+[ 74.779] --- Tarea_Colision
+[ 74.802] >>> Tarea_Velocidad
+[ 74.821] %L(2): off
+[ 74.832] --- Tarea_Ve
+[ 74.844] >>> Tarea_Altitud
+[ 74.877] %Light(1): ON
+[ 74.890] --- Tarea_Altitudlocidad
+[ 75.000] 
+[ 75.005] >>> Tarea_Colision
+[ 75.030] --- Tarea_Colision
+[ 75.044] >>> Tarea_Altitud
+[ 75.077] %Light(1): ON
+[ 75.090] --- Tarea_Altitud
+[ 75.105] >>> Tarea_Velocidad
+[ 75.123] %L(2): off
+[ 75.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 75.159] ..# Altitude:  10020
+[ 75.178] ..# Pilot_Power:  600
+[ 75.199] ..# Speed:  720
+[ 75.216] ..# Joystick:  81 0
+[ 75.235] ..# Pit
+[ 75.244] >>> Tarea_A
+[ 75.255] >>> Tarea_Colision
+[ 75.280] --- Tarea_Colisionltitud
+[ 75.316] %Light(1): ON
+[ 75.329] --- Tarea_Altitudch:  0
+[ 75.350] ..# Roll:  0
+[ 75.366] ..# Distance:  5555
+[ 75.385] ..# MSSG: Altitud super
+[ 75.402] >>> Tarea_Velocidad
+[ 75.421] %L(2): off
+[ 75.432] --- Tarea_Ve
+[ 75.444] >>> Tarea_Altitud
+[ 75.477] %Light(1): ON
+[ 75.490] --- Tarea_Altitudlo
+[ 75.505] >>> Tarea_Colision
+[ 75.529] --- Tarea_Colisioncidadior a 9500 m
+[ 75.557] --- Tarea_Display
+[ 75.644] >>> Tarea_Altitud
+[ 75.676] %Light(1): ON
+[ 75.689] --- Tarea_Altitud
+[ 75.704] >>> Tarea_Velocidad
+[ 75.722] %L(2): off
+[ 75.734] --- Tarea_Velocidad
+[ 75.755] >>> Tarea_Colision
+[ 75.779] --- Tarea_Colision
+[ 75.844] >>> Tarea_Altitud
+[ 75.876] %Light(1): ON
+[ 75.889] --- Tarea_Altitud
+[ 76
+[ 76.
+[ 76.005] >>> Tarea_Colision
+[ 76.029] %BEEEEEEEEEEP 4
+[ 76.044] --- Tarea_Colision
+[ 76.058] >>> Tarea_Altitud
+[ 76.091] %Light(1): ON
+[ 76.104] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 76.134] %L(2): off
+[ 76.145] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 76.173] ..# Altitude:  10020
+[ 76.192] ..# Pilot_Power:  600
+[ 76.213] ..# Speed:  720
+[ 76.230] ..# Joystick:  81
+[ 76.244] >>> Tarea_A
+[ 76.255] >>> Tarea_Colision
+[ 76.279] %BEEEEEEEEEEP 4
+[ 76.293] --- Tarea_Colisionltitud
+[ 76.330] %Light(1): ON
+[ 76.343] --- Tarea_Altitud
+[ 76.357] >>> Tarea_Velocidad
+[ 76.376] %L(2): off
+[ 76.387] --- Tarea_Velocidad 0
+[ 76.407] ..# Pitch:  0
+[ 76.423] ..# Roll:  0
+[ 76.439]
+[ 76.444] >>> Tarea_Altitud
+[ 76.477] %Light(1): ON
+[ 76.490] --- Tarea_Altitud .
+[ 76.505] >>> Tarea_Colision
+[ 76.529] %BEEEEEEEEEEP 4
+[ 76.543] --- Tarea_Colision.# Distance:  1500
+[ 76.571] ..# MSSG: Altitud superior a 9500 m
+[ 76.59
+[ 76.603] >>> Tarea_Velocidad
+[ 76.621] %L(2): off
+[ 76.633] --- Tarea_V
+[ 76.644] >>> Tarea_Altitud
+[ 76.677] %Light(1): ON
+[ 76.690] --- Tarea_Altitudelocidad9] ..# MSSG: Peligro de colision con obstaculo
+[ 76.736] --- Tarea_Display
+[ 76.755] >>> Tarea_Colision
+[ 76.779] %BEEEEEEEEEEP 4
+[ 76.793] --- Tarea_Colision
+[ 76.844] >>> Tarea_Altitud
+[ 76.876] %Light(1): ON
+[ 76.889] --- Tarea_Altitud
+[ 76.904] >>> Tarea_Velocidad
+[ 76.922] %L(2): off
+[ 76.934] --- Tarea_Velocidad
+[ 77.000] 
+[ 77.005] >>> Tarea_Colision
+[ 77.029] %BEEEEEEEEEEP 4
+[ 77.044] --- Tarea_Colision
+[ 77.059] >>> Tarea_Altitud
+[ 77.091] %Light(1): ON
+[ 77.104] --- Tarea_Altitud>>> Tarea_Display
+[ 77.127] ..# Altitude:  10020
+[ 77.147] ..# Pilot_Power:  600
+[ 77.167] ..# Speed:  720
+[ 77.184] ..# Joystick:  81 0
+[ 77.202] >>> Tarea_Velocidad
+[ 77.221] %L(2): off
+[ 77.232] --- Tarea_Ve
+[ 77.244] >>> Tarea_A
+[ 77.255] >>> Tarea_Colision
+[ 77.279] %BEEEEEEEEEEP 4
+[ 77.293] --- Tarea_Colisionltitud
+[ 77.330] %Light(1): ON
+[ 77.343] --- Tarea_Altitudlocidad
+[ 77.361] ..# Pitch:  0
+[ 77.378] ..# Roll:  0
+[ 77.393] ..# Distance:  1500
+[ 77.412] ..# MSSG: Altitud superior a 9500 m
+[ 77.440
+[ 77.444] >>> Tarea_Altitud
+[ 77.477] %Light(1): ON
+[ 77.490] --- Tarea_Altitud
+[
+[ 77.505] >>> Tarea_Colision
+[ 77.529] %BEEEEEEEEEEP 4
+[ 77.543] --- Tarea_Colision 77.504] >>> Tarea_Velocidad
+[ 77.576] %L(2): off
+[ 77.587] --- Tarea_Velocidad] ..# MSSG: Peligro de colision con obstaculo
+[ 77.630] --- Tarea_Display
+[ 77.644] >>> Tarea_Altitud
+[ 77.677] %Light(1): ON
+[ 77.690] --- Tarea_Altitud
+[ 77.755] >>> Tarea_Colision
+[ 77.779] %BEEEEEEEEEEP 4
+[ 77.793] --- Tarea_Colision
+[ 77.808] >>> Tarea_Velocidad
+[ 77.827] %L(2): off
+[ 77.838] -
+[ 77.844] >>> Tarea_Altitud
+[ 77.877] %Light(1): ON
+[ 77.890] --- Tarea_Altitud-- Tarea_Velocidad
+[ 78.000] 
+[ 78.005] >>> Tarea_Colision
+[ 78.030]  Desvio: respuesta (s)  0.024841800
+[ 78.058] %BEEEEEEEEEEP 4
+[ 78.073] --- Tarea_Colision
+[ 78.087] >>> Tarea_Altitud
+[ 78.115] %Light(1): ON
+[ 78.128] --- Tarea_Altitud
+[ 78.142] >>> Tarea_Velocidad
+[ 78.161] %Light(2): ON
+[ 78.174] --- Tarea_Velocidad>>> Tarea_Display
+[ 78.198] ..# Altitude:  10020
+[ 78.217] ..# Pilot_Power:  0
+[ 78.237] ..# 
+[ 78.244] >>> Tarea_A
+[ 78.256] >>> Tarea_Colision
+[ 78.280] %BEEEEEEEEEEP 4
+[ 78.294] --- Tarea_Colisionltitud
+[ 78.325] %Light(1): ON
+[ 78.338] --- Tarea_AltitudSpeed:  300
+[ 78.362] ..# Joystick:  0 0
+[ 78.380] ..# Pitch:  0
+[ 78.397] .
+[ 78.403] >>> Tarea_Velocidad
+[ 78.421] %Light(2): ON
+[ 78.434] --- Tare
+[ 78.444] >>> Tarea_Altitud
+[ 78.471] %Light(1): ON
+[ 78.484] --- Tarea_Altituda_Velocidad.# 
+[ 78.506] >>> Tarea_Colision
+[ 78.530] %BEEEEEEEEEEP 4
+[ 78.544] --- Tarea_ColisionRoll:  45
+[ 78.567] ..# Distance:  300
+[ 78.586] ..# MSSG: Alabeo superior a 35 grados
+[ 78.615] ..# MSSG: Altitud superior a 9500 m
+[ 7
+[ 78.644] >>> Tarea_Altitud
+[ 78.671] %Light(1): ON
+[ 78.684] --- Tarea_Altitud8.642] .
+[ 78.703] >>> Tarea_Velocidad
+[ 78.721] %Light(2): ON
+[ 78.734] --- Tarea_Velocidad.# MSSG: Ve
+[ 78.755] >>> Tarea_Colision
+[ 78.779] %BEEEEEEEEEEP 4
+[ 78.794] --- Tarea_Colisionlocidad limitada
+[ 78.821] ..# MSSG: Peligro de colision con o
+[ 78.844] >>> Tarea_Altitud
+[ 78.871] %Light(1): ON
+[ 78.884] --- Tarea_Altitudbstaculo
+[ 78.907] ..# MSSG: Maniobra de desvio en curso
+[ 78.935] --- Tarea_Display
+[ 79
+[ 79.
+[ 79.005] >>> Tarea_Colision
+[ 79.030] %BEEEEEEEEEEP 4
+[ 79.044] --- Tarea_Colision
+[ 79.059] >>> Tarea_Altitud
+[ 79.086] %Light(1): ON
+[ 79.099] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 79.129] %Light(2): ON
+[ 79.142] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 79.169] ..# Altitude:  10020
+[ 79.189] ..# Pilot_Power:  0
+[ 79.208] ..# Speed:  300
+[ 79.225] ..# Joystick:  0 0
+[ 79.244] >>> Tarea_Al
+[ 79.255] >>> Tarea_Colision
+[ 79.280] %BEEEEEEEEEEP 4
+[ 79.294] --- Tarea_Colisiontitud
+[ 79.324] %Light(1): ON
+[ 79.337] --- Tarea_Altitud
+[ 79.352] >>> Tarea_Velocidad
+[ 79.370] %Light(2): ON
+[ 79.383] --- Tarea_Velocidad
+[ 79.399] ..# Pitch:  0
+[ 79.415] ..# Roll:  45
+[ 79.431] ..# Distance:  
+[ 79.444] >>> Tarea_Altitud
+[ 79.471] %Light(1): ON
+[ 79.484] --- Tarea_Altitud300
+[
+[ 79.505] >>> Tarea_Colision
+[ 79.529] %BEEEEEEEEEEP 4
+[ 79.544] --- Tarea_Colision 79.504] ..# MSSG: Alabeo superior a 35 grados
+[ 79.586] ..# MSSG: Altitud supe
+[ 79.603] >>> Tarea_Velocidad
+[ 79.622] %Light(2): ON
+[ 79.634] --- Tare
+[ 79.644] >>> Tarea_Altitud
+[ 79.671] %Light(1): ON
+[ 79.684] --- Tarea_Altituda_Velocidadrior a 9500 m
+[ 79.715] ..# MSSG: Velocidad limitada
+[ 79.739] ..# MSSG: Peligro de c
+[ 79.755] >>> Tarea_Colision
+[ 79.780] %BEEEEEEEEEEP 4
+[ 79.794] --- Tarea_Colisionolision con obstaculo
+[ 79.824] ..# MSSG: Maniobra de desvio 
+[ 79.844] >>> Tarea_Altitud
+[ 79.871] %Light(1): ON
+[ 79.884] --- Tarea_Altituden curso
+[ 79.902] >>> Tarea_Velocidad
+[ 79.921] %Light(2): ON
+[ 79.934] --- Tarea_Velocidad
+[ 79.953] --- Tarea_Display
+[ 80.000] 
+[ 80.005] >>> Tarea_Colision
+[ 80.030] --- Tarea_Colision
+[ 80.045] >>> Tarea_Altitud
+[ 80.072] %Light(1): ON
+[ 80.085] --- Tarea_Altitud>>> Tarea_Display
+[ 80.108] ..# Altitude:  10020
+[ 80.128] ..# Pilot_Power:  0
+[ 80.147] ..# Speed:  300
+[ 80.164] ..# Joystick:  0 0
+[ 80.183] ..# Pitch:  0
+[ 80.1
+[ 80.203] >>> Tarea_Velocidad
+[ 80.221] %L(2): off
+[ 80.233] --- Tarea_Ve
+[ 80.244] >>> Tarea_
+[ 80.255] >>> Tarea_Colision
+[ 80.280] --- Tarea_ColisionAltitud
+[ 80.311] %Light(1): ON
+[ 80.324] --- Tarea_Altitudlocidad99] ..# Roll:  45
+[ 80.354] ..# Distance:  5555
+[ 80.374] ..# MSSG: Alabeo superior a 35 grados
+[ 80.402] ..# MSSG: Altitud superior a 9500 m
+[ 80.429] ..# MSSG: Velocida
+[ 80.444] >>> Tarea_Altitud
+[ 80.471] %Light(1): ON
+[ 80.484] --- Tarea_Altitudd limita
+[ 80
+[ 80.505] >>> Tarea_Colision
+[ 80.530] --- Tarea_Colision.503] >>> Tarea_Velocidad
+[ 80.561] %L(2): off
+[ 80.572] --- Tarea_Velocidadda
+[ 80.592] ..# MSSG: Maniobra de desvio en curso
+[ 80.621] --- Tarea_Display
+[ 80.644] >>> Tarea_Altitud
+[ 80.671] %Light(1): ON
+[ 80.684] --- Tarea_Altitud
+[ 80.755] >>> Tarea_Colision
+[ 80.780] --- Tarea_Colision
+[ 80.802] >>> Tarea_Velocidad
+[ 80.821] %L(2): off
+[ 80.832] --- Tarea_Ve
+[ 80.844] >>> Tarea_Altitud
+[ 80.871] %Light(1): ON
+[ 80.884] --- Tarea_Altitudlocidad
+[ 81.000] 
+[ 81.005] >>> Tarea_Colision
+[ 81.036] --- Tarea_Colision
+[ 81.050] >>> Tarea_Altitud
+[ 81.083] %Light(1): ON
+[ 81.096] --- Tarea_Altitud
+[ 81.111] >>> Tarea_Velocidad
+[ 81.129] %L(2): off
+[ 81.141] --- Tarea_Velocidad>>> Tarea_Display
+[ 81.165] ..# Altitude:  10020
+[ 81.184] ..# Pilot_Power:  500
+[ 81.205] ..# Speed:  600
+[ 81.222] ..# Joystick:  0 0
+[ 81.2
+[ 81.244] >>> Tarea_A
+[ 81.255] >>> Tarea_Colision
+[ 81.279] --- Tarea_Colisionltitud
+[ 81.316] %Light(1): ON
+[ 81.329] --- Tarea_Altitud40] ..# Pitch:  0
+[ 81.356] ..# Roll:  0
+[ 81.371] ..# Distance:  5555
+[ 81.391] ..# MSSG: Alt
+[ 81.403] >>> Tarea_Velocidad
+[ 81.421] %L(2): off
+[ 81.433] --- Tarea_V
+[ 81.444] >>> Tarea_Altitud
+[ 81.477] %Light(1): ON
+[ 81.490] --- Tarea_Altitudel
+[ 81.505] >>> Tarea_Colision
+[ 81.529] --- Tarea_Colisionocidaditud superior a 9500 m
+[ 81.562] --- Tarea_Display
+[ 81.644] >>> Tarea_Altitud
+[ 81.676] %Light(1): ON
+[ 81.689] --- Tarea_Altitud
+[ 81.704] >>> Tarea_Velocidad
+[ 81.722] %L(2): off
+[ 81.734] --- Tarea_Velocidad
+[ 81.755] >>> Tarea_Colision
+[ 81.779] --- Tarea_Colision
+[ 81.844] >>> Tarea_Altitud
+[ 81.876] %Light(1): ON
+[ 81.889] --- Tarea_Altitud
+[ 82
+[ 82.
+[ 82.005] >>> Tarea_Colision
+[ 82.030] --- Tarea_Colision
+[ 82.044] >>> Tarea_Altitud
+[ 82.077] %Light(1): ON
+[ 82.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 82.120] %L(2): off
+[ 82.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 82.159] ..# Altitude:  10020
+[ 82.178] ..# Pilot_Power:  500
+[ 82.199] ..# Speed:  700
+[ 82.216] ..# Joystick:  0 36
+[ 82.235] ..# Pit
+[ 82.244] >>> Tarea_A
+[ 82.255] >>> Tarea_Colision
+[ 82.280] --- Tarea_Colisionltitud
+[ 82.316] %Light(1): ON
+[ 82.329] --- Tarea_Altitud
+[ 82.343] >>> Tarea_Velocidad
+[ 82.362] %L(2): off
+[ 82.373] --- Tarea_Velocidadch:  0
+[ 82.396] ..# Roll:  36
+[ 82.412] ..# Distance:  5555
+[ 82.431] ..# MSSG: Alabe
+[ 82.444] >>> Tarea_Altitud
+[ 82.477] %Light(1): ON
+[ 82.490] --- Tarea_Altitudo 
+[ 82.505] >>> Tarea_Colision
+[ 82.530] --- Tarea_Colisionsuperior a 35 grados
+[ 82.559] ..# MSSG: Altitud superior a 9500 m
+[ 82.586] --- Tarea_Display
+[ 82.602] >>> Tarea_Velocidad
+[ 82.621] %L(2): off
+[ 82.632] --- Tarea_Ve
+[ 82.644] >>> Tarea_Altitud
+[ 82.677] %Light(1): ON
+[ 82.690] --- Tarea_Altitudlocidad
+[ 82.755] >>> Tarea_Colision
+[ 82.779] --- Tarea_Colision
+[ 82.844] >>> Tarea_Altitud
+[ 82.876] %Light(1): ON
+[ 82.889] --- Tarea_Altitud
+[ 82.904] >>> Tarea_Velocidad
+[ 82.922] %L(2): off
+[ 82.934] --- Tarea_Velocidad
+[ 83.000] 
+[ 83.005] >>> Tarea_Colision
+[ 83.030] --- Tarea_Colision
+[ 83.044] >>> Tarea_Altitud
+[ 83.077] %Light(1): ON
+[ 83.090] --- Tarea_Altitud>>> Tarea_Display
+[ 83.113] ..# Altitude:  10020
+[ 83.133] ..# Pilot_Power:  500
+[ 83.153] ..# Speed:  700
+[ 83.170] ..# Joystick:  0 36
+[ 83.190] ..# Pitch:  0
+[ 83.202] >>> Tarea_Velocidad
+[ 83.221] %L(2): off
+[ 83.232] --- Tarea_Ve
+[ 83.244] >>> Tarea_A
+[ 83.255] >>> Tarea_Colision
+[ 83.279] --- Tarea_Colisionltitud
+[ 83.316] %Light(1): ON
+[ 83.329] --- Tarea_Altitudlocidad
+[ 83.350] ..# Roll:  36
+[ 83.366] ..# Distance:  5555
+[ 83.385] ..# MSSG: Alabeo superior a 35 grados
+[ 83.413] ..# MSSG: Altitud superior a 9500 m
+[ 83.4
+[ 83.444] >>> Tarea_Altitud
+[ 83.477] %Light(1): ON
+[ 83.490] --- Tarea_Altitud
+[
+[ 83.505] >>> Tarea_Colision
+[ 83.530] --- Tarea_Colision 83.504] >>> Tarea_Velocidad
+[ 83.562] %L(2): off
+[ 83.573] --- Tarea_Velocidad41] --- Tarea_Display
+[ 83.644] >>> Tarea_Altitud
+[ 83.676] %Light(1): ON
+[ 83.689] --- Tarea_Altitud
+[ 83.755] >>> Tarea_Colision
+[ 83.779] --- Tarea_Colision
+[ 83.802] >>> Tarea_Velocidad
+[ 83.821] %L(2): off
+[ 83.832] --- Tarea_Ve
+[ 83.844] >>> Tarea_Altitud
+[ 83.877] %Light(1): ON
+[ 83.890] --- Tarea_Altitudlocidad
+[ 84.000] 
+[ 84.005] >>> Tarea_Colision
+[ 84.030] --- Tarea_Colision
+[ 84.044] >>> Tarea_Altitud
+[ 84.077] %Light(1): ON
+[ 84.090] --- Tarea_Altitud
+[ 84.105] >>> Tarea_Velocidad
+[ 84.123] %L(2): off
+[ 84.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 84.159] ..# Altitude:  10020
+[ 84.178] ..# Pilot_Power:  500
+[ 84.199] ..# Speed:  700
+[ 84.216] ..# Joystick:  0 70
+[ 84.235] ..# Pit
+[ 84.244] >>> Tarea_A
+[ 84.255] >>> Tarea_Colision
+[ 84.280] --- Tarea_Colisionltitud
+[ 84.316] %Light(1): ON
+[ 84.329] --- Tarea_Altitudch:  0
+[ 84.350] ..# Roll:  45
+[ 84.366] ..# Distance:  5555
+[ 84.386] ..# MSSG: Alabeo super
+[ 84.402] >>> Tarea_Velocidad
+[ 84.421] %L(2): off
+[ 84.432] --- Tarea_Ve
+[ 84.444] >>> Tarea_Altitud
+[ 84.477] %Light(1): ON
+[ 84.490] --- Tarea_Altitudlo
+[ 84.505] >>> Tarea_Colision
+[ 84.529] --- Tarea_Colisioncidadior a 35 grados
+[ 84.558] ..# MSSG: Altitud superior a 9500 m
+[ 84.586] --- Tarea_Display
+[ 84.644] >>> Tarea_Altitud
+[ 84.676] %Light(1): ON
+[ 84.689] --- Tarea_Altitud
+[ 84.704] >>> Tarea_Velocidad
+[ 84.722] %L(2): off
+[ 84.734] --- Tarea_Velocidad
+[ 84.755] >>> Tarea_Colision
+[ 84.779] --- Tarea_Colision
+[ 84.844] >>> Tarea_Altitud
+[ 84.876] %Light(1): ON
+[ 84.889] --- Tarea_Altitud
+[ 85
+[ 85.
+[ 85.005] >>> Tarea_Colision
+[ 85.030] --- Tarea_Colision
+[ 85.044] >>> Tarea_Altitud
+[ 85.077] %Light(1): ON
+[ 85.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 85.120] %L(2): off
+[ 85.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 85.159] ..# Altitude:  10020
+[ 85.178] ..# Pilot_Power:  500
+[ 85.199] ..# Speed:  700
+[ 85.216] ..# Joystick:  0 70
+[ 85.235] ..# Pit
+[ 85.244] >>> Tarea_A
+[ 85.255] >>> Tarea_Colision
+[ 85.280] --- Tarea_Colisionltitud
+[ 85.316] %Light(1): ON
+[ 85.329] --- Tarea_Altitud
+[ 85.343] >>> Tarea_Velocidad
+[ 85.362] %L(2): off
+[ 85.373] --- Tarea_Velocidadch:  0
+[ 85.396] ..# Roll:  45
+[ 85.412] ..# Distance:  5555
+[ 85.431] ..# MSSG: Alabe
+[ 85.444] >>> Tarea_Altitud
+[ 85.477] %Light(1): ON
+[ 85.490] --- Tarea_Altitudo 
+[ 85.505] >>> Tarea_Colision
+[ 85.530] --- Tarea_Colisionsuperior a 35 grados
+[ 85.559] ..# MSSG: Altitud superior a 9500 m
+[ 85.586] --- Tarea_Display
+[ 85.602] >>> Tarea_Velocidad
+[ 85.621] %L(2): off
+[ 85.632] --- Tarea_Ve
+[ 85.644] >>> Tarea_Altitud
+[ 85.677] %Light(1): ON
+[ 85.690] --- Tarea_Altitudlocidad
+[ 85.755] >>> Tarea_Colision
+[ 85.779] --- Tarea_Colision
+[ 85.844] >>> Tarea_Altitud
+[ 85.876] %Light(1): ON
+[ 85.889] --- Tarea_Altitud
+[ 85.904] >>> Tarea_Velocidad
+[ 85.922] %L(2): off
+[ 85.934] --- Tarea_Velocidad
+[ 86.000] 
+[ 86.005] >>> Tarea_Colision
+[ 86.030] --- Tarea_Colision
+[ 86.044] >>> Tarea_Altitud
+[ 86.077] %Light(1): ON
+[ 86.090] --- Tarea_Altitud>>> Tarea_Display
+[ 86.113] ..# Altitude:  10020
+[ 86.133] ..# Pilot_Power:  500
+[ 86.153] ..# Speed:  700
+[ 86.170] ..# Joystick:  3-3
+[ 86.189] ..# Pitch:  0
+[ 86.202] >>> Tarea_Velocidad
+[ 86.221] %L(2): off
+[ 86.232] --- Tarea_Ve
+[ 86.244] >>> Tarea_A
+[ 86.255] >>> Tarea_Colision
+[ 86.279] --- Tarea_Colisionltitud
+[ 86.316] %Light(1): ON
+[ 86.329] --- Tarea_Altitudlocidad
+[ 86.349] ..# Roll:  0
+[ 86.365] ..# Distance:  5555
+[ 86.384] ..# MSSG: Altitud superior a 9500 m
+[ 86.411] --- Tarea_Display
+[ 86.444] >>> Tarea_Altitud
+[ 86.477] %Light(1): ON
+[ 86.489] --- Tarea_Altitud
+[
+[ 86.505] >>> Tarea_Colision
+[ 86.529] --- Tarea_Colision 86.504] >>> Tarea_Velocidad
+[ 86.562] %L(2): off
+[ 86.573] --- Tarea_Velocidad
+[ 86.644] >>> Tarea_Altitud
+[ 86.676] %Light(1): ON
+[ 86.689] --- Tarea_Altitud
+[ 86.755] >>> Tarea_Colision
+[ 86.779] --- Tarea_Colision
+[ 86.802] >>> Tarea_Velocidad
+[ 86.821] %L(2): off
+[ 86.832] --- Tarea_Ve
+[ 86.844] >>> Tarea_Altitud
+[ 86.877] %Light(1): ON
+[ 86.890] --- Tarea_Altitudlocidad
+[ 87.000] 
+[ 87.005] >>> Tarea_Colision
+[ 87.030] --- Tarea_Colision
+[ 87.044] >>> Tarea_Altitud
+[ 87.077] %Light(1): ON
+[ 87.090] --- Tarea_Altitud
+[ 87.105] >>> Tarea_Velocidad
+[ 87.123] %L(2): off
+[ 87.135] --- Tarea_Velocidad>>> Tarea_Display
+[ 87.159] ..# Altitude:  10020
+[ 87.178] ..# Pilot_Power:  500
+[ 87.199] ..# Speed:  600
+[ 87.216] ..# Joystick:  3-3
+[ 87.234] ..# Pitc
+[ 87.244] >>> Tarea_A
+[ 87.255] >>> Tarea_Colision
+[ 87.280] --- Tarea_Colisionltitud
+[ 87.316] %Light(1): ON
+[ 87.329] --- Tarea_Altitudh:  0
+[ 87.350] ..# Roll:  0
+[ 87.365] ..# Distance:  5555
+[ 87.385] ..# MSSG: Altitud superi
+[ 87.402] >>> Tarea_Velocidad
+[ 87.421] %L(2): off
+[ 87.432] --- Tarea_Ve
+[ 87.444] >>> Tarea_Altitud
+[ 87.477] %Light(1): ON
+[ 87.490] --- Tarea_Altitudlo
+[ 87.505] >>> Tarea_Colision
+[ 87.529] --- Tarea_Colisioncidador a 9500 m
+[ 87.556] --- Tarea_Display
+[ 87.644] >>> Tarea_Altitud
+[ 87.676] %Light(1): ON
+[ 87.689] --- Tarea_Altitud
+[ 87.704] >>> Tarea_Velocidad
+[ 87.722] %L(2): off
+[ 87.734] --- Tarea_Velocidad
+[ 87.755] >>> Tarea_Colision
+[ 87.779] --- Tarea_Colision
+[ 87.844] >>> Tarea_Altitud
+[ 87.876] %Light(1): ON
+[ 87.889] --- Tarea_Altitud
+[ 88
+[ 88.
+[ 88.005] >>> Tarea_Colision
+[ 88.030] --- Tarea_Colision
+[ 88.044] >>> Tarea_Altitud
+[ 88.077] %Light(1): ON
+[ 88.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 88.120] %L(2): off
+[ 88.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 88.159] ..# Altitude:  10020
+[ 88.178] ..# Pilot_Power:  500
+[ 88.199] ..# Speed:  600
+[ 88.216] ..# Joystick:  40 0
+[ 88.235] ..# Pit
+[ 88.244] >>> Tarea_A
+[ 88.255] >>> Tarea_Colision
+[ 88.280] --- Tarea_Colisionltitud
+[ 88.316] %Light(1): ON
+[ 88.329] --- Tarea_Altitud
+[ 88.343] >>> Tarea_Velocidad
+[ 88.362] %L(2): off
+[ 88.373] --- Tarea_Velocidadch:  0
+[ 88.396] ..# Roll:  0
+[ 88.411] ..# Distance:  5555
+[ 88.431] ..# MSSG: Altitu
+[ 88.444] >>> Tarea_Altitud
+[ 88.477] %Light(1): ON
+[ 88.490] --- Tarea_Altitudd 
+[ 88.505] >>> Tarea_Colision
+[ 88.530] --- Tarea_Colisionsuperior a 9500 m
+[ 88.557] --- Tarea_Display
+[ 88.602] >>> Tarea_Velocidad
+[ 88.621] %L(2): off
+[ 88.632] --- Tarea_Ve
+[ 88.644] >>> Tarea_Altitud
+[ 88.677] %Light(1): ON
+[ 88.690] --- Tarea_Altitudlocidad
+[ 88.755] >>> Tarea_Colision
+[ 88.779] --- Tarea_Colision
+[ 88.844] >>> Tarea_Altitud
+[ 88.876] %Light(1): ON
+[ 88.889] --- Tarea_Altitud
+[ 88.904] >>> Tarea_Velocidad
+[ 88.922] %L(2): off
+[ 88.934] --- Tarea_Velocidad
+[ 89.000] 
+[ 89.005] >>> Tarea_Colision
+[ 89.030] --- Tarea_Colision
+[ 89.044] >>> Tarea_Altitud
+[ 89.077] %Light(1): ON
+[ 89.090] --- Tarea_Altitud>>> Tarea_Display
+[ 89.113] ..# Altitude:  10020
+[ 89.133] ..# Pilot_Power:  500
+[ 89.153] ..# Speed:  600
+[ 89.170] ..# Joystick:  40 0
+[ 89.190] ..# Pitch:  0
+[ 89.202] >>> Tarea_Velocidad
+[ 89.221] %L(2): off
+[ 89.232] --- Tarea_Ve
+[ 89.244] >>> Tarea_A
+[ 89.255] >>> Tarea_Colision
+[ 89.279] --- Tarea_Colisionltitud
+[ 89.316] %Light(1): ON
+[ 89.329] --- Tarea_Altitudlocidad
+[ 89.350] ..# Roll:  0
+[ 89.365] ..# Distance:  5555
+[ 89.384] ..# MSSG: Altitud superior a 9500 m
+[ 89.412] --- Tarea_Display
+[ 89.444] >>> Tarea_Altitud
+[ 89.477] %Light(1): ON
+[ 89.489] --- Tarea_Altitud
+[
+[ 89.505] >>> Tarea_Colision
+[ 89.529] --- Tarea_Colision 89.504] >>> Tarea_Velocidad
+[ 89.562] %L(2): off
+[ 89.573] --- Tarea_Velocidad
+[ 89.644] >>> Tarea_Altitud
+[ 89.676] %Light(1): ON
+[ 89.689] --- Tarea_Altitud
+[ 89.755] >>> Tarea_Colision
+[ 89.779] --- Tarea_Colision
+[ 89.802] >>> Tarea_Velocidad
+[ 89.821] %L(2): off
+[ 89.832] --- Tarea_Ve
+[ 89.844] >>> Tarea_Altitud
+[ 89.877] %Light(1): ON
+[ 89.890] --- Tarea_Altitudlocidad
+[ 90.000] 
+[ 90.005] >>> Tarea_Colision
+[ 90.030] --- Tarea_Colision
+[ 90.044] >>> Tarea_Altitud
+[ 90.077] %Light(1): ON
+[ 90.090] --- Tarea_Altitud
+[ 90.105] >>> Tarea_Velocidad
+[ 90.123] %Light(2): ON
+[ 90.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 90.160] ..# Altitude:  10020
+[ 90.180] ..# Pilot_Power:  900
+[ 90.200] ..# Speed:  1000
+[ 90.218] ..# Joystick:  20 0
+[ 90.237] ..#
+[ 90.244] >>> Tarea_A
+[ 90.255] >>> Tarea_Colision
+[ 90.280] --- Tarea_Colisionltitud
+[ 90.316] %Light(1): ON
+[ 90.329] --- Tarea_Altitud Pitch:  0
+[ 90.352] ..# Roll:  0
+[ 90.368] ..# Distance:  5555
+[ 90.387] ..# MSSG: Altitud s
+[ 90.402] >>> Tarea_Velocidad
+[ 90.421] %Light(2): ON
+[ 90.434] --- Tarea
+[ 90.444] >>> Tarea_Altitud
+[ 90.477] %Light(1): ON
+[ 90.490] --- Tarea_Altitud_V
+[ 90.505] >>> Tarea_Colision
+[ 90.529] --- Tarea_Colisionelocidaduperior a 9500 m
+[ 90.560] ..# MSSG: Velocidad limitada
+[ 90.584] --- Tarea_Display
+[ 90.644] >>> Tarea_Altitud
+[ 90.676] %Light(1): ON
+[ 90.689] --- Tarea_Altitud
+[ 90.704] >>> Tarea_Velocidad
+[ 90.722] %Light(2): ON
+[ 90.735] --- Tarea_Velocidad
+[ 90.755] >>> Tarea_Colision
+[ 90.779] --- Tarea_Colision
+[ 90.844] >>> Tarea_Altitud
+[ 90.876] %Light(1): ON
+[ 90.889] --- Tarea_Altitud
+[ 91
+[ 91.
+[ 91.005] >>> Tarea_Colision
+[ 91.030] --- Tarea_Colision
+[ 91.044] >>> Tarea_Altitud
+[ 91.077] %Light(1): ON
+[ 91.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 91.120] %Light(2): ON
+[ 91.133] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 91.160] ..# Altitude:  10020
+[ 91.180] ..# Pilot_Power:  900
+[ 91.200] ..# Speed:  1000
+[ 91.218] ..# Joystick:  20 0
+[ 91.237] ..#
+[ 91.244] >>> Tarea_A
+[ 91.255] >>> Tarea_Colision
+[ 91.280] --- Tarea_Colisionltitud
+[ 91.316] %Light(1): ON
+[ 91.329] --- Tarea_Altitud
+[ 91.343] >>> Tarea_Velocidad
+[ 91.362] %Light(2): ON
+[ 91.375] --- Tarea_Velocidad Pitch:  0
+[ 91.399] ..# Roll:  0
+[ 91.415] ..# Distance:  5555
+[ 91.434] ..# MSSG
+[ 91.444] >>> Tarea_Altitud
+[ 91.477] %Light(1): ON
+[ 91.490] --- Tarea_Altitud: A
+[ 91.505] >>> Tarea_Colision
+[ 91.530] --- Tarea_Colisionltitud superior a 9500 m
+[ 91.561] ..# MSSG: Velocidad limitada
+[ 91.584] --- Tarea_Display
+[ 91.602] >>> Tarea_Velocidad
+[ 91.621] %Light(2): ON
+[ 91.634] --- Tarea
+[ 91.644] >>> Tarea_Altitud
+[ 91.677] %Light(1): ON
+[ 91.690] --- Tarea_Altitud_Velocidad
+[ 91.755] >>> Tarea_Colision
+[ 91.779] --- Tarea_Colision
+[ 91.844] >>> Tarea_Altitud
+[ 91.876] %Light(1): ON
+[ 91.889] --- Tarea_Altitud
+[ 91.904] >>> Tarea_Velocidad
+[ 91.922] %Light(2): ON
+[ 91.935] --- Tarea_Velocidad
+[ 92.000] 
+[ 92.005] >>> Tarea_Colision
+[ 92.030] --- Tarea_Colision
+[ 92.044] >>> Tarea_Altitud
+[ 92.077] %Light(1): ON
+[ 92.090] --- Tarea_Altitud>>> Tarea_Display
+[ 92.113] ..# Altitude:  10020
+[ 92.133] ..# Pilot_Power:  900
+[ 92.153] ..# Speed:  1000
+[ 92.171] ..# Joystick:  40 0
+[ 92.190] ..# Pitch:  0
+[ 92.202] >>> Tarea_Velocidad
+[ 92.221] %Light(2): ON
+[ 92.234] --- Tarea
+[ 92.244] >>> Tarea_A
+[ 92.255] >>> Tarea_Colision
+[ 92.280] --- Tarea_Colisionltitud
+[ 92.316] %Light(1): ON
+[ 92.329] --- Tarea_Altitud_Velocidad
+[ 92.352] ..# Roll:  0
+[ 92.368] ..# Distance:  5555
+[ 92.387] ..# MSSG: Altitud superior a 9500 m
+[ 92.414] ..# MSSG: Velocidad limitada
+[ 92.438] -
+[ 92.444] >>> Tarea_Altitud
+[ 92.477] %Light(1): ON
+[ 92.490] --- Tarea_Altitud
+[
+[ 92.505] >>> Tarea_Colision
+[ 92.529] --- Tarea_Colision 92.504] >>> Tarea_Velocidad
+[ 92.562] %Light(2): ON
+[ 92.575] --- Tarea_Velocidad-- Tarea_Display
+[ 92.644] >>> Tarea_Altitud
+[ 92.676] %Light(1): ON
+[ 92.689] --- Tarea_Altitud
+[ 92.755] >>> Tarea_Colision
+[ 92.779] --- Tarea_Colision
+[ 92.802] >>> Tarea_Velocidad
+[ 92.821] %Light(2): ON
+[ 92.834] --- Tarea
+[ 92.844] >>> Tarea_Altitud
+[ 92.877] %Light(1): ON
+[ 92.890] --- Tarea_Altitud_Velocidad
+[ 93.000] 
+[ 93.005] >>> Tarea_Colision
+[ 93.030] --- Tarea_Colision
+[ 93.044] >>> Tarea_Altitud
+[ 93.077] %Light(1): ON
+[ 93.090] --- Tarea_Altitud
+[ 93.105] >>> Tarea_Velocidad
+[ 93.123] %Light(2): ON
+[ 93.136] --- Tarea_Velocidad>>> Tarea_Display
+[ 93.160] ..# Altitude:  10020
+[ 93.180] ..# Pilot_Power:  200
+[ 93.200] ..# Speed:  300
+[ 93.217] ..# Joystick:  40 0
+[ 93.237] ..# 
+[ 93.244] >>> Tarea_A
+[ 93.255] >>> Tarea_Colision
+[ 93.280] --- Tarea_Colisionltitud
+[ 93.316] %Light(1): ON
+[ 93.329] --- Tarea_AltitudPitch:  0
+[ 93.352] ..# Roll:  0
+[ 93.367] ..# Distance:  5555
+[ 93.387] ..# MSSG: Altitud su
+[ 93.402] >>> Tarea_Velocidad
+[ 93.421] %Light(2): ON
+[ 93.434] --- Tarea
+[ 93.444] >>> Tarea_Altitud
+[ 93.477] %Light(1): ON
+[ 93.490] --- Tarea_Altitud_V
+[ 93.505] >>> Tarea_Colision
+[ 93.529] --- Tarea_Colisionelocidadperior a 9500 m
+[ 93.560] ..# MSSG: Velocidad limitada
+[ 93.584] --- Tarea_Display
+[ 93.644] >>> Tarea_Altitud
+[ 93.676] %Light(1): ON
+[ 93.689] --- Tarea_Altitud
+[ 93.704] >>> Tarea_Velocidad
+[ 93.722] %Light(2): ON
+[ 93.735] --- Tarea_Velocidad
+[ 93.755] >>> Tarea_Colision
+[ 93.779] --- Tarea_Colision
+[ 93.844] >>> Tarea_Altitud
+[ 93.876] %Light(1): ON
+[ 93.889] --- Tarea_Altitud
+[ 94
+[ 94.
+[ 94.005] >>> Tarea_Colision
+[ 94.030] --- Tarea_Colision
+[ 94.044] >>> Tarea_Altitud
+[ 94.077] %Light(1): ON
+[ 94.090] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 94.120] %L(2): off
+[ 94.132] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 94.159] ..# Altitude:  10020
+[ 94.178] ..# Pilot_Power:  600
+[ 94.199] ..# Speed:  720
+[ 94.216] ..# Joystick:  81 0
+[ 94.235] ..# Pit
+[ 94.244] >>> Tarea_A
+[ 94.255] >>> Tarea_Colision
+[ 94.280] --- Tarea_Colisionltitud
+[ 94.316] %Light(1): ON
+[ 94.329] --- Tarea_Altitud
+[ 94.343] >>> Tarea_Velocidad
+[ 94.362] %L(2): off
+[ 94.373] --- Tarea_Velocidadch:  0
+[ 94.396] ..# Roll:  0
+[ 94.411] ..# Distance:  5555
+[ 94.431] ..# MSSG: Altitu
+[ 94.444] >>> Tarea_Altitud
+[ 94.477] %Light(1): ON
+[ 94.490] --- Tarea_Altitudd 
+[ 94.505] >>> Tarea_Colision
+[ 94.530] --- Tarea_Colisionsuperior a 9500 m
+[ 94.557] --- Tarea_Display
+[ 94.602] >>> Tarea_Velocidad
+[ 94.621] %L(2): off
+[ 94.632] --- Tarea_Ve
+[ 94.644] >>> Tarea_Altitud
+[ 94.677] %Light(1): ON
+[ 94.690] --- Tarea_Altitudlocidad
+[ 94.755] >>> Tarea_Colision
+[ 94.779] --- Tarea_Colision
+[ 94.844] >>> Tarea_Altitud
+[ 94.876] %Light(1): ON
+[ 94.889] --- Tarea_Altitud
+[ 94.904] >>> Tarea_Velocidad
+[ 94.922] %L(2): off
+[ 94.934] --- Tarea_Velocidad
+[ 95.000] 
+[ 95.005] >>> Tarea_Colision
+[ 95.030] --- Tarea_Colision
+[ 95.044] >>> Tarea_Altitud
+[ 95.077] %Light(1): ON
+[ 95.090] --- Tarea_Altitud>>> Tarea_Display
+[ 95.113] ..# Altitude:  10020
+[ 95.133] ..# Pilot_Power:  600
+[ 95.153] ..# Speed:  720
+[ 95.170] ..# Joystick:  81 0
+[ 95.190] ..# Pitch:  0
+[ 95.202] >>> Tarea_Velocidad
+[ 95.221] %L(2): off
+[ 95.232] --- Tarea_Ve
+[ 95.244] >>> Tarea_A
+[ 95.255] >>> Tarea_Colision
+[ 95.279] --- Tarea_Colisionltitud
+[ 95.316] %Light(1): ON
+[ 95.329] --- Tarea_Altitudlocidad
+[ 95.350] ..# Roll:  0
+[ 95.365] ..# Distance:  5555
+[ 95.384] ..# MSSG: Altitud superior a 9500 m
+[ 95.412] --- Tarea_Display
+[ 95.444] >>> Tarea_Altitud
+[ 95.477] %Light(1): ON
+[ 95.489] --- Tarea_Altitud
+[
+[ 95.505] >>> Tarea_Colision
+[ 95.529] --- Tarea_Colision 95.504] >>> Tarea_Velocidad
+[ 95.562] %L(2): off
+[ 95.573] --- Tarea_Velocidad
+[ 95.644] >>> Tarea_Altitud
+[ 95.676] %Light(1): ON
+[ 95.689] --- Tarea_Altitud
+[ 95.755] >>> Tarea_Colision
+[ 95.779] --- Tarea_Colision
+[ 95.802] >>> Tarea_Velocidad
+[ 95.821] %L(2): off
+[ 95.832] --- Tarea_Ve
+[ 95.844] >>> Tarea_Altitud
+[ 95.877] %Light(1): ON
+[ 95.890] --- Tarea_Altitudlocidad
+[ 96.000] 
+[ 96.005] >>> Tarea_Colision
+[ 96.029] %BEEEEEEEEEEP 4
+[ 96.044] --- Tarea_Colision
+[ 96.059] >>> Tarea_Altitud
+[ 96.091] %Light(1): ON
+[ 96.104] --- Tarea_Altitud
+[ 96.119] >>> Tarea_Velocidad
+[ 96.137] %L(2): off
+[ 96.149] --- Tarea_Velocidad>>> Tarea_Display
+[ 96.173] ..# Altitude:  10020
+[ 96.192] ..# Pilot_Power:  600
+[ 96.213] ..# Speed:  720
+[ 96.230] ..# Joystick:  81
+[ 96.244] >>> Tarea_A
+[ 96.255] >>> Tarea_Colision
+[ 96.279] %BEEEEEEEEEEP 4
+[ 96.293] --- Tarea_Colisionltitud
+[ 96.330] %Light(1): ON
+[ 96.343] --- Tarea_Altitud 0
+[ 96.362] ..# Pitch:  0
+[ 96.378] ..# Roll:  0
+[ 96.394] ..# Di
+[ 96.402] >>> Tarea_Velocidad
+[ 96.421] %L(2): off
+[ 96.432] --- Tarea_Ve
+[ 96.444] >>> Tarea_Altitud
+[ 96.477] %Light(1): ON
+[ 96.490] --- Tarea_Altitudlo
+[ 96.505] >>> Tarea_Colision
+[ 96.529] %BEEEEEEEEEEP 4
+[ 96.543] --- Tarea_Colisioncidadstance:  1500
+[ 96.571] ..# MSSG: Altitud superior a 9500 m
+[ 96.599] ..# MSSG: Peligro de colision con obstaculo
+[ 96.634] --- Tarea_Displa
+[ 96.644] >>> Tarea_Altitud
+[ 96.677] %Light(1): ON
+[ 96.690] --- Tarea_Altitud
+[ 96.704] >>> Tarea_Velocidad
+[ 96.723] %L(2): off
+[ 96.734] --- Tarea_Velocidady
+[ 96.755] >>> Tarea_Colision
+[ 96.779] %BEEEEEEEEEEP 4
+[ 96.793] --- Tarea_Colision
+[ 96.844] >>> Tarea_Altitud
+[ 96.876] %Light(1): ON
+[ 96.889] --- Tarea_Altitud
+[ 97
+[ 97.
+[ 97.005] >>> Tarea_Colision
+[ 97.029] %BEEEEEEEEEEP 4
+[ 97.044] --- Tarea_Colision
+[ 97.058] >>> Tarea_Altitud
+[ 97.091] %Light(1): ON
+[ 97.104] --- Tarea_Altitud002] >>> Tarea_Velocidad
+[ 97.134] %L(2): off
+[ 97.145] --- Tarea_Velocidad.000] >>> Tarea_Display
+[ 97.173] ..# Altitude:  10020
+[ 97.192] ..# Pilot_Power:  600
+[ 97.213] ..# Speed:  720
+[ 97.230] ..# Joystick:  81
+[ 97.244] >>> Tarea_A
+[ 97.255] >>> Tarea_Colision
+[ 97.279] %BEEEEEEEEEEP 4
+[ 97.293] --- Tarea_Colisionltitud
+[ 97.330] %Light(1): ON
+[ 97.343] --- Tarea_Altitud
+[ 97.357] >>> Tarea_Velocidad
+[ 97.376] %L(2): off
+[ 97.387] --- Tarea_Velocidad 0
+[ 97.407] ..# Pitch:  0
+[ 97.423] ..# Roll:  0
+[ 97.439]
+[ 97.444] >>> Tarea_Altitud
+[ 97.477] %Light(1): ON
+[ 97.490] --- Tarea_Altitud .
+[ 97.505] >>> Tarea_Colision
+[ 97.529] %BEEEEEEEEEEP 4
+[ 97.543] --- Tarea_Colision.# Distance:  1500
+[ 97.571] ..# MSSG: Altitud superior a 9500 m
+[ 97.59
+[ 97.603] >>> Tarea_Velocidad
+[ 97.621] %L(2): off
+[ 97.633] --- Tarea_V
+[ 97.644] >>> Tarea_Altitud
+[ 97.677] %Light(1): ON
+[ 97.690] --- Tarea_Altitudelocidad9] ..# MSSG: Peligro de colision con obstaculo
+[ 97.736] --- Tarea_Display
+[ 97.755] >>> Tarea_Colision
+[ 97.779] %BEEEEEEEEEEP 4
+[ 97.793] --- Tarea_Colision
+[ 97.844] >>> Tarea_Altitud
+[ 97.876] %Light(1): ON
+[ 97.889] --- Tarea_Altitud
+[ 97.904] >>> Tarea_Velocidad
+[ 97.922] %L(2): off
+[ 97.934] --- Tarea_Velocidad
+[ 98.000] 
+[ 98.005] >>> Tarea_Colision
+[ 98.030]  Desvio: respuesta (s)  0.024841600
+[ 98.058] %BEEEEEEEEEEP 4
+[ 98.073] --- Tarea_Colision
+[ 98.087] >>> Tarea_Altitud
+[ 98.115] %Light(1): ON
+[ 98.128] --- Tarea_Altitud>>> Tarea_Display
+[ 98.151] ..# Altitude:  10020
+[ 98.170] ..# Pilot_Power:  600
+[ 98.191] ..# Speed:  7
+[ 98.203] >>> Tarea_Velocidad
+[ 98.221] %Light(2): ON
+[ 98.234] --- Tare
+[ 98.244] >>> Tarea_A
+[ 98.255] >>> Tarea_Colision
+[ 98.280] %BEEEEEEEEEEP 4
+[ 98.294] --- Tarea_Colisionltitud
+[ 98.325] %Light(1): ON
+[ 98.338] --- Tarea_Altituda_Velocidad20
+[ 98.363] ..# Joystick:  0 0
+[ 98.381] ..# Pitch:  0
+[ 98.397] ..# Roll:  45
+[ 98.413] ..# Distance:  300
+[ 98.432] ..# MSSG: Al
+[ 98.444] >>> Tarea_Altitud
+[ 98.471] %Light(1): ON
+[ 98.484] --- Tarea_Altitudabeo sup
+[ 98.
+[ 98.506] >>> Tarea_Colision
+[ 98.530] %BEEEEEEEEEEP 4
+[ 98.544] --- Tarea_Colision502] >>> Tarea_Velocidad
+[ 98.575] %Light(2): ON
+[ 98.588] --- Tarea_Velocidaderior a 35 grados
+[ 98.615] ..# MSSG: Altitud superior a 9500 m
+[
+[ 98.644] >>> Tarea_Altitud
+[ 98.671] %Light(1): ON
+[ 98.684] --- Tarea_Altitud 98.643] ..# MSSG: Peligro de colision con obstaculo
+[ 98.729] ..# MSSG: Maniobra de desvio en curso
+[ 98.755] >>> Tarea_Colision
+[ 98.784] %BEEEEEEEEEEP 4
+[ 98.794] --- Tarea_Colision
+[ 98.809] >>> Tarea_Velocidad
+[ 98.827] %Light(2): ON
+[ 98.84
+[ 98.844] >>> Tarea_Altitud
+[ 98.871] %Light(1): ON
+[ 98.884] --- Tarea_Altitud0] --- Tarea_Velocidad
+[ 98.912] --- Tarea_Display
+[ 99.000]
+[ 99.005] >>> Tarea_Colision
+[ 99.029] %BEEEEEEEEEEP 4
+[ 99.044] --- Tarea_Colision
+[ 99.059] >>> Tarea_Altitud
+[ 99.086] %Light(1): ON
+[ 99.099] --- Tarea_Altitud
+[ 99.113] >>> Tarea_Velocidad
+[ 99.132] %Light(2): ON
+[ 99.145] --- Tarea_Velocidad >>> Tarea_Display
+[ 99.169] ..# Altitude:  10020
+[ 99.189] ..# Pilot_Power:  0
+[ 99.208] ..# Speed:  300
+[ 99.226] ..# Joystick:  0 0
+[ 99.244] >>> Tarea_Al
+[ 99.255] >>> Tarea_Colision
+[ 99.280] %BEEEEEEEEEEP 4
+[ 99.294] --- Tarea_Colisiontitud
+[ 99.324] %Light(1): ON
+[ 99.337] --- Tarea_Altitud
+[ 99.352] ..# Pitch:  0
+[ 99.368] ..# Roll:  45
+[ 99.384] ..# Distance:  300
+[ 99.402] >>> Tarea_Velocidad
+[ 99.421] %Light(2): ON
+[ 99.434] --- Tarea
+[ 99.444] >>> Tarea_Altitud
+[ 99.471] %Light(1): ON
+[ 99.484] --- Tarea_Altitud_Velocidad
+[ 9
+[ 99.506] >>> Tarea_Colision
+[ 99.530] %BEEEEEEEEEEP 4
+[ 99.544] --- Tarea_Colision9.504] ..# MSSG: Alabeo superior a 35 grados
+[ 99.585] ..# MSSG: Altitud superior a 9500 m
+[ 99.613] ..# MSSG: Velocidad limitada
+[ 99.637] ..# 
+[ 99.644] >>> Tarea_Altitud
+[ 99.671] %Light(1): ON
+[ 99.684] --- Tarea_AltitudMSSG: Pe
+[ 99.703] >>> Tarea_Velocidad
+[ 99.722] %Light(2): ON
+[ 99.734] --- Tarea_Velocidadligro de co
+[ 99.755] >>> Tarea_Colision
+[ 99.780] %BEEEEEEEEEEP 4
+[ 99.794] --- Tarea_Colisionlision con obstaculo
+[ 99.823] ..# MSSG: Maniobra de desvio e
+[ 99.844] >>> Tarea_Altitud
+[ 99.871] %Light(1): ON
+[ 99.884] --- Tarea_Altitudn curso
+[ 99.906] --- Tarea_Display
+[ 10
+[ 100
+[ 100.00] >>> Tarea_Colision
+[ 100.03] --- Tarea_Colision
+[ 100.04] >>> Tarea_Altitud
+[ 100.07] %Light(1): ON
+[ 100.08] --- Tarea_Altitud.00] >>> Tarea_Velocidad
+[ 100.11] %L(2): off
+[ 100.12] --- Tarea_Velocidad0.00] >>> Tarea_Display
+[ 100.15] ..# Altitude:  10020
+[ 100.17] ..# Pilot_Power:  500
+[ 100.19] ..# Speed:  700
+[ 100.21] ..# Joystick:  0 0
+[ 100.22] ..# Pitch:  0
+[ 100.24] >>> Tarea_Al
+[ 100.25] >>> Tarea_Colision
+[ 100.28] --- Tarea_Colisiontitud
+[ 100.31] %Light(1): ON
+[ 100.32] --- Tarea_Altitud
+[ 100.33] >>> Tarea_Velocidad
+[ 100.35] %L(2): off
+[ 100.36] --- Tarea_Velocidad
+[ 100.38] ..# Roll:  45
+[ 100.40] ..# Distance:  5555
+[ 100.42] ..# MSSG: Alabeo superior a 35 grados
+[ 100.44] >>> Tarea_Altitud
+[ 100.47] %Light(1): ON
+[ 100.48] --- Tarea_Altitud
+[ 100
+[ 100.50] >>> Tarea_Colision
+[ 100.53] --- Tarea_Colision.50] ..# MSSG: Altitud superior a 9500 m
+[ 100.56] ..# MSSG: Maniobra de desvio en curso
+[ 100.59]
+[ 100.60] >>> Tarea_Velocidad
+[ 100.62] %L(2): off
+[ 100.63] --- Tarea_V
+[ 100.64] >>> Tarea_Altitud
+[ 100.67] %Light(1): ON
+[ 100.68] --- Tarea_Altitudelocidad --- Tarea_Display
+[ 100.75] >>> Tarea_Colision
+[ 100.78] --- Tarea_Colision
+[ 100.84] >>> Tarea_Altitud
+[ 100.87] %Light(1): ON
+[ 100.88] --- Tarea_Altitud
+[ 100.90] >>> Tarea_Velocidad
+[ 100.92] %L(2): off
+[ 100.93] --- Tarea_Velocidad
+[ 101.00] 
+[ 101.00] >>> Tarea_Colision
+[ 101.03] --- Tarea_Colision
+[ 101.05] >>> Tarea_Altitud
+[ 101.08] %Light(1): ON
+[ 101.09] --- Tarea_Altitud>>> Tarea_Display
+[ 101.11] ..# Altitude:  10020
+[ 101.13] ..# Pilot_Power:  500
+[ 101.15] ..# Speed:  700
+[ 101.17] ..# Joystick:  0 0
+[ 101.19] ..# 
+[ 101.20] >>> Tarea_Velocidad
+[ 101.22] %L(2): off
+[ 101.23] --- Tarea_V
+[ 101.24] >>> Tarea_A
+[ 101.25] >>> Tarea_Colision
+[ 101.27] --- Tarea_Colisionltitud
+[ 101.31] %Light(1): ON
+[ 101.32] --- Tarea_AltitudelocidadPitch:  0
+[ 101.35] ..# Roll:  0
+[ 101.37] ..# Distance:  5555
+[ 101.39] ..# MSSG: Altitud superior a 9500 m
+[ 101.41] --- Tarea_Display
+[ 101.44] >>> Tarea_Altitud
+[ 101.47] %Light(1): ON
+[ 101.48] --- Tarea_Altitud
+[
+[ 101.50] >>> Tarea_Colision
+[ 101.52] --- Tarea_Colision 101.50] >>> Tarea_Velocidad
+[ 101.56] %L(2): off
+[ 101.57] --- Tarea_Velocidad
+[ 101.64] >>> Tarea_Altitud
+[ 101.67] %Light(1): ON
+[ 101.68] --- Tarea_Altitud
+[ 101.75] >>> Tarea_Colision
+[ 101.77] --- Tarea_Colision
+[ 101.80] >>> Tarea_Velocidad
+[ 101.82] %L(2): off
+[ 101.83] --- Tarea_Ve
+[ 101.84] >>> Tarea_Altitud
+[ 101.87] %Light(1): ON
+[ 101.89] --- Tarea_Altitudlocidad
+[ 102.00] 
+[ 102.00] >>> Tarea_Colision
+[ 102.03] --- Tarea_Colision
+[ 102.04] >>> Tarea_Altitud
+[ 102.07] %Light(1): ON
+[ 102.09] --- Tarea_Altitud
+[ 102.10] >>> Tarea_Velocidad
+[ 102.12] %L(2): off
+[ 102.13] --- Tarea_Velocidad>>> Tarea_Display
+[ 102.15] ..# Altitude:  10020
+[ 102.17] ..# Pilot_Power:  500
+[ 102.19] ..# Speed:  700
+[ 102.21] ..# Joystick:  0 36
+[ 102.23] ..# Pit
+[ 102.24] >>> Tarea_A
+[ 102.25] >>> Tarea_Colision
+[ 102.28] --- Tarea_Colisionltitud
+[ 102.31] %Light(1): ON
+[ 102.32] --- Tarea_Altitudch:  0
+[ 102.35] ..# Roll:  36
+[ 102.36] ..# Distance:  5555
+[ 102.38] ..# MSSG: Alabeo super
+[ 102.40] >>> Tarea_Velocidad
+[ 102.42] %L(2): off
+[ 102.43] --- Tarea_Ve
+[ 102.44] >>> Tarea_Altitud
+[ 102.47] %Light(1): ON
+[ 102.49] --- Tarea_Altitudlo
+[ 102.50] >>> Tarea_Colision
+[ 102.52] --- Tarea_Colisioncidadior a 35 grados
+[ 102.55] ..# MSSG: Altitud superior a 9500 m
+[ 102.58] --- Tarea_Display
+[ 102.64] >>> Tarea_Altitud
+[ 102.67] %Light(1): ON
+[ 102.68] --- Tarea_Altitud
+[ 102.70] >>> Tarea_Velocidad
+[ 102.72] %L(2): off
+[ 102.73] --- Tarea_Velocidad
+[ 102.75] >>> Tarea_Colision
+[ 102.77] --- Tarea_Colision
+[ 102.84] >>> Tarea_Altitud
+[ 102.87] %Light(1): ON
+[ 102.88] --- Tarea_Altitud
+[ 10
+[ 103
+[ 103.00] >>> Tarea_Colision
+[ 103.03] --- Tarea_Colision
+[ 103.04] >>> Tarea_Altitud
+[ 103.07] %Light(1): ON
+[ 103.09] --- Tarea_Altitud.00] >>> Tarea_Velocidad
+[ 103.12] %L(2): off
+[ 103.13] --- Tarea_Velocidad3.00] >>> Tarea_Display
+[ 103.15] ..# Altitude:  10020
+[ 103.17] ..# Pilot_Power:  500
+[ 103.19] ..# Speed:  700
+[ 103.21] ..# Joystick:  0 36
+[ 103.23] ..# Pit
+[ 103.24] >>> Tarea_A
+[ 103.25] >>> Tarea_Colision
+[ 103.28] --- Tarea_Colisionltitud
+[ 103.31] %Light(1): ON
+[ 103.32] --- Tarea_Altitud
+[ 103.34] >>> Tarea_Velocidad
+[ 103.36] %L(2): off
+[ 103.37] --- Tarea_Velocidadch:  0
+[ 103.39] ..# Roll:  36
+[ 103.41] ..# Distance:  5555
+[ 103.43] ..# MSSG: Alabe
+[ 103.44] >>> Tarea_Altitud
+[ 103.47] %Light(1): ON
+[ 103.49] --- Tarea_Altitudo 
+[ 103.50] >>> Tarea_Colision
+[ 103.53] --- Tarea_Colisionsuperior a 35 grados
+[ 103.55] ..# MSSG: Altitud superior a 9500 m
+[ 103.58] --- Tarea_Display
+[ 103.60] >>> Tarea_Velocidad
+[ 103.62] %L(2): off
+[ 103.63] --- Tarea_Ve
+[ 103.64] >>> Tarea_Altitud
+[ 103.67] %Light(1): ON
+[ 103.69] --- Tarea_Altitudlocidad
+[ 103.75] >>> Tarea_Colision
+[ 103.77] --- Tarea_Colision
+[ 103.84] >>> Tarea_Altitud
+[ 103.87] %Light(1): ON
+[ 103.88] --- Tarea_Altitud
+[ 103.90] >>> Tarea_Velocidad
+[ 103.92] %L(2): off
+[ 103.93] --- Tarea_Velocidad
+[ 104.00] 
+[ 104.00] >>> Tarea_Colision
+[ 104.03] --- Tarea_Colision
+[ 104.04] >>> Tarea_Altitud
+[ 104.07] %Light(1): ON
+[ 104.09] --- Tarea_Altitud>>> Tarea_Display
+[ 104.11] ..# Altitude:  10020
+[ 104.13] ..# Pilot_Power:  500
+[ 104.15] ..# Speed:  700
+[ 104.17] ..# Joystick:  0 70
+[ 104.19] ..# Pitch:  0
+[ 104.20] >>> Tarea_Velocidad
+[ 104.22] %L(2): off
+[ 104.23] --- Tarea_Ve
+[ 104.24] >>> Tarea_A
+[ 104.25] >>> Tarea_Colision
+[ 104.27] --- Tarea_Colisionltitud
+[ 104.31] %Light(1): ON
+[ 104.32] --- Tarea_Altitudlocidad
+[ 104.35] ..# Roll:  45
+[ 104.36] ..# Distance:  5555
+[ 104.38] ..# MSSG: Alabeo superior a 35 grados
+[ 104.41] ..# MSSG: Altitud superior a 9500 m
+[ 104.
+[ 104.44] >>> Tarea_Altitud
+[ 104.47] %Light(1): ON
+[ 104.49] --- Tarea_Altitud
+[
+[ 104.50] >>> Tarea_Colision
+[ 104.53] --- Tarea_Colision 104.50] >>> Tarea_Velocidad
+[ 104.56] %L(2): off
+[ 104.57] --- Tarea_Velocidad44] --- Tarea_Display
+[ 104.64] >>> Tarea_Altitud
+[ 104.67] %Light(1): ON
+[ 104.68] --- Tarea_Altitud
+[ 104.75] >>> Tarea_Colision
+[ 104.77] --- Tarea_Colision
+[ 104.80] >>> Tarea_Velocidad
+[ 104.82] %L(2): off
+[ 104.83] --- Tarea_Ve
+[ 104.84] >>> Tarea_Altitud
+[ 104.87] %Light(1): ON
+[ 104.89] --- Tarea_Altitudlocidad
+[ 105.00] 
+[ 105.00] >>> Tarea_Colision
+[ 105.03] --- Tarea_Colision
+[ 105.04] >>> Tarea_Altitud
+[ 105.07] %Light(1): ON
+[ 105.09] --- Tarea_Altitud
+[ 105.10] >>> Tarea_Velocidad
+[ 105.12] %L(2): off
+[ 105.13] --- Tarea_Velocidad>>> Tarea_Display
+[ 105.15] ..# Altitude:  10020
+[ 105.17] ..# Pilot_Power:  500
+[ 105.19] ..# Speed:  700
+[ 105.21] ..# Joystick:  0 70
+[ 105.23] ..# Pit
+[ 105.24] >>> Tarea_A
+[ 105.25] >>> Tarea_Colision
+[ 105.28] --- Tarea_Colisionltitud
+[ 105.31] %Light(1): ON
+[ 105.32] --- Tarea_Altitudch:  0
+[ 105.35] ..# Roll:  45
+[ 105.36] ..# Distance:  5555
+[ 105.38] ..# MSSG: Alabeo super
+[ 105.40] >>> Tarea_Velocidad
+[ 105.42] %L(2): off
+[ 105.43] --- Tarea_Ve
+[ 105.44] >>> Tarea_Altitud
+[ 105.47] %Light(1): ON
+[ 105.49] --- Tarea_Altitudlo
+[ 105.50] >>> Tarea_Colision
+[ 105.52] --- Tarea_Colisioncidadior a 35 grados
+[ 105.55] ..# MSSG: Altitud superior a 9500 m
+[ 105.58] --- Tarea_Display
+[ 105.64] >>> Tarea_Altitud
+[ 105.67] %Light(1): ON
+[ 105.68] --- Tarea_Altitud
+[ 105.70] >>> Tarea_Velocidad
+[ 105.72] %L(2): off
+[ 105.73] --- Tarea_Velocidad
+[ 105.75] >>> Tarea_Colision
+[ 105.77] --- Tarea_Colision
+[ 105.84] >>> Tarea_Altitud
+[ 105.87] %Light(1): ON
+[ 105.88] --- Tarea_Altitud
+[ 10
+[ 106
+[ 106.00] >>> Tarea_Colision
+[ 106.03] --- Tarea_Colision
+[ 106.04] >>> Tarea_Altitud
+[ 106.07] %Light(1): ON
+[ 106.09] --- Tarea_Altitud.00] >>> Tarea_Velocidad
+[ 106.12] %L(2): off
+[ 106.13] --- Tarea_Velocidad6.00] >>> Tarea_Display
+[ 106.15] ..# Altitude:  10020
+[ 106.17] ..# Pilot_Power:  500
+[ 106.19] ..# Speed:  600
+[ 106.21] ..# Joystick:  3-3
+[ 106.23] ..# Pitc
+[ 106.24] >>> Tarea_A
+[ 106.25] >>> Tarea_Colision
+[ 106.28] --- Tarea_Colisionltitud
+[ 106.31] %Light(1): ON
+[ 106.32] --- Tarea_Altitud
+[ 106.34] >>> Tarea_Velocidad
+[ 106.36] %L(2): off
+[ 106.37] --- Tarea_Velocidadh:  0
+[ 106.39] ..# Roll:  0
+[ 106.41] ..# Distance:  5555
+[ 106.43] ..# MSSG: Altitud
+[ 106.44] >>> Tarea_Altitud
+[ 106.47] %Light(1): ON
+[ 106.49] --- Tarea_Altitud s
+[ 106.50] >>> Tarea_Colision
+[ 106.53] --- Tarea_Colisionuperior a 9500 m
+[ 106.55] --- Tarea_Display
+[ 106.60] >>> Tarea_Velocidad
+[ 106.62] %L(2): off
+[ 106.63] --- Tarea_Ve
+[ 106.64] >>> Tarea_Altitud
+[ 106.67] %Light(1): ON
+[ 106.69] --- Tarea_Altitudlocidad
+[ 106.75] >>> Tarea_Colision
+[ 106.77] --- Tarea_Colision
+[ 106.84] >>> Tarea_Altitud
+[ 106.87] %Light(1): ON
+[ 106.88] --- Tarea_Altitud
+[ 106.90] >>> Tarea_Velocidad
+[ 106.92] %L(2): off
+[ 106.93] --- Tarea_Velocidad
+[ 107.00] 
+[ 107.00] >>> Tarea_Colision
+[ 107.03] --- Tarea_Colision
+[ 107.04] >>> Tarea_Altitud
+[ 107.07] %Light(1): ON
+[ 107.09] --- Tarea_Altitud>>> Tarea_Display
+[ 107.11] ..# Altitude:  10020
+[ 107.13] ..# Pilot_Power:  500
+[ 107.15] ..# Speed:  600
+[ 107.17] ..# Joystick:  3-3
+[ 107.18] ..# Pitch:  0
+[ 107.20] >>> Tarea_Velocidad
+[ 107.22] %L(2): off
+[ 107.23] --- Tarea_Ve
+[ 107.24] >>> Tarea_A
+[ 107.25] >>> Tarea_Colision
+[ 107.27] --- Tarea_Colisionltitud
+[ 107.31] %Light(1): ON
+[ 107.32] --- Tarea_Altitudlocidad
+[ 107.34] ..# Roll:  0
+[ 107.36] ..# Distance:  5555
+[ 107.38] ..# MSSG: Altitud superior a 9500 m
+[ 107.41] --- Tarea_Display
+[ 107.44] >>> Tarea_Altitud
+[ 107.47] %Light(1): ON
+[ 107.48] --- Tarea_Altitud
+[
+[ 107.50] >>> Tarea_Colision
+[ 107.52] --- Tarea_Colision 107.50] >>> Tarea_Velocidad
+[ 107.56] %L(2): off
+[ 107.57] --- Tarea_Velocidad
+[ 107.64] >>> Tarea_Altitud
+[ 107.67] %Light(1): ON
+[ 107.68] --- Tarea_Altitud
+[ 107.75] >>> Tarea_Colision
+[ 107.77] --- Tarea_Colision
+[ 107.80] >>> Tarea_Velocidad
+[ 107.82] %L(2): off
+[ 107.83] --- Tarea_Ve
+[ 107.84] >>> Tarea_Altitud
+[ 107.87] %Light(1): ON
+[ 107.89] --- Tarea_Altitudlocidad
+[ 108.00] 
+[ 108.00] >>> Tarea_Colision
+[ 108.03] --- Tarea_Colision
+[ 108.04] >>> Tarea_Altitud
+[ 108.07] %Light(1): ON
+[ 108.09] --- Tarea_Altitud
+[ 108.10] >>> Tarea_Velocidad
+[ 108.12] %L(2): off
+[ 108.13] --- Tarea_Velocidad>>> Tarea_Display
+[ 108.15] ..# Altitude:  10020
+[ 108.17] ..# Pilot_Power:  500
+[ 108.19] ..# Speed:  600
+[ 108.21] ..# Joystick:  40 0
+[ 108.23] ..# Pit
+[ 108.24] >>> Tarea_A
+[ 108.25] >>> Tarea_Colision
+[ 108.28] --- Tarea_Colisionltitud
+[ 108.31] %Light(1): ON
+[ 108.32] --- Tarea_Altitudch:  0
+[ 108.35] ..# Roll:  0
+[ 108.36] ..# Distance:  5555
+[ 108.38] ..# MSSG: Altitud super
+[ 108.40] >>> Tarea_Velocidad
+[ 108.42] %L(2): off
+[ 108.43] --- Tarea_Ve
+[ 108.44] >>> Tarea_Altitud
+[ 108.47] %Light(1): ON
+[ 108.49] --- Tarea_Altitudlo
+[ 108.50] >>> Tarea_Colision
+[ 108.52] --- Tarea_Colisioncidadior a 9500 m
+[ 108.55] --- Tarea_Display
+[ 108.64] >>> Tarea_Altitud
+[ 108.67] %Light(1): ON
+[ 108.68] --- Tarea_Altitud
+[ 108.70] >>> Tarea_Velocidad
+[ 108.72] %L(2): off
+[ 108.73] --- Tarea_Velocidad
+[ 108.75] >>> Tarea_Colision
+[ 108.77] --- Tarea_Colision
+[ 108.84] >>> Tarea_Altitud
+[ 108.87] %Light(1): ON
+[ 108.88] --- Tarea_Altitud
+[ 10
+[ 109
+[ 109.00] >>> Tarea_Colision
+[ 109.03] --- Tarea_Colision
+[ 109.04] >>> Tarea_Altitud
+[ 109.07] %Light(1): ON
+[ 109.09] --- Tarea_Altitud.00] >>> Tarea_Velocidad
+[ 109.12] %L(2): off
+[ 109.13] --- Tarea_Velocidad9.00] >>> Tarea_Display
+[ 109.15] ..# Altitude:  10020
+[ 109.17] ..# Pilot_Power:  500
+[ 109.19] ..# Speed:  600
+[ 109.21] ..# Joystick:  40 0
+[ 109.23] ..# Pit
+[ 109.24] >>> Tarea_A
+[ 109.25] >>> Tarea_Colision
+[ 109.28] --- Tarea_Colisionltitud
+[ 109.31] %Light(1): ON
+[ 109.32] --- Tarea_Altitud
+[ 109.34] >>> Tarea_Velocidad
+[ 109.36] %L(2): off
+[ 109.37] --- Tarea_Velocidadch:  0
+[ 109.39] ..# Roll:  0
+[ 109.41] ..# Distance:  5555
+[ 109.43] ..# MSSG: Altitu
+[ 109.44] >>> Tarea_Altitud
+[ 109.47] %Light(1): ON
+[ 109.49] --- Tarea_Altitudd 
+[ 109.50] >>> Tarea_Colision
+[ 109.53] --- Tarea_Colisionsuperior a 9500 m
+[ 109.55] --- Tarea_Display
+[ 109.60] >>> Tarea_Velocidad
+[ 109.62] %L(2): off
+[ 109.63] --- Tarea_Ve
+[ 109.64] >>> Tarea_Altitud
+[ 109.67] %Light(1): ON
+[ 109.69] --- Tarea_Altitudlocidad
+[ 109.75] >>> Tarea_Colision
+[ 109.77] --- Tarea_Colision
+[ 109.84] >>> Tarea_Altitud
+[ 109.87] %Light(1): ON
+[ 109.88] --- Tarea_Altitud
+[ 109.90] >>> Tarea_Velocidad
+[ 109.92] %L(2): off
+[ 109.93] --- Tarea_Velocidad
+[ 110.00] 
+[ 110.00] >>> Tarea_Colision
+[ 110.03] --- Tarea_Colision
+[ 110.04] >>> Tarea_Altitud
+[ 110.07] %Light(1): ON
+[ 110.09] --- Tarea_Altitud>>> Tarea_Display
+[ 110.11] ..# Altitude:  10020
+[ 110.13] ..# Pilot_Power:  500
+[ 110.15] ..# Speed:  600
+[ 110.17] ..# Joystick:  20 0
+[ 110.19] ..# Pitch:  0
+[ 110.20] >>> Tarea_Velocidad
+[ 110.22] %Light(2): ON
+[ 110.23] --- Tarea
+[ 110.24] >>> Tarea_A
+[ 110.25] >>> Tarea_Colision
+[ 110.27] --- Tarea_Colisionltitud
+[ 110.31] %Light(1): ON
+[ 110.32] --- Tarea_Altitud_Velocidad
+[ 110.35] ..# Roll:  0
+[ 110.36] ..# Distance:  5555
+[ 110.38] ..# MSSG: Altitud superior a 9500 m
+[ 110.41] --- Tarea_Display
+[ 110.44] >>> Tarea_Altitud
+[ 110.47] %Light(1): ON
+[ 110.48] --- Tarea_Altitud
+[
+[ 110.50] >>> Tarea_Colision
+[ 110.52] --- Tarea_Colision 110.50] >>> Tarea_Velocidad
+[ 110.56] %Light(2): ON
+[ 110.57] --- Tarea_Velocidad
+[ 110.64] >>> Tarea_Altitud
+[ 110.67] %Light(1): ON
+[ 110.68] --- Tarea_Altitud
+[ 110.75] >>> Tarea_Colision
+[ 110.77] --- Tarea_Colision
+[ 110.80] >>> Tarea_Velocidad
+[ 110.82] %Light(2): ON
+[ 110.83] --- Tarea
+[ 110.84] >>> Tarea_Altitud
+[ 110.87] %Light(1): ON
+[ 110.89] --- Tarea_Altitud_Velocidad
+[ 111.00] 
+[ 111.00] >>> Tarea_Colision
+[ 111.03] --- Tarea_Colision
+[ 111.04] >>> Tarea_Altitud
+[ 111.07] %Light(1): ON
+[ 111.09] --- Tarea_Altitud
+[ 111.10] >>> Tarea_Velocidad
+[ 111.12] %Light(2): ON
+[ 111.13] --- Tarea_Velocidad>>> Tarea_Display
+[ 111.16] ..# Altitude:  10020
+[ 111.18] ..# 
+Interrupt!
+ Stopped at time 1114235929 (7.959e+01 s)
+tsim> quit
+make[1]: *** [Makefile:49: run] Interrupción
+make: *** [Makefile:4: run] Interrupción
+
+Script terminado en 2026-12-06 00:03:50+01:00 [CÓDIGO_SALIDA_ORDEN="130"]

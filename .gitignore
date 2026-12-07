@@ -1,0 +1,43 @@
+# Directorios de compilación
+build/obj/
+obj/
+
+# Archivos compilados
+*.o
+*.ali
+*.elf
+*.exe
+*.bin
+*.out
+*.a
+*.so
+
+# Archivos generados por GNAT
+b~main.*
+b__main.*
+main
+*.nm
+*.map
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos de Windows
+Thumbs.db
+desktop.ini
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.tar.gz
+
+# Credenciales
+.env
+.env.local
